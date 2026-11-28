@@ -556,7 +556,9 @@
    "keyword": "recruitment marketing agencies",
    "volume": 1300,
    "noon_target": "/product/ai-outreach",
-   "status": "queued"
+   "status": "published",
+   "slug": "recruitment-marketing-agencies",
+   "date": "2026-11-28"
   },
   {
    "id": "rt-pm-026",
