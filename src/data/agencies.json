@@ -10300,5 +10300,238 @@
         "label": "Staffing and recruiting firms"
       }
     ]
+  },
+  {
+    "slug": "recruitment-marketing-agencies",
+    "short": "Recruitment marketing agencies",
+    "h1": "Recruitment marketing agencies: 8 firms for employer brand, job ads and career sites",
+    "seoTitle": "Recruitment Marketing Agencies (2026): 8 Firms Compared",
+    "description": "Eight recruitment marketing agencies and consultancies whose own sites we read on November 28, 2026, compared on media buying, employer brand research, creative and career site work.",
+    "date": "2026-11-28",
+    "updated": "2026-11-28",
+    "lead": "A regional hospital system spends six figures a year on job ads and still cannot say which channel produced the night shift nurses it hired in March. That gap between spend and hires is what a recruitment marketing agency is paid to close. Some of the firms below run programmatic ad budgets; others write the employer value proposition and design the career site that the ads point to. We read each firm's own site on November 28, 2026, and noted where a well known name now lives under a new brand.",
+    "shortAnswer": "<b>Short answer:</b> if most of your problem is job ad spend, look first at <a href='#recruitics'>Recruitics</a> or <a href='#appcast'>Appcast</a>. If candidates do not know who you are, start with employer brand specialists such as <a href='#universum'>Universum</a> or <a href='#brandemix'>Brandemix</a>. Large employers that want one partner for platform, media and creative usually shortlist <a href='#radancy'>Radancy</a> and <a href='#symphony-talent'>Symphony Talent</a>.",
+    "choose": [
+      {
+        "h": "Separate the media problem from the message problem.",
+        "p": "An agency that optimizes cost per applicant will not fix a weak value proposition, and a beautiful brand campaign will not stop budget leaking into jobs that are already full. Decide which one hurts more before you send a brief."
+      },
+      {
+        "h": "Ask how results are measured past the click.",
+        "p": "Applies and clicks are cheap to report. Ask whether the firm can connect spend to interviews and hires inside your applicant tracking system, and how long that integration takes to set up."
+      },
+      {
+        "h": "Check who owns the creative and the data.",
+        "p": "Career site code, video footage and audience data can stay with the agency when a contract ends. Get ownership of those assets written into the statement of work."
+      },
+      {
+        "h": "Confirm the brand you are buying from.",
+        "p": "This category has consolidated. TMP Worldwide's old domain now forwards to Radancy, Hodes now forwards to Symphony Talent and Bayard's site now forwards to Appcast, as we saw when loading them today. Make sure the team in your pitch is the team that will run the account."
+      }
+    ],
+    "firms": [
+      {
+        "id": "radancy",
+        "name": "Radancy",
+        "url": "https://www.radancy.com/about-us/",
+        "parent": "Radancy (tmp.com now redirects to radancy.com)",
+        "model": "Talent acquisition platform plus employer brand and media services",
+        "hq": "18 global locations in 10 countries, per its about page",
+        "bestFor": "Global employers that want software, programmatic media and brand creative under one contract",
+        "summary": "Radancy describes itself as a talent acquisition platform powered by agentic AI. Its about page lists more than 675 platform customers, about 965 employees and 18 offices across 10 countries. Its Talent Acquisition Cloud plugs into existing applicant tracking systems, and its services side covers employer brand and candidate experience work.",
+        "good": [
+          "Career sites, CRM, programmatic ads and creative from one vendor",
+          "Built to sit on top of an existing ATS"
+        ],
+        "watch": [
+          "A platform commitment can be heavy if you only need one campaign",
+          "Pricing not published"
+        ]
+      },
+      {
+        "id": "symphony-talent",
+        "name": "Symphony Talent",
+        "url": "https://www.symphonytalent.com/about-us/",
+        "parent": "Symphony Talent (hodes.com now redirects here)",
+        "model": "Recruitment marketing software with an in house creative studio",
+        "hq": "Not stated on the pages we read",
+        "bestFor": "Employers that want a candidate CRM and a creative team that already knows it",
+        "summary": "Symphony Talent pairs its SFX recruitment marketing platform with The Studio, its creative group for employer brand campaigns, career content and video. Visitors to the Hodes domain land on Symphony Talent's solutions page, which tells you where that agency's work now sits.",
+        "good": [
+          "Creative and technology teams in the same company",
+          "Campaigns ship straight into its CRM"
+        ],
+        "watch": [
+          "Most value comes from adopting the platform",
+          "Former Hodes clients should confirm their account team"
+        ]
+      },
+      {
+        "id": "recruitics",
+        "name": "Recruitics",
+        "url": "https://www.recruitics.com/about",
+        "parent": "Recruitics",
+        "model": "Programmatic job advertising, analytics and full service agency work",
+        "hq": "Not stated on the pages we read",
+        "bestFor": "High volume employers that want spend tied to outcomes",
+        "summary": "Recruitics says it launched one of the first programmatic job advertising platforms in 2012. Its timeline shows a run of acquisitions that turned it into a full service shop: KRT Marketing in 2019, Reverse Delta for career sites in 2021, Jamyr for employee video in 2023 and the agency Change State in August 2025. In 2026 it added AdaptiveApply with ID.me for identity verified applications.",
+        "good": [
+          "Strong analytics on job ad budget allocation",
+          "Career site and employee video work added through acquisitions"
+        ],
+        "watch": [
+          "Several merged teams under one brand",
+          "Ask which group will service your account"
+        ]
+      },
+      {
+        "id": "appcast",
+        "name": "Appcast",
+        "url": "https://www.appcast.io/",
+        "parent": "Appcast (bayardad.com now redirects here)",
+        "model": "Recruitment advertising technology plus employer brand services",
+        "hq": "Not stated on the pages we read",
+        "bestFor": "Employers that buy job ads at scale and want spend linked to ATS results",
+        "summary": "Appcast's homepage centers on recruitment marketing technology that shifts job ad budget toward what produces hires in your ATS, backed by a team of recruitment marketing specialists. It also offers employer brand strategy, creative and career sites, which is where the former Bayard Advertising work now appears.",
+        "good": [
+          "Deep programmatic experience across many job sites",
+          "Spend reporting tied to ATS outcomes"
+        ],
+        "watch": [
+          "Brand and creative are newer to the front of its pitch",
+          "Pricing not published"
+        ]
+      },
+      {
+        "id": "nas",
+        "name": "NAS Recruitment Innovation",
+        "url": "https://www.nasrecruitment.com/company/about-nas",
+        "parent": "NAS Recruitment Innovation",
+        "model": "Full service recruitment marketing agency",
+        "hq": "Fort Washington, Pennsylvania (501 Office Center Drive), per its about page",
+        "bestFor": "Healthcare, dental service organizations, restaurants and manufacturers",
+        "summary": "NAS says it has worked in recruitment advertising for close to 80 years. Services listed on its site include programmatic and paid social campaigns through its ACTIVATE platform, employer branding, career sites, hiring events and campus recruiting, with named industry practices in healthcare, dental groups, restaurants, manufacturing, education, financial services and retail.",
+        "good": [
+          "Close to 80 years in recruitment advertising",
+          "Named practices for healthcare, dental groups and restaurants"
+        ],
+        "watch": [
+          "Less of a fit for a pure software relationship",
+          "Industry focus may not cover niche tech roles"
+        ]
+      },
+      {
+        "id": "universum",
+        "name": "Universum",
+        "url": "https://universumglobal.com/about-us/",
+        "parent": "StepStone Group and Axel Springer since 2018, per its about page",
+        "model": "Employer branding research and advisory",
+        "hq": "Founded in Stockholm in 1988; teams in more than 15 countries",
+        "bestFor": "Employers that need talent research before they write a brand",
+        "summary": "Universum surveys students and professionals at more than 1,000 universities and has published its World's Most Attractive Employers rankings since 2009. It turns that research into employer value proposition and brand advisory work, and has run an Employer Branding Academy since 2014.",
+        "good": [
+          "Benchmark research on how talent sees you versus rivals",
+          "Long running employer attractiveness rankings"
+        ],
+        "watch": [
+          "Informs strategy more than it runs media",
+          "You may need a second firm to execute campaigns"
+        ]
+      },
+      {
+        "id": "brandemix",
+        "name": "Brandemix",
+        "url": "https://www.brandemix.com/",
+        "parent": "Brandemix",
+        "model": "Talent brand agency",
+        "hq": "Not stated on the pages we read",
+        "bestFor": "Mid size employers that want an EVP, creative and internal communications from one team",
+        "summary": "Brandemix calls itself The Talent Brand Agency and says it has worked in the field for 20 years. Its homepage lists employer brand research, EVP development, recruitment marketing such as media buying, career sites, campus and diversity outreach, plus internal communications. Clients named on the site include Canon Financial Services, 2U and Main Event.",
+        "good": [
+          "EVP, creative and internal communications in one engagement",
+          "Named clients across finance, education and leisure"
+        ],
+        "watch": [
+          "Smaller than the platform players",
+          "Check capacity for multi country rollouts"
+        ]
+      },
+      {
+        "id": "proactive-talent",
+        "name": "Proactive Talent",
+        "url": "https://proactivetalent.com/",
+        "parent": "Proactive Talent",
+        "model": "Recruiting operations and employer brand consulting",
+        "hq": "Not stated on the pages we read",
+        "bestFor": "Lean talent teams that bought tools and need a system and a story around them",
+        "summary": "Proactive Talent is a consultancy led by Matt Staney. Its site lists four services: recruiting operations, employer brand, recruiter enablement and HR tech advisory, organized around what it calls a Talent Operating System. The pitch is redesigning how hiring runs inside tools a company already owns.",
+        "good": [
+          "Pairs brand work with recruiting process fixes",
+          "Works inside tools you already own"
+        ],
+        "watch": [
+          "Consulting model, not a media buyer",
+          "Capacity tied to a small senior team"
+        ]
+      }
+    ],
+    "inhouse": {
+      "h": "What to keep in house",
+      "p": [
+        "Job ad optimization and employer brand campaigns bring people to you. They do little for the senior engineer or regional controller who will never search a job site. For those roles your recruiters still have to find people and write to them one by one.",
+        "Many teams keep that direct outreach in house and buy software for it. Noon is one option: it finds matching candidates and runs <a href='https://noon.ai/product/ai-outreach'>personalized email and SMS outreach</a> on the recruiter's behalf. Other teams use their ATS's CRM or a sourcing tool; the point is to fund outbound work alongside the inbound campaigns an agency runs."
+      ]
+    },
+    "sections": [
+      {
+        "h": "Media agencies versus brand agencies",
+        "p": [
+          "Recruitics and Appcast are strongest when you have hundreds or thousands of open jobs and the main question is where each dollar goes. Universum, Brandemix and Proactive Talent start earlier, with research and positioning. Radancy, Symphony Talent and NAS try to cover both, which can simplify vendor management but makes the scope of work worth reading closely."
+        ]
+      },
+      {
+        "h": "What a brief should include",
+        "p": [
+          "List open roles by volume and difficulty, current spend by channel, your ATS and CRM, the last two years of employee survey themes and any brand guidelines. Agencies quote faster and more accurately when they can see the hiring plan rather than a list of wishes.",
+          "Ask each firm for one case study in your industry that reports hires, not just applies."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does a recruitment marketing agency do?",
+        "a": "It plans and runs campaigns that attract candidates: job ad buying, paid social, employer brand creative, career sites and sometimes events, and it reports how that spend turns into applicants and hires."
+      },
+      {
+        "q": "How is recruitment marketing different from employer branding?",
+        "a": "Employer branding defines why people should want to work for you. Recruitment marketing distributes that message to specific audiences, usually tied to open jobs and a budget."
+      },
+      {
+        "q": "What happened to TMP Worldwide, Hodes and Bayard?",
+        "a": "When we loaded their old domains on November 28, 2026, tmp.com redirected to Radancy, hodes.com to Symphony Talent and bayardad.com to Appcast."
+      },
+      {
+        "q": "How are recruitment marketing agencies paid?",
+        "a": "Common models are a percentage of media spend, a monthly retainer, project fees for brand and career site work, or a software subscription with services attached."
+      }
+    ],
+    "related": [
+      {
+        "href": "/agencies/staffing-and-recruiting-firms/",
+        "label": "Staffing and recruiting firms"
+      },
+      {
+        "href": "/agencies/nursing-staffing-agencies/",
+        "label": "Nursing staffing agencies"
+      },
+      {
+        "href": "/agencies/restaurant-headhunters/",
+        "label": "Restaurant headhunters"
+      },
+      {
+        "href": "/agencies/light-industrial-staffing-agencies/",
+        "label": "Light industrial staffing agencies"
+      }
+    ]
   }
 ]
