@@ -757,6 +757,16 @@
    "volume": 1600,
    "noon_target": "/built-for/staffing-agencies",
    "status": "queued"
+  },
+  {
+   "id": "rt-033",
+   "family": "industry-agency-list",
+   "keyword": "medical device recruiters",
+   "volume": 260,
+   "noon_target": "/built-for/biotech",
+   "status": "published",
+   "slug": "medical-device-recruiters",
+   "date": "2026-11-29"
   }
  ]
 }
