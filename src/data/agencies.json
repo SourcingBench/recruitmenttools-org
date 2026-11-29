@@ -10533,5 +10533,227 @@
         "label": "Light industrial staffing agencies"
       }
     ]
+  },
+  {
+    "slug": "medical-device-recruiters",
+    "short": "Medical device recruiters",
+    "h1": "Medical device recruiters: 7 firms for device sales, R&D, quality and leadership hires",
+    "seoTitle": "Medical Device Recruiters (2026): 7 Firms Compared",
+    "description": "Seven medical device recruiters compared by the jobs they actually fill, from territory sales reps to R&D engineers and division presidents. Every firm page was read on November 29, 2026.",
+    "date": "2026-11-29",
+    "updated": "2026-11-29",
+    "lead": "Which recruiter should a device company call? It depends less on the word \"medical\" and more on the job. A firm that fills surgical sales territories every week is rarely the right partner for a quality engineer who knows ISO 13485, and neither is set up to run a retained CEO search. We read the device or life sciences page of each firm below on November 29, 2026, and grouped them by the kind of hire they are built for.",
+    "shortAnswer": "For commercial roles, start with Peak Sales Recruiting or Kaye/Bassman's Medical Device and Diagnostics practice. For a single senior leader at a growth stage device company, MedTech Executive Search and The Bowdoin Group are the closest fits. For contract engineers, validation staff or a whole R&D team, Planet Pharma and Actalent run contract and project models. ZRG Partners suits companies that want search and broader talent advisory from one global firm.",
+    "choose": [
+      {
+        "h": "Name the regulatory exposure of the role.",
+        "p": "Quality, regulatory affairs and clinical roles touch FDA submissions and audits. Ask each recruiter for two recent placements in the same function and device class, and what those people do day to day."
+      },
+      {
+        "h": "Separate sales hiring from everything else.",
+        "p": "Device sales hiring runs on territory knowledge, surgeon relationships and quota history. Firms that live in that world screen on different evidence than firms that place engineers, so you may need two vendors."
+      },
+      {
+        "h": "Pick the fee model before the firm.",
+        "p": "Retained search suits one confidential leadership hire. Contingency suits several similar openings. Contract or project staffing suits work with an end date, such as a design verification push before a submission."
+      },
+      {
+        "h": "Ask who will actually call candidates.",
+        "p": "Large firms often pitch with a partner and staff the work with a team. Get the name of the person who will make the calls and how many active searches that person carries."
+      },
+      {
+        "h": "Check non solicit terms with care.",
+        "p": "A recruiter that places people at your competitors may be restricted from approaching their staff. Ask which companies are off limits, because in a niche specialty that list can be long."
+      }
+    ],
+    "firms": [
+      {
+        "id": "peak",
+        "name": "Peak Sales Recruiting",
+        "url": "https://www.peaksalesrecruiting.com/sectors/medical-device-sales-recruiter/",
+        "parent": "Peak Sales Recruiting (no parent company named on its site)",
+        "model": "Sales executive search and sales team recruiting",
+        "hq": "Offices listed in Austin, Boston, Chicago, New York, Toronto, London and other cities",
+        "bestFor": "Device companies building or rebuilding a field sales team",
+        "summary": "Peak runs a dedicated medical device sales recruiting practice and says it was founded by sales leaders. Its about page claims its placed candidates have generated over $1.2 billion in incremental revenue since 2010. The firm only recruits sales roles, which is the point: it screens on selling history rather than general life sciences background.",
+        "good": [
+          "Sales only focus, from reps to sales leaders",
+          "Offices across the US, Canada and the UK"
+        ],
+        "watch": [
+          "Not a fit for engineering, quality or clinical roles",
+          "Revenue figure is the firm's own claim"
+        ]
+      },
+      {
+        "id": "kbic",
+        "name": "Kaye/Bassman International",
+        "url": "https://www.kbic.com/recruiting/medical-device-and-diagnostics",
+        "parent": "Kaye/Bassman International (privately held)",
+        "model": "Retained and contingency professional and executive search",
+        "hq": "Dallas, Texas",
+        "bestFor": "Commercial, marketing and market access hires at device and diagnostics companies",
+        "summary": "Kaye/Bassman says it was founded in 1981 and describes itself as a Dallas recruiting and search firm with more than 15 specialty practices. Its Medical Device and Diagnostics team works only with device, biotech and clinical diagnostics clients and says it has placed thousands of people in sales leadership, marketing and market access roles.",
+        "good": [
+          "Long running device and diagnostics desk",
+          "Recruiters specialize by function inside the practice"
+        ],
+        "watch": [
+          "Practice leans commercial rather than R&D",
+          "Many other industries share the firm's resources"
+        ]
+      },
+      {
+        "id": "mtes",
+        "name": "MedTech Executive Search",
+        "url": "https://www.medtechrecruiter.com/",
+        "parent": "MedTech Executive Search (boutique firm)",
+        "model": "Retained executive search for medical device companies",
+        "hq": "Nashville, Tennessee (Music Row)",
+        "bestFor": "Venture or private equity backed device companies hiring a senior leader",
+        "summary": "MedTech Executive Search is a device only boutique founded in 2016 by Brian Cole, who previously built the medical device practice at Kaye/Bassman. The firm says it attends all of the major device conferences to build its network, and that it uses AI to help identify candidate fit. It focuses on executive and leadership searches rather than volume hiring.",
+        "good": [
+          "Device only focus at the leadership level",
+          "Founder with a long history in the niche"
+        ],
+        "watch": [
+          "Small team, so capacity for parallel searches is limited",
+          "Not built for contract or entry level roles"
+        ]
+      },
+      {
+        "id": "bowdoin",
+        "name": "The Bowdoin Group",
+        "url": "https://www.bowdoingroup.com/industries/life-sciences/",
+        "parent": "The Bowdoin Group (privately held)",
+        "model": "Executive search and leadership advisory",
+        "hq": "Boston, Massachusetts",
+        "bestFor": "Growth stage device companies that need leaders with both technical depth and commercial judgment",
+        "summary": "Bowdoin was founded in 1994, opened a new Boston headquarters in 2023 and says it now works exclusively in healthcare and life sciences, partnering with investors and operators. Its life sciences page describes recruiting medical device leaders who combine technical depth with commercial insight.",
+        "good": [
+          "Healthcare and life sciences only",
+          "Works with investors as well as operating teams"
+        ],
+        "watch": [
+          "Executive search pricing, not suited to individual contributor hires",
+          "Device is one of several life sciences segments it covers"
+        ]
+      },
+      {
+        "id": "zrg",
+        "name": "ZRG Partners",
+        "url": "https://www.zrgpartners.com/industries/healthcare-life-sciences",
+        "parent": "ZRG Partners",
+        "model": "Executive search, embedded recruiting, on demand talent and consulting",
+        "hq": "Offices across the US, Europe, the Middle East and Asia Pacific",
+        "bestFor": "Device companies that want search plus interim or embedded recruiting from one firm",
+        "summary": "ZRG says it has spent nearly 25 years growing from a boutique search firm into a global platform of more than 700 teammates. Its healthcare and life sciences practice lists medical devices and diagnostics among its segments, and the firm also sells embedded recruiting and on demand talent alongside search.",
+        "good": [
+          "Can mix search with interim or embedded models",
+          "Global office network"
+        ],
+        "watch": [
+          "Large platform, so confirm the device specialist on your search",
+          "Broad service menu can blur pricing"
+        ]
+      },
+      {
+        "id": "planet",
+        "name": "Planet Pharma",
+        "url": "https://www.planet-pharma.com/sectors/medical-device/",
+        "parent": "Planet Pharma (privately held)",
+        "model": "Contract staffing, direct hire, executive search and functional service provider teams",
+        "hq": "Not published on the pages we read",
+        "bestFor": "Device companies that need contract engineers, scientists or a functional team for a defined project",
+        "summary": "Planet Pharma was founded in 2012 and focuses on pharmaceutical, biotech and medical device clients. Its device page covers staffing across the product lifecycle, including R&D, and the firm offers contract, direct hire, executive search and functional service provider models.",
+        "good": [
+          "Contract and FSP options for project work",
+          "Life sciences only client base"
+        ],
+        "watch": [
+          "Device is one sector among pharma and biotech",
+          "HQ and fees not stated on the pages we read"
+        ]
+      },
+      {
+        "id": "actalent",
+        "name": "Actalent",
+        "url": "https://www.actalentservices.com/en/industries/life-sciences",
+        "parent": "Allegis Group",
+        "model": "Engineering and sciences staffing and project services",
+        "hq": "Not published on the pages we read",
+        "bestFor": "Device manufacturers that need engineering, validation or lab talent at volume",
+        "summary": "Actalent was formed in 2021 when Aerotek, founded in 1983, split into specialized units, and it is part of Allegis Group. Its former medical device URL now redirects to a broader life sciences page, which covers engineering and sciences staffing and managed project work for life sciences manufacturers.",
+        "good": [
+          "Scale for engineering and validation headcount",
+          "Project and managed service options"
+        ],
+        "watch": [
+          "Device content now folded into a general life sciences page",
+          "Large account model may feel slow for one urgent hire"
+        ]
+      }
+    ],
+    "inhouse": {
+      "h": "When your own team should run the search",
+      "p": [
+        "Device companies that hire the same profile repeatedly, such as field clinical specialists or territory reps in new regions, often get better results building their own pipeline. A search fee on every hire adds up fast when you open ten territories in a year, and your hiring managers already know which competitors train people well.",
+        "The in house route needs sourcing tools and a disciplined outreach process. One option is an <a href='https://noon.ai/built-for/biotech'>AI sourcing setup for life sciences roles</a> from Noon, which finds candidates and sends personalized email and SMS outreach for recruiters to review; it is free to start, with paid plans quoted per team. Keep an outside firm for confidential leadership searches and for roles you fill once every few years."
+      ]
+    },
+    "sections": [
+      {
+        "h": "What makes device recruiting different",
+        "p": [
+          "Device hiring sits between pharma and engineering. A design engineer may need software, mechanical and regulatory knowledge at once, and a sales rep may spend days in operating rooms. That is why generalist agencies struggle here, and why several firms above split their desks by function. If your search is closer to drug development than hardware, compare these firms with our <a href='/agencies/pharmaceutical-headhunters/'>pharmaceutical headhunters</a> list, and for trial staffing see <a href='/agencies/clinical-research-staffing-agencies/'>clinical research staffing agencies</a>."
+        ]
+      },
+      {
+        "h": "How to brief a device recruiter",
+        "p": [
+          "Send the device class, the regulatory pathway your product is on, the call points for sales roles and the three companies whose people you would hire tomorrow. Recruiters cannot invent that context, and a vague brief produces generic life sciences resumes. For a wider view of firm types and fee models, see our overview of <a href='/agencies/staffing-and-recruiting-firms/'>staffing and recruiting firms</a>."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much do medical device recruiters charge?",
+        "a": "None of the seven firms publish a fee schedule. Contingency and retained search are usually priced as a percentage of first year compensation, and contract staffing is priced as a markup on the hourly pay rate, so ask each firm to quote in writing."
+      },
+      {
+        "q": "Should sales and engineering hires use the same recruiter?",
+        "a": "Usually not. Sales specialists like Peak screen on quota and territory history, while firms like Planet Pharma and Actalent screen on technical and regulatory work. Using one firm for both often weakens one of the searches."
+      },
+      {
+        "q": "Is a device only boutique better than a large firm?",
+        "a": "A boutique gives you a senior recruiter with a dense network in one niche. A large firm gives you capacity and more service models. For one leadership hire, a boutique often wins; for twenty engineers, scale matters more."
+      },
+      {
+        "q": "How were these firms chosen?",
+        "a": "We looked for firms with a current medical device or life sciences recruiting page, read each page on November 29, 2026, and dropped firms whose sites were down or no longer mentioned device work. No firm paid to appear."
+      },
+      {
+        "q": "Can my firm be added to this list?",
+        "a": "Yes. Use the listing form on this page and include a link to your medical device practice page so we can check it."
+      }
+    ],
+    "related": [
+      {
+        "href": "/agencies/pharmaceutical-headhunters/",
+        "label": "Pharmaceutical headhunters"
+      },
+      {
+        "href": "/agencies/clinical-research-staffing-agencies/",
+        "label": "Clinical research staffing"
+      },
+      {
+        "href": "/agencies/nursing-staffing-agencies/",
+        "label": "Nursing staffing agencies"
+      },
+      {
+        "href": "/agencies/staffing-and-recruiting-firms/",
+        "label": "Staffing and recruiting firms"
+      }
+    ]
   }
 ]
