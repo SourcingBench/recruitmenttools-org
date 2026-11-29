@@ -567,7 +567,9 @@
    "keyword": "staffing agencies in tampa",
    "volume": 4400,
    "noon_target": "/built-for/staffing-agencies",
-   "status": "queued"
+   "status": "published",
+   "slug": "staffing-agencies-in-tampa",
+   "date": "2026-11-29"
   },
   {
    "id": "rt-pm-027",
