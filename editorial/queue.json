@@ -578,7 +578,9 @@
    "keyword": "staffing agencies in columbus",
    "volume": 4400,
    "noon_target": null,
-   "status": "queued"
+   "status": "published",
+   "slug": "staffing-agencies-in-columbus",
+   "date": "2026-11-30"
   },
   {
    "id": "rt-pm-028",
