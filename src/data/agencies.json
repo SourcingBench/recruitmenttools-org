@@ -10979,5 +10979,213 @@
         "label": "Light industrial staffing agencies"
       }
     ]
+  },
+  {
+    "slug": "agriculture-recruiters",
+    "short": "Agriculture recruiters",
+    "h1": "Agriculture recruiters: 6 firms for agronomy, animal health, grain and farm leadership hires",
+    "seoTitle": "Agriculture Recruiters (2026): 6 Ag Search Firms Compared",
+    "description": "Six agriculture recruiters compared by the segment they know best, from seed and crop inputs to feed, livestock and food and ag executive roles. Every firm site was read on November 30, 2026.",
+    "date": "2026-11-30",
+    "updated": "2026-11-30",
+    "lead": "Six firms, six different corners of agriculture. A cooperative hunting for an agronomy location manager, a feed company replacing a nutritionist and a private equity backed food and ag business looking for a chief executive will not get the best result from the same recruiter. We read each firm's own site on November 30, 2026 and sorted them by the segment and seniority they say they work in, so you can call the two that fit instead of all six.",
+    "shortAnswer": "For a senior leader or board seat in food and agriculture, start with Kincannon & Reed. For mid level and management roles across crop inputs, grain, livestock and ag equipment, Ag 1 Source and Agri-Associates cover the widest ground. AgHires suits employers that want job advertising and a recruiter from one vendor. For animal health, nutrition, poultry and swine, Continental Search is the specialist, and AgriTalent Recruiters is a small contingency option for seed, fertilizer, feed and hog production roles.",
+    "choose": [
+      {
+        "h": "Start with the segment, not the word agriculture.",
+        "p": "Seed, crop protection, grain merchandising, feed, animal health and equipment each have their own networks and trade shows. Ask a recruiter which segments produced most of its placements last year and hold it to that answer."
+      },
+      {
+        "h": "Ask how rural the candidate pool really is.",
+        "p": "Many ag roles sit in small towns where relocation is the hardest part of the offer. A good recruiter will tell you up front whether your location needs a local candidate, a relocation package or a remote territory design."
+      },
+      {
+        "h": "Match the fee model to the seniority.",
+        "p": "Retained search makes sense for a general manager or executive whose hire affects a whole region. Contingency is common for agronomists, sales reps and plant roles where you may fill several similar openings in a season."
+      },
+      {
+        "h": "Plan around the calendar.",
+        "p": "Agronomy and seed sales teams are hardest to move during planting and harvest. Briefing a recruiter in late summer for a winter start usually gives a better slate than starting a search in April."
+      },
+      {
+        "h": "Check who is off limits.",
+        "p": "Ag is a small world, and recruiters with long client lists may be barred from approaching your competitors' staff. Ask for the list of companies the firm cannot recruit from before you sign."
+      }
+    ],
+    "firms": [
+      {
+        "id": "kr",
+        "name": "Kincannon & Reed",
+        "url": "https://www.krsearch.com/",
+        "parent": "Kincannon & Reed (independent firm)",
+        "model": "Retained executive search, board search and leadership development",
+        "hq": "Arlington, Virginia (North Fairfax Drive)",
+        "bestFor": "Food and agriculture companies hiring a CEO, division head or board director",
+        "summary": "Kincannon & Reed describes itself as a global executive search and leadership development firm that serves only food and agriculture organizations, with 45 years in the field. Its site says its principals are former industry executives, and it reports more than 240 executive placements in the last two years, with 93% of placed candidates still with the client after the first year. It also sells board search and executive coaching.",
+        "good": [
+          "Food and ag is the firm's only market",
+          "Board search and coaching alongside executive search"
+        ],
+        "watch": [
+          "Built for senior roles, not field or plant hiring",
+          "Retention figures are the firm's own reporting"
+        ]
+      },
+      {
+        "id": "ag1",
+        "name": "Ag 1 Source",
+        "url": "https://ag1source.com/",
+        "parent": "Integra Partners (the site is branded Integra Partners)",
+        "model": "Professional and executive search",
+        "hq": "Serves North America; head office not stated on the pages we read",
+        "bestFor": "Cooperatives and family owned ag businesses filling management and specialist roles",
+        "summary": "Ag 1 Source presents itself as a search partner for organizations that produce crop, livestock, food and fiber. Its expertise pages cover agronomy and seed, animal health and nutrition, grain and biofuels, meat and produce, livestock production, ag equipment and ag technology. The firm says it works with corporate firms, cooperatives, family owned businesses and growth stage ag companies, and runs searches through a defined process it calls IntegraHire.",
+        "good": [
+          "Broad coverage from inputs to protein",
+          "Comfortable with cooperatives and family businesses"
+        ],
+        "watch": [
+          "The Integra Partners branding can confuse a first search",
+          "No published fee or guarantee terms"
+        ]
+      },
+      {
+        "id": "aghires",
+        "name": "AgHires",
+        "url": "https://aghires.com/",
+        "parent": "AgHires (independent firm)",
+        "model": "Job advertising, contingency style recruiting and executive search",
+        "hq": "United States; office location not stated on its home page",
+        "bestFor": "Employers who want to advertise ag jobs and hand harder roles to a recruiter",
+        "summary": "AgHires combines a large agriculture and food job board with recruiting and executive search. Its home page cites more than 7,000 jobs posted daily, more than 3,000 industry clients, more than 1,000 recruiting placements and more than 60 sectors served, covering agriculture, horticulture, food production and processing, agribusiness and livestock. Employers can start with a posting and escalate to a managed search.",
+        "good": [
+          "Advertising and search from one vendor",
+          "Covers horticulture and food processing as well as farm inputs"
+        ],
+        "watch": [
+          "Job board scale does not guarantee recruiter depth in your niche",
+          "Ask whether candidates come from the board or from direct search"
+        ]
+      },
+      {
+        "id": "agriassoc",
+        "name": "Agri-Associates",
+        "url": "https://agriassociates.com/",
+        "parent": "Agri-Associates, Inc. (network of independent recruiters)",
+        "model": "Agribusiness recruiting through a network of regional offices",
+        "hq": "Kansas City, with offices listed in Omaha, Davenport, Minneapolis, Denver, Memphis, Atlanta, Pittsburgh, Texas and California",
+        "bestFor": "Agribusinesses that want a recruiter with a regional network in their part of the country",
+        "summary": "Agri-Associates says it has specialized in recruiting for agribusiness firms in the US and abroad since 1969. Its site lists search categories that include agronomy, chemicals, fertilizer and seed, animal health, engineering, equipment, farm and ranch, feed, grain, meat and food, poultry and international roles, plus finance, credit and HR jobs inside ag companies. Each regional office is run by named recruiters.",
+        "good": [
+          "More than five decades in agribusiness",
+          "Regional recruiters across the Corn Belt and South"
+        ],
+        "watch": [
+          "Experience varies by office, so ask which recruiter will run your search",
+          "The website is dated and light on case studies"
+        ]
+      },
+      {
+        "id": "continental",
+        "name": "Continental Search",
+        "url": "https://continentalsearch.com/",
+        "parent": "Member of the Sanford Rose Associates network",
+        "model": "Contingency and executive search for animal sciences",
+        "hq": "Ocean View, Delaware",
+        "bestFor": "Animal health, nutrition, poultry and swine companies hiring sales, technical or leadership talent",
+        "summary": "Continental Search calls itself the animal science recruiter and has worked in animal health and animal science since 1996. Its founder, Dan Simmons, writes that the team keeps in touch with more than 10,000 contacts in its core markets, a method it calls Market Mastery, and that in December 2025 it adopted an integrated AI search and communication platform. Representative placements on its site include presidents and nutrition directors at feed companies.",
+        "good": [
+          "Deep focus on animal health and live production",
+          "Part of a larger search network for reach"
+        ],
+        "watch": [
+          "Not built for crop, grain or equipment roles",
+          "Small headquarters team relative to its network claims"
+        ]
+      },
+      {
+        "id": "agritalent",
+        "name": "AgriTalent Recruiters",
+        "url": "https://agritalent.com/",
+        "parent": "AgriTalent Recruiters, Inc. (small independent firm)",
+        "model": "Employer paid contingency search",
+        "hq": "Spirit Lake, Iowa, with a recruiter in Overland Park, Kansas",
+        "bestFor": "Seed, fertilizer, grain, feed and hog production employers filling field and location manager roles",
+        "summary": "AgriTalent Recruiters says it devotes all of its resources to the seed, fertilizer, agricultural chemical, grain, feed, equipment and livestock production industries. It works on contingency with a plain guarantee on its site: if the candidates presented do not meet your requirements, you owe nothing. Typical roles it lists include district sales managers, agronomists, certified crop advisers, elevator and plant managers and hog farm managers.",
+        "good": [
+          "No fee unless you hire",
+          "Long list of specific field and plant roles it fills"
+        ],
+        "watch": [
+          "Very small team, so capacity is limited",
+          "Not set up for executive or confidential searches"
+        ]
+      }
+    ],
+    "inhouse": {
+      "h": "When to recruit agriculture talent yourself",
+      "p": [
+        "If you hire the same roles every year, such as seasonal agronomy technicians, custom applicators or territory sales reps, an outside fee on every hire adds up fast. Many ag employers get further by building relationships with land grant universities, FFA and 4-H alumni networks and their own dealer and grower customers, who often know who is ready to move.",
+        "Keep a recruiter for the searches where reach and confidentiality matter most: general managers, plant leaders and anyone you would need to quietly approach at a competitor. Track where every hire came from for one full season before deciding how much to outsource."
+      ]
+    },
+    "sections": [
+      {
+        "h": "How agriculture recruiting differs from other industries",
+        "p": [
+          "Ag hiring runs on seasons, geography and trust. A grain merchandiser or agronomist is often known by every grower in a county, so a clumsy approach travels quickly, and moving a family to a rural town can matter more than salary. That is why the firms above lean on long tenured recruiters and regional networks rather than job ads alone. If your role sits closer to processing and brands, compare them with our <a href='/agencies/food-and-beverage-headhunters/'>food and beverage headhunters</a>, and for veterinarians and clinic staff see <a href='/agencies/veterinary-recruiting-firms/'>veterinary recruiting firms</a>."
+        ]
+      },
+      {
+        "h": "What to send a recruiter before the first call",
+        "p": [
+          "Write down the crops or species involved, the territory or plant location, whether the role carries a CCA, CDL or pesticide applicator license requirement and the three competitors whose people you would hire tomorrow. Add the compensation range and any housing or vehicle support. For sustainability and land roles, our list of <a href='/agencies/environmental-staffing-agencies/'>environmental staffing agencies</a> may also help, and our overview of <a href='/agencies/staffing-and-recruiting-firms/'>staffing and recruiting firms</a> explains the fee models in more detail."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What do agriculture recruiters charge?",
+        "a": "None of the six publish a fee schedule. Contingency firms such as AgriTalent are paid only when you hire, usually a percentage of first year salary. Retained executive search firms such as Kincannon & Reed charge in stages for a defined search. Get the fee, guarantee period and off limits list in writing."
+      },
+      {
+        "q": "Which recruiter is best for agronomy roles?",
+        "a": "Ag 1 Source, Agri-Associates and AgriTalent all list agronomy, seed and crop input roles. For a senior agronomy or crop protection leader, a retained firm like Kincannon & Reed is the closer fit."
+      },
+      {
+        "q": "Do agriculture recruiters fill farm labor jobs?",
+        "a": "Mostly not. These firms focus on professional, sales, technical and management roles. Seasonal farm labor is usually hired directly, through farm labor contractors or through the H-2A program."
+      },
+      {
+        "q": "How long does an ag search take?",
+        "a": "Expect weeks for a field sales or agronomy role and several months for an executive search. Timing around planting and harvest can add delay, so brief the recruiter early."
+      },
+      {
+        "q": "How did you choose these firms?",
+        "a": "We looked for firms whose own websites show a current agriculture recruiting focus, read each site on November 30, 2026, and dropped firms whose domains were dead, parked or no longer about recruiting. No firm paid to appear."
+      },
+      {
+        "q": "Can my firm be added?",
+        "a": "Yes. Email us through the listing box on this page with a link to your agriculture practice page so we can check it."
+      }
+    ],
+    "related": [
+      {
+        "href": "/agencies/food-and-beverage-headhunters/",
+        "label": "Food and beverage headhunters"
+      },
+      {
+        "href": "/agencies/veterinary-recruiting-firms/",
+        "label": "Veterinary recruiting firms"
+      },
+      {
+        "href": "/agencies/renewable-energy-headhunters/",
+        "label": "Renewable energy headhunters"
+      },
+      {
+        "href": "/agencies/logistics-staffing-agencies/",
+        "label": "Logistics staffing agencies"
+      }
+    ]
   }
 ]
