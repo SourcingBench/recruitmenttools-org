@@ -769,6 +769,16 @@
    "status": "published",
    "slug": "medical-device-recruiters",
    "date": "2026-11-29"
+  },
+  {
+   "id": "rt-034",
+   "family": "industry-agency-list",
+   "keyword": "agriculture recruiters",
+   "volume": 140,
+   "noon_target": null,
+   "status": "published",
+   "slug": "agriculture-recruiters",
+   "date": "2026-11-30"
   }
  ]
 }
