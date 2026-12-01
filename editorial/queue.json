@@ -22,12 +22,14 @@
    "date": "2026-11-07"
   },
   {
-   "id": "rt-003",
-   "family": "agency-list",
-   "keyword": "hr headhunters",
-   "volume": 1300,
-   "noon_target": "/built-for/talent-teams",
-   "status": "queued"
+    "id": "rt-003",
+    "family": "agency-list",
+    "keyword": "hr headhunters",
+    "volume": 1300,
+    "noon_target": "/built-for/talent-teams",
+    "status": "published",
+    "slug": "hr-headhunters",
+    "date": "2026-12-01"
   },
   {
    "id": "rt-004",
