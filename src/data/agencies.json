@@ -11407,5 +11407,224 @@
         "label": "Staffing and recruiting firms"
       }
     ]
+  },
+  {
+    "slug": "hr-headhunters",
+    "short": "HR headhunters",
+    "h1": "HR Headhunters: 7 Human Resources Search Firms Compared for 2026",
+    "seoTitle": "HR Headhunters (2026): 7 Human Resources Search Firms Compared",
+    "description": "Compare 7 HR headhunters, from CHRO search specialists to boutique HR recruiters and staffing groups. See models, fit, caveats, and when to hire HR roles in-house.",
+    "date": "2026-12-01",
+    "updated": "2026-12-01",
+    "lead": "Seven search firms, three distinct tiers of HR hiring. Global C-suite firms handle CHRO and Chief People Officer appointments. HR-only boutiques cover everything from HRBPs to VP of Total Rewards. Large talent solutions groups take on volume, contract, and outsourced HR hiring. We read each firm's own website on December 1, 2026, and the summaries below use only what those sites state.",
+    "shortAnswer": "For a board-level CHRO search, start with <b>Russell Reynolds Associates</b>, <b>DHR Global</b>, or <b>ChapmanCG</b> if the role is global or tied to transformation. For HR leadership in sports, entertainment, media, or nonprofits, <b>CAA Executive Search</b> brings the Hanold Associates HR practice. For HRBP through VP searches across any US industry, <b>HR Search Pros</b> places HR professionals exclusively, and <b>The Christopher Group</b> adds interim and fractional CHRO options. For multiple HR hires or outsourced HR recruiting, <b>LHH Recruitment Solutions</b> offers contingent, contract, and RPO-style models.",
+    "choose": [
+      {
+        "h": "Match the firm to the role level and HR specialty",
+        "p": "A firm that runs CHRO searches for public company boards works a different network than one filling HR Generalist or HRIS Analyst roles. Ask for recent placements at the same level and in the same sub-specialty, such as Total Rewards, Labor Relations, L&D, or Talent Acquisition. A strong Chief People Officer track record does not automatically mean strong HRBP coverage, and the reverse is also true."
+      },
+      {
+        "h": "Decide between retained, contingent, and interim",
+        "p": "Retained search suits confidential, senior, or hard-to-fill HR leadership roles where you want a committed team and a structured process. Contingent recruiting fits mid-level roles where several sources can compete and you pay only on hire. Interim or fractional HR leaders make sense when you need coverage now, such as during a CHRO departure, an acquisition, or a restructuring, while a permanent search runs."
+      },
+      {
+        "h": "Check off-limits conflicts before you sign",
+        "p": "Large search firms often agree not to recruit from their current clients. If your ideal CHRO works at one of the firm's clients, that candidate pool may be closed to them. Ask directly which companies are off-limits for your search and how long those restrictions last. Boutiques with smaller client lists sometimes have fewer conflicts in a given industry."
+      },
+      {
+        "h": "Confirm who actually runs the search",
+        "p": "The partner who pitches the work is not always the person who calls candidates. Ask who will source, who will interview, and who will present the shortlist. Get names in the engagement letter, and ask how many active searches that person is carrying. Firms that emphasize senior partner execution should be able to show it in writing."
+      }
+    ],
+    "firms": [
+      {
+        "id": "caa-executive-search",
+        "name": "CAA Executive Search",
+        "url": "https://www.caa.com/executive-search/",
+        "parent": "Creative Artists Agency",
+        "model": "Retained executive search and leadership advisory",
+        "hq": "Los Angeles, California (with HR practice rooted in Hanold Associates)",
+        "bestFor": "HR and people leadership searches in sports, entertainment, media, financial services, hospitality, and nonprofits",
+        "summary": "CAA Executive Search added a dedicated HR search capability through the 2024 acquisition of Hanold Associates HR Executive Search. It recruits across Human Resources, Chief People Officers, Total Rewards, Talent Acquisition, Compensation, Talent Management, Learning and Development, and Labor Relations. Its client sectors include sports, entertainment, media, financial services, hospitality, and nonprofits.",
+        "good": [
+          "Strong fit when you need an HR leader who understands talent-driven, high-visibility organizations.",
+          "The breadth of HR sub-functions covered means one firm can handle a CPO search and a Total Rewards or Labor Relations search."
+        ],
+        "watch": [
+          "As part of a large agency with wide client relationships, ask early about off-limits companies in your sector.",
+          "Confirm which team members from the HR practice will run your search day to day."
+        ]
+      },
+      {
+        "id": "the-christopher-group",
+        "name": "The Christopher Group",
+        "url": "https://tcgco.com/",
+        "parent": "",
+        "model": "Retained HR executive search, interim HR leaders, fractional CHROs, and HR advisory",
+        "hq": "Ohio, United States",
+        "bestFor": "Middle-market, private equity, and family-owned companies that need permanent, interim, or fractional HR leadership",
+        "summary": "Founded in 1998, The Christopher Group is a boutique firm dedicated to what it calls Agile HR Business Solutions. It offers retained HR executive search, interim HR leaders, fractional CHROs, and HR advisory. Clients include large corporations, middle-market companies, private equity firms, family-owned enterprises, and closely-held businesses.",
+        "good": [
+          "Useful when you are not sure yet whether you need a full-time CHRO.",
+          "You can start with an interim or fractional leader and move to a retained search without switching firms."
+        ],
+        "watch": [
+          "A boutique can offer focused attention but has a smaller bench than a global firm.",
+          "For international HR searches, ask how they cover candidates outside the US."
+        ]
+      },
+      {
+        "id": "hr-search-pros",
+        "name": "HR Search Pros",
+        "url": "https://hrsearchpros.com/",
+        "parent": "",
+        "model": "Retained HR executive search and contract staffing",
+        "hq": "Wills Point, Texas",
+        "bestFor": "US companies hiring HR professionals from Generalist and HRBP up to CHRO",
+        "summary": "HR Search Pros places Human Resources professionals exclusively, across US industries including manufacturing, pharma, consumer goods, biotech, financial services, tech, aerospace, and retail. Levels range from Specialist, Generalist, and HRBP up to VP, SVP, EVP, and CHRO. Specialties include Total Rewards, Compensation, Benefits, HRIS, OD, L&D, Payroll, and Change Management.",
+        "good": [
+          "An HR-only focus means recruiters speak the language of HRIS, comp design, and OD.",
+          "A good option when you need specialist roles that generalist recruiters struggle to assess."
+        ],
+        "watch": [
+          "Coverage is described as US-wide, so global or multi-country searches may need another partner.",
+          "Clarify whether a given role will run as retained search or contract staffing, since terms differ."
+        ]
+      },
+      {
+        "id": "chapmancg",
+        "name": "ChapmanCG",
+        "url": "https://www.chapmancg.com/",
+        "parent": "",
+        "model": "Global retained executive search for People, HR, and Transformation leadership",
+        "hq": "Global (Singapore, London, New York, Sydney hubs)",
+        "bestFor": "Multinationals hiring Chief People Officers, senior HR teams, or transformation leaders across regions",
+        "summary": "ChapmanCG runs retained executive search focused on Chief People Officers, senior HR teams, and transformation leaders globally. It also covers Board, CEO, corporate functions, and Private Equity portfolio leadership. The firm operates from hubs in Singapore, London, New York, and Sydney.",
+        "good": [
+          "Well suited to regional HR leader searches, such as an APAC or EMEA HR head, where you need candidates who have run HR across several countries."
+        ],
+        "watch": [
+          "The focus is senior and global, so it is not the right call for a single HR Generalist hire.",
+          "Confirm which hub will lead your search and how regional teams coordinate."
+        ]
+      },
+      {
+        "id": "russell-reynolds-associates",
+        "name": "Russell Reynolds Associates",
+        "url": "https://www.russellreynolds.com/en/expertise/functions/human-resources",
+        "parent": "",
+        "model": "Retained C-suite search, board advisory, and succession consulting",
+        "hq": "New York, New York (277 Park Avenue)",
+        "bestFor": "Board-level CHRO appointments and C-suite succession planning",
+        "summary": "Russell Reynolds Associates is a global executive search and leadership advisory firm headquartered at 277 Park Avenue in New York. Its dedicated Human Resources functional practice advises boards and CEOs on CHRO appointments, C-suite succession, and leadership assessment.",
+        "good": [
+          "A strong choice when the board is directly involved, or when the CHRO search sits inside a broader succession or assessment project."
+        ],
+        "watch": [
+          "Large global client lists can mean more off-limits restrictions.",
+          "Expect a process built for senior roles rather than HR manager or specialist hiring."
+        ]
+      },
+      {
+        "id": "dhr-global",
+        "name": "DHR Global",
+        "url": "https://www.dhrglobal.com/",
+        "parent": "",
+        "model": "Retained executive search and leadership consulting",
+        "hq": "Chicago, Illinois (160+ global partners across 60+ markets)",
+        "bestFor": "Senior HR searches where you want a senior partner closely involved",
+        "summary": "DHR Global describes itself as a top-50 global executive search and talent advisory firm, headquartered in Chicago with 160+ global partners across 60+ markets. It runs a dedicated Human Resources practice alongside Board, CEO, and functional searches. The firm emphasizes direct senior partner execution.",
+        "good": [
+          "Good fit for companies that want global reach without handing the search to junior staff.",
+          "The broader Board and CEO practice helps when the CHRO hire is tied to leadership changes."
+        ],
+        "watch": [
+          "Hold the firm to its senior partner emphasis by naming the lead partner in the contract.",
+          "As with any large firm, ask about off-limits clients in your industry."
+        ]
+      },
+      {
+        "id": "lhh-recruitment-solutions",
+        "name": "LHH Recruitment Solutions",
+        "url": "https://www.lhh.com/en-us/about-us",
+        "parent": "The Adecco Group",
+        "model": "Contingent, retained, contract staffing, and outsourced recruitment solutions",
+        "hq": "Jacksonville, Florida / Zurich, Switzerland (The Adecco Group)",
+        "bestFor": "Single HR hires, HR team builds, contract HR staff, and outsourced HR hiring",
+        "summary": "LHH, part of The Adecco Group, has over 50 years in talent solutions combining recruitment, leadership development, coaching, and outplacement. It supports single HR hires, team staffing, and outsourced HR hiring. Engagement models include contingent, retained, contract staffing, and outsourced recruitment.",
+        "good": [
+          "Flexible when your needs change mid-year, for example contract HR staff during a system rollout, then permanent hires afterward.",
+          "Useful for building out an HR team rather than filling one seat."
+        ],
+        "watch": [
+          "A large organization means your experience depends on the local team.",
+          "Ask whether your recruiter specializes in HR roles or covers many functions."
+        ]
+      }
+    ],
+    "inhouse": {
+      "h": "When to run an HR search in-house instead",
+      "p": [
+        "Many HR roles do not need a headhunter. HR Generalists, HR Coordinators, HRBPs, and recruiting managers are often easier to find than senior leaders, and your own talent team already knows how to assess them. Paying a 20-30% agency fee on these hires adds up quickly, especially if you are building out an HR function with several openings in the same year.",
+        "In-house works best when the role has a clear profile, the candidate pool is reachable, and you have someone with time to run outreach and screening. It also helps when confidentiality is not a concern. If you are replacing a sitting CHRO quietly, or need a leader from a small pool of passive candidates, a retained firm still earns its fee.",
+        "For the roles you keep in-house, sourcing and outreach are usually the bottleneck. Tools such as <a href='https://noon.ai/built-for/talent-teams'>Noon's AI sourcing platform for talent teams</a> handle candidate sourcing with AI and send personalized email and SMS outreach, so a lean team can build a pipeline without an agency. Noon is free to start, with paid plans quoted per team. Keep agency budget for the searches where networks, discretion, or board involvement matter most."
+      ]
+    },
+    "sections": [
+      {
+        "h": "Typical HR headhunter fee structures and timelines",
+        "p": [
+          "Retained search firms usually charge a fee based on the hire's first-year cash compensation, paid in installments: at kickoff, at shortlist, and at placement. Contingent recruiters charge only when you hire, and the 20-30% range is a common reference point for agency fees, though exact terms vary by firm and role. Interim and fractional HR leaders are typically billed by day, month, or project. Always confirm what triggers each payment, what happens if the hire leaves early, and whether expenses are billed separately.",
+          "Timelines depend on seniority. Specialist and HRBP roles may close quickly, while CHRO searches involving board interviews and assessment take considerably longer. Build in time for reference checks and notice periods. For a broader view of agency models beyond HR, see our guide to <a href='/agencies/staffing-and-recruiting-firms/'>staffing and recruiting firms</a>."
+        ]
+      },
+      {
+        "h": "Preparing a CHRO or HRBP search brief",
+        "p": [
+          "A good brief saves weeks. State why the role exists now: growth, turnaround, acquisition, or a planned succession. List the three or four outcomes expected in the first year, such as redesigning compensation, launching an HRIS, or rebuilding talent acquisition. Name the reporting line, team size, and who sits on the interview panel. For HRBPs, describe the business unit they will support and its leaders.",
+          "Be honest about compensation, location, and travel. Share your employer brand materials so the firm pitches the role accurately. If candidates keep declining, the problem may be your story rather than the search, and a partner from our list of <a href='/agencies/recruitment-marketing-agencies/'>recruitment marketing agencies</a> can help sharpen it."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is an HR headhunter?",
+        "a": "An HR headhunter is a recruiter or search firm that finds candidates for Human Resources roles, from HR Generalists and HRBPs to Chief People Officers. Some firms recruit only HR professionals. Others run HR practices inside broader executive search firms."
+      },
+      {
+        "q": "Should I use a retained or contingent firm for a CHRO search?",
+        "a": "Most companies use retained search for CHRO roles because the search is senior, often confidential, and depends on reaching passive candidates. Contingent recruiting is more common for mid-level HR roles."
+      },
+      {
+        "q": "Which firms on this list place HR professionals exclusively?",
+        "a": "HR Search Pros states that it places Human Resources professionals exclusively. The Christopher Group and ChapmanCG are focused on HR and people leadership, while the others run HR practices within broader firms."
+      },
+      {
+        "q": "Can I hire an interim or fractional CHRO?",
+        "a": "Yes. The Christopher Group offers interim HR leaders and fractional CHROs, and LHH offers contract staffing. Interim leaders are useful during transitions, acquisitions, or while a permanent search runs."
+      },
+      {
+        "q": "When should I skip the headhunter for HR roles?",
+        "a": "Consider hiring in-house for HR Generalists, Coordinators, HRBPs, and recruiting managers when the profile is clear and your team has time for sourcing and outreach. Save agency fees for senior, confidential, or hard-to-fill searches."
+      }
+    ],
+    "related": [
+      {
+        "href": "/agencies/staffing-and-recruiting-firms/",
+        "label": "Staffing and recruiting firms"
+      },
+      {
+        "href": "/agencies/recruitment-marketing-agencies/",
+        "label": "Recruitment marketing agencies"
+      },
+      {
+        "href": "/agencies/medical-device-recruiters/",
+        "label": "Medical device recruiters"
+      },
+      {
+        "href": "/agencies/agriculture-recruiters/",
+        "label": "Agriculture recruiters"
+      }
+    ]
   }
 ]
