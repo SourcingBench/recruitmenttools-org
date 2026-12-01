@@ -591,7 +591,9 @@
    "keyword": "staffing agencies in fort worth",
    "volume": 4400,
    "noon_target": "/built-for/staffing-agencies",
-   "status": "queued"
+   "status": "published",
+   "slug": "staffing-agencies-in-fort-worth",
+   "date": "2026-12-01"
   },
   {
    "id": "rt-pm-029",
