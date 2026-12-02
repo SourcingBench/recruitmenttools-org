@@ -604,7 +604,9 @@
    "keyword": "staffing agencies in kansas city",
    "volume": 4400,
    "noon_target": null,
-   "status": "queued"
+   "status": "published",
+   "slug": "staffing-agencies-in-kansas-city",
+   "date": "2026-12-02"
   },
   {
    "id": "rt-pm-030",
