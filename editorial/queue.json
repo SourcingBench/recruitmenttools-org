@@ -37,7 +37,9 @@
    "keyword": "engineering headhunters",
    "volume": 720,
    "noon_target": "/product/ai-sourcer",
-   "status": "queued"
+   "status": "published",
+   "slug": "engineering-headhunters",
+   "date": "2026-12-02"
   },
   {
    "id": "rt-005",

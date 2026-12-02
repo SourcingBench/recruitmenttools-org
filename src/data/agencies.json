@@ -11885,5 +11885,255 @@
         "label": "Logistics staffing agencies"
       }
     ]
+  },
+  {
+    "slug": "engineering-headhunters",
+    "short": "Engineering headhunters",
+    "h1": "Engineering headhunters: 8 firms sorted by the engineer you need, from CTO searches to plant floors and global project sites",
+    "seoTitle": "Engineering Headhunters (2026): 8 Firms by Engineer Type",
+    "description": "Eight engineering headhunters sorted by the engineer you need: software leaders, AEC talent, plant engineers, global project crews and veteran technicians.",
+    "date": "2026-12-02",
+    "updated": "2026-12-02",
+    "lead": "A regional water utility needs three hires before spring. The first is a VP of Engineering to rebuild its customer billing software. The second is a process engineer for a treatment plant upgrade. The third is two maintenance technicians who can troubleshoot pumps and controls on night shift. No single headhunter is the right call for all three, and most lists of engineering recruiters never say which of those searches a firm actually runs. This guide sorts eight firms by the engineer and level each one targets, using their own websites, read on December 2, 2026. The order runs from software engineering leadership to architecture and engineering (AEC) professionals, then global energy and project engineers, industrial leaders, military-trained technicians, and finally broad permanent and contract desks.",
+    "shortAnswer": "For a CTO or VP Engineering, start with <b>Riviera Partners</b>. For principals, project directors and MEP or structural engineers at design firms, use <b>Kaye/Bassman International</b>. <b>NES Fircroft</b> staffs contract and permanent engineers on energy, mining and infrastructure projects worldwide. <b>ZRG Partners</b> handles senior industrial and manufacturing leadership. <b>Orion Talent</b> recruits veterans for maintenance, quality and operations roles. For volume across permanent and contract engineering, compare <b>Hays</b> and <b>Michael Page</b>. <b>Motion Recruitment</b> fits embedded, robotics and mechanical roles inside tech teams.",
+    "choose": [
+      {
+        "h": "Name the level before the discipline.",
+        "p": "A search for a director of engineering and a contract desk filling CAD roles work differently and bill differently. Decide whether you are buying a leader, an individual contributor or a crew, then shortlist firms built for that."
+      },
+      {
+        "h": "Ask what the firm means by engineer.",
+        "p": "At Riviera the word means software engineering leadership. At Kaye/Bassman it means architects and civil or MEP engineers. At Orion it often means a technician trained in the military. Same word, three separate candidate pools."
+      },
+      {
+        "h": "Check where the work happens.",
+        "p": "If the job sits on a project abroad or needs a visa, employer of record and mobility services matter more than a familiar brand name at home."
+      },
+      {
+        "h": "Separate search from supply.",
+        "p": "Executive firms deliver a shortlist. Contract desks deliver people on payroll who can start soon. If you need both, use two vendors rather than stretching one past its model."
+      }
+    ],
+    "firms": [
+      {
+        "id": "kaye-bassman",
+        "name": "Kaye/Bassman International",
+        "url": "https://www.kbic.com/recruiting/architecture-engineering-recruiters",
+        "parent": "Kaye/Bassman International",
+        "model": "Executive search and professional recruitment",
+        "hq": "Single-site U.S. search firm; city not stated on the pages read",
+        "bestFor": "Architecture and engineering firms hiring principals, project directors and senior technical staff",
+        "summary": "Kaye/Bassman's architecture and engineering team places mid-level to executive talent. Its role list runs from CEOs and principals to project directors, BIM managers and structural, civil, geotechnical and MEP engineers. The page cites more than 5,000 searches in those fields. The firm has run executive search since 1981 and says its process and terms flex to each search.",
+        "good": [
+          "Covers both AEC leadership and senior technical roles",
+          "Sister practices in construction, industrial and energy"
+        ],
+        "watch": [
+          "Not set up for entry-level or hourly technical hiring",
+          "Ask which consultant owns your discipline"
+        ]
+      },
+      {
+        "id": "riviera-partners",
+        "name": "Riviera Partners",
+        "url": "https://www.rivierapartners.com/practices/",
+        "parent": "Riviera Partners",
+        "model": "Executive search, team builds (Paragon) and talent advisory",
+        "hq": "Offices listed in San Francisco, Los Angeles, Bozeman, New York City, Providence and London",
+        "bestFor": "Venture-backed, PE-backed and public companies hiring CTOs, VPs of Engineering and other technical executives",
+        "summary": "Riviera places technical executive leaders only, in product, software engineering, IT, AI/ML/data, security and design. It has worked since 2001, lists more than 120 team members and says it has placed talent in over 25 countries. Its Paragon practice builds technical teams at scale. Industry coverage includes industrials and manufacturing as well as climate, energy and utilities.",
+        "good": [
+          "Separate teams for venture, PE-backed and public companies",
+          "Paragon can staff the team under a new leader"
+        ],
+        "watch": [
+          "No civil, hardware or plant engineering focus",
+          "Firm warns of impersonators, so verify any outreach"
+        ]
+      },
+      {
+        "id": "nes-fircroft",
+        "name": "NES Fircroft",
+        "url": "https://www.nesfircroft.com/engineering-pro/",
+        "parent": "NES Fircroft",
+        "model": "Contract staffing, permanent hire, executive search, employer of record, global mobility and managed solutions",
+        "hq": "Global offices across Africa, Asia, Europe, the Middle East, the Americas and Oceania",
+        "bestFor": "Project owners staffing energy, mining, chemicals, data center and infrastructure work across borders",
+        "summary": "NES Fircroft's industry menus cover oil and gas from upstream through LNG and downstream. They also cover power, nuclear, hydrogen, solar, wind, battery storage, mining, chemicals and data centres. Beyond contract and permanent hiring, it offers employer of record, immigration and L1 visa services, MSP, RPO and rate benchmarking. Listed US locations include Texas, Louisiana, Alaska and California.",
+        "good": [
+          "Mobility and compliance support for engineers working abroad",
+          "Detailed sub-sector coverage inside energy"
+        ],
+        "watch": [
+          "Built around projects and contractors more than one-off executive hires",
+          "EngineeringPro is a newsletter, not a separate hiring service"
+        ]
+      },
+      {
+        "id": "zrg-partners",
+        "name": "ZRG Partners",
+        "url": "https://www.zrgpartners.com/industries/industrial",
+        "parent": "ZRG Partners",
+        "model": "Executive search, interim and fractional leadership, project consulting, assessments and embedded recruiting",
+        "hq": "Global locations; headquarters not stated on the page read",
+        "bestFor": "Manufacturing, automotive, aerospace and chemicals companies hiring plant, operations and engineering leaders",
+        "summary": "ZRG's industrial practice fills critical leadership roles in aerospace and defense, automotive, chemicals, diversified manufacturing, mining, energy, construction and logistics. It also runs a separate architecture, engineering and construction specialty. Beyond search, ZRG supplies interim and fractional leaders and embedded recruiters on enterprise, multi-country or on-demand terms. Nate Frank, president of executive search, is listed on the industrial team.",
+        "good": [
+          "Interim leaders can cover a plant gap during the search",
+          "Embedded recruiters for a hiring wave below the executive level"
+        ],
+        "watch": [
+          "Leadership focus, so individual plant engineers may fall outside scope",
+          "Check ZRG's scam guidance before replying to messages"
+        ]
+      },
+      {
+        "id": "orion-talent",
+        "name": "Orion Talent",
+        "url": "https://www.oriontalent.com/talent-solutions/industries/manufacturing/",
+        "parent": "Orion Talent",
+        "model": "Military search, hiring conferences, RPO, HirePurpose military sourcing and HireSkills workforce development",
+        "hq": "200 Golden Oak Ct, Suite 300, Virginia Beach, VA 23452",
+        "bestFor": "Plants hiring maintenance technicians, quality engineers, production supervisors and operations leaders with military backgrounds",
+        "summary": "Orion says more than 20,000 of its candidates have been hired into manufacturing roles since 1991. Its pipeline is military. It covers maintenance technicians trained on electrical, mechanical and electronic systems, quality improvement leaders, logistics staff, electricians and production supervisors used to shift work. Employers can join hiring conferences or schedule an on demand virtual hiring event.",
+        "good": [
+          "Candidates tagged by background, including Navy nuclear and electronics",
+          "Fits sites from labor-intensive lines to semiconductor fabs"
+        ],
+        "watch": [
+          "Start dates follow military separation dates, so plan ahead",
+          "Less relevant for software or design firm roles"
+        ]
+      },
+      {
+        "id": "hays-engineering",
+        "name": "Hays",
+        "url": "https://www.hays.com/en-US/recruitment/engineering",
+        "parent": "Hays PLC",
+        "model": "Permanent recruitment, temporary and contract staffing, MSP, RPO, direct sourcing and statement of work services",
+        "hq": "US offices; global network of country sites",
+        "bestFor": "Employers who need permanent and contract engineers from one vendor, from CFD specialists to electrical leads",
+        "summary": "Hays US frames engineering hiring around a project's life: design and innovate, build and deliver, operate and maintain, assure and improve. The page names computational fluid dynamics specialists and electrical engineering leaders as examples of who it places. Employers can hire permanent staff or contract specialists. They can also move to MSP, contractor management and total workforce programs.",
+        "good": [
+          "Permanent, contract and program services under one roof",
+          "Explicit coverage of operations and maintenance, not only design"
+        ],
+        "watch": [
+          "Broad desk, so ask how deep its bench is in your discipline",
+          "Program services make more sense at volume"
+        ]
+      },
+      {
+        "id": "michael-page-engineering",
+        "name": "Michael Page",
+        "url": "https://www.michaelpage.com/jobs/engineering-manufacturing",
+        "parent": "Michael Page (trading name of Michael Page International Inc.)",
+        "model": "Permanent and contract hiring, executive search and outsourcing",
+        "hq": "US principal place of business at 1156 Avenue of the Americas, 5th Floor, New York, NY 10036; 100+ offices across 34 countries",
+        "bestFor": "Manufacturers in the Northeast and Midwest hiring mid-level engineering and production professionals",
+        "summary": "Michael Page's engineering and manufacturing board showed 1,448 jobs when read, 1,379 of them in the USA. Massachusetts (233), Ohio (155) and New Hampshire (60) were among the deepest pockets. The firm says it has placed talent for over 50 years. It lists construction, manufacturing and technology among the US industries it serves.",
+        "good": [
+          "Large live job board shows where its engineering desks are active",
+          "Executive search available when a role moves up a level"
+        ],
+        "watch": [
+          "Coverage is thinner outside its strongest states",
+          "Confirm whether your role is a permanent or contract placement"
+        ]
+      },
+      {
+        "id": "motion-recruitment",
+        "name": "Motion Recruitment",
+        "url": "https://motionrecruitment.com/tech-jobs/mechanical-engineering",
+        "parent": "Motion Recruitment",
+        "model": "IT staffing on contract and permanent terms, IT consulting and telecom solutions",
+        "hq": "Recruiters across North America; offices on its locations page",
+        "bestFor": "Tech and hardware companies hiring mechanical, embedded, robotics and automation engineers alongside software staff",
+        "summary": "Motion is a tech recruiter with more than three decades in the market. Its embedded and robotics group lists mechanical engineering beside embedded, robotics, C++ and RPA/IoT/automation roles. Job filters include CAD/GIS. The firm also publishes a 2027 Tech Salary Guide covering more than 100 tech roles.",
+        "good": [
+          "Mechanical engineers recruited by the same desk as embedded and software roles",
+          "Contract roles for short-term or project needs"
+        ],
+        "watch": [
+          "Tech company lens, so heavy industry and civil roles fit elsewhere",
+          "Check which recruiter specializes in hardware"
+        ]
+      }
+    ],
+    "inhouse": {
+      "h": "When to source engineers yourself",
+      "p": [
+        "Headhunters justify their fee on confidential executive searches, cross-border projects and roles where the right candidates are not looking. The fee is harder to justify when you keep rehiring the same individual contributor, such as a third controls engineer at a plant or another BIM specialist. In those cases your own team already knows the profile, the salary band and the technical screen.",
+        "Recruiting engineers in-house takes a hiring manager who will run technical interviews, a recruiter who owns the pipeline, and a way to reach engineers who are not applying. Teams recruiting in-house can also use AI sourcing tools for that last step. For example, <a href='https://noon.ai/product/ai-sourcer' target='_blank' rel='noopener'>an AI sourcing agent like Noon</a> finds candidates beyond LinkedIn and runs personalized email and SMS outreach. It is free to start, and paid plans are quoted per team.",
+        "Most employers that bring engineering hiring in-house still keep one search firm for leadership roles and one contract partner for project surges. If you are hiring the internal recruiter first, our <a href='/agencies/hr-headhunters/'>HR headhunters guide</a> covers firms that place talent acquisition leaders."
+      ]
+    },
+    "sections": [
+      {
+        "h": "Leadership searches: software executives versus AEC principals",
+        "p": [
+          "A VP of Engineering at a startup and a principal engineer at a design firm both carry the engineering title, but they come from different networks. <a href='https://www.rivierapartners.com/about/' target='_blank' rel='noopener'>Riviera's about page</a> says the firm works solely on technical executive leadership. It also describes proprietary search technology called SutroX. If your board wants a CTO, Riviera is the more natural fit.",
+          "For design and engineering firms, the <a href='https://www.kbic.com/recruiting/architecture-engineering-recruiters' target='_blank' rel='noopener'>Kaye/Bassman AEC page</a> lists the titles those firms actually hire, from managing director to geotechnical engineer. The <a href='https://www.kbic.com/' target='_blank' rel='noopener'>Kaye/Bassman homepage</a> also shows separate construction and ConTech practices. For more firms that focus on design talent, see our <a href='/agencies/architecture-recruiting-firms/'>architecture recruiting firms guide</a>."
+        ]
+      },
+      {
+        "h": "Plant floors and project sites",
+        "p": [
+          "Industrial hiring splits by level. <a href='https://www.zrgpartners.com/industries/industrial' target='_blank' rel='noopener'>ZRG</a> works at the top, recruiting plant and operations leaders, and can place an interim leader while the search runs. <a href='https://www.oriontalent.com/talent-solutions/industries/manufacturing/' target='_blank' rel='noopener'>Orion</a> works the technician and supervisor layer, and its <a href='https://www.oriontalent.com/contact/' target='_blank' rel='noopener'>contact form</a> sorts candidates by background, such as electronics, mechanical or Navy nuclear. Automotive plants can also compare our <a href='/agencies/automotive-staffing-agencies/'>automotive staffing agencies guide</a>.",
+          "Project engineers on global programs need a vendor that handles payroll and visas as well as sourcing. <a href='https://www.nesfircroft.com/about-us/' target='_blank' rel='noopener'>NES Fircroft</a> lists employer of record, global mobility and L1 visa services alongside its energy coverage. Two related guides go further on energy: <a href='/agencies/oil-and-gas-recruitment-agencies/'>oil and gas recruitment agencies</a> and <a href='/agencies/renewable-energy-headhunters/'>renewable energy headhunters</a>."
+        ]
+      },
+      {
+        "h": "Broad desks: what Hays, Michael Page and Motion each cover",
+        "p": [
+          "The three generalists differ in emphasis. The <a href='https://www.hays.com/en-US' target='_blank' rel='noopener'>Hays US homepage</a> lists engineering beside construction, technology and life sciences, with workforce programs for larger buyers. The <a href='https://www.michaelpage.com/about-us' target='_blank' rel='noopener'>Michael Page about page</a> describes permanent, contract, executive search and outsourcing services. Its job board shows where its engineering desks are busiest.",
+          "<a href='https://motionrecruitment.com/about' target='_blank' rel='noopener'>Motion</a> comes at engineering from the tech side. That suits a robotics or devices company hiring a mechanical engineer who will sit next to firmware developers. If the role is electrical or aerospace hardware, our <a href='/agencies/electrical-staffing-agencies/'>electrical staffing agencies</a> and <a href='/agencies/aerospace-staffing-agencies/'>aerospace staffing agencies</a> guides list more specialized options."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between an engineering headhunter and an engineering staffing agency?",
+        "a": "A headhunter usually runs a search for one permanent hire, often at senior level, and presents a shortlist. A staffing agency places contract or temporary engineers who may stay on its payroll. Several firms here, including Hays and NES Fircroft, offer both models."
+      },
+      {
+        "q": "Which firm should I call for a CTO or VP of Engineering?",
+        "a": "Riviera Partners is the clearest fit among these eight. It focuses solely on technical executive leadership, with separate teams for venture-backed, PE-backed and public companies."
+      },
+      {
+        "q": "Can a headhunter staff engineers on overseas projects?",
+        "a": "Yes, if it handles more than sourcing. NES Fircroft lists employer of record, assignment support, immigration services and L1 visa solutions, which cover the payroll and compliance side of cross-border work."
+      },
+      {
+        "q": "Are veterans a realistic pipeline for manufacturing roles?",
+        "a": "Orion Talent says more than 20,000 of its candidates have been hired into manufacturing since 1991. It recruits for maintenance, quality, logistics and production supervision roles, among others."
+      },
+      {
+        "q": "How do I know a recruiter's message is genuine?",
+        "a": "Riviera and ZRG both publish scam warnings on their sites. Riviera says it does not ask for sensitive information through unsolicited texts or messaging apps. If in doubt, contact the firm through its official website."
+      },
+      {
+        "q": "Do these firms publish their fees?",
+        "a": "None of the pages we read on December 2, 2026 listed fees or markups. Ask each firm for its terms in writing, and compare retained, contingency and contract rates side by side."
+      }
+    ],
+    "related": [
+      {
+        "href": "/agencies/architecture-recruiting-firms/",
+        "label": "Architecture recruiting firms"
+      },
+      {
+        "href": "/agencies/oil-and-gas-recruitment-agencies/",
+        "label": "Oil and gas recruitment agencies"
+      },
+      {
+        "href": "/agencies/renewable-energy-headhunters/",
+        "label": "Renewable energy headhunters"
+      },
+      {
+        "href": "/agencies/automotive-staffing-agencies/",
+        "label": "Automotive staffing agencies"
+      }
+    ]
   }
 ]
