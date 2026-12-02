@@ -12135,5 +12135,287 @@
         "label": "Automotive staffing agencies"
       }
     ]
+  },
+  {
+    "slug": "staffing-agencies-in-kansas-city",
+    "short": "Staffing agencies in Kansas City",
+    "h1": "9 Staffing Agencies in Kansas City, from North Kansas City and Midtown to Johnson County",
+    "seoTitle": "Staffing Agencies in Kansas City (2026): 9 Metro Offices",
+    "description": "Compare 9 staffing agencies in Kansas City, from North Kansas City and the Northland to Midtown, KCK and Johnson County, with addresses, job lines and cautions.",
+    "date": "2026-12-02",
+    "updated": "2026-12-02",
+    "lead": "A warehouse manager in Lenexa needs pickers by Monday and has three agency tabs open: one office on Simpson Avenue in Kansas City, Kansas, one on West 116th Street a few miles away, and one across State Line Road on Swift Street in North Kansas City. The state line matters less than the drive, the job lines each office actually staffs, and who handles payroll. This guide compares nine Kansas City metro offices on both sides of the line, using only what each firm's own location page said on December 2, 2026. It covers addresses, the categories each one names, and the cautions worth raising before you sign.",
+    "shortAnswer": "For the broadest category list plus onsite, MSP and employer of record options, start with <b>Staffmark</b> in the Northland. For warehouse and manufacturing crews, compare <b>Labor Solutions</b> in North Kansas City with <b>Alliance Workforce</b> in KCK and Olathe. For coverage across many metro branches on both sides of State Line, look at <b>LSI Staffing</b>. If payroll accuracy is your main worry, <b>Top Notch Personnel</b> in Overland Park advertises a one-hour fix.",
+    "choose": [
+      {
+        "h": "Start with the drive, not the state",
+        "p": "Workers commute to your dock, not to a state. Pick offices whose recruiting area overlaps your shift times and bus routes, whether they sit in the Northland, Midtown or Johnson County."
+      },
+      {
+        "h": "Match the job lines it names",
+        "p": "Each firm below lists specific categories on its page. If your role is not on that list, ask for recent placements in that role before trusting the office with it."
+      },
+      {
+        "h": "Ask for the bill rate broken out",
+        "p": "None of these pages publishes client pricing. Request the markup split into worker pay, payroll taxes, insurance and firm margin."
+      },
+      {
+        "h": "Get the conversion terms in writing",
+        "p": "Temp-to-hire is common here. Know the hours or weeks before you can hire a worker without a fee."
+      },
+      {
+        "h": "Check how the office handles safety",
+        "p": "For forklift, cherry picker and line work, ask who trains, who supplies PPE and who reports injuries. Labor Solutions, for one, names safety and compliance as a service."
+      }
+    ],
+    "firms": [
+      {
+        "id": "staffmark",
+        "name": "Staffmark",
+        "url": "https://staffmark.com/locations/kansas-city-mo/",
+        "parent": "Staffmark",
+        "model": "Temp, temp-to-hire and direct hire, plus onsite, RPO, MSP, payrolling and EOR",
+        "hq": "1300 NW Briarcliff Parkway, Kansas City, MO 64116 (Briarcliff, Northland), (816) 531-9550",
+        "bestFor": "Employers who want one firm across industrial and office roles",
+        "summary": "Staffmark's Kansas City page lists an office on NW Briarcliff Parkway in the Northland. Its category list is wide: skilled trades, light industrial, manufacturing and logistics, administrative, accounting, finance, HR, sales, marketing, technology and engineering. It also offers onsite, RPO, MSP, payrolling and employer of record services. The page posts local jobs with pay, such as a Warehouse Associate at $16.50/hr (64161), a Cherry Picker Operator at $19.50/hr and a Car Porter at $18/hr. A Job Fest promotion for workers putting in 32+ hours a week runs through 12/13/26.",
+        "good": [
+          "Broadest category list of the nine",
+          "Posts local pay rates you can benchmark"
+        ],
+        "watch": [
+          "Client pricing is not published",
+          "Job Fest incentive ends 12/13/26, so ask how attendance holds after"
+        ]
+      },
+      {
+        "id": "adecco-kansas-city",
+        "name": "Adecco Staffing",
+        "url": "https://www.adecco.com/en-us/locations/missouri/kansas-city/adecco-staffing-kansas-city-mo-adus_020896",
+        "parent": "Adecco (Adecco Group)",
+        "model": "Temporary staffing, permanent recruitment, MSP, MVP and onsite management",
+        "hq": "2427 Burlington Street, Suite 205, Kansas City, MO 64116 (North Kansas City area), 816-587-1233, Mon-Fri 8-5",
+        "bestFor": "Larger employers wanting a global firm with program management options",
+        "summary": "Adecco's Kansas City branch sits on Burlington Street in the North Kansas City area and keeps Monday to Friday, 8 to 5 hours, according to its page. The listed solutions are temporary staffing, permanent recruitment, MSP, MVP and onsite management, which suits sites that want an on-premises coordinator or a managed vendor program. The page also carries a scam warning: Adecco says it never asks for payment, and real emails end in @adeccona.com or @adeccogroup.com.",
+        "good": [
+          "Onsite management and MSP listed",
+          "Clear, published scam guidance"
+        ],
+        "watch": [
+          "Page names solutions, not specific local job lines",
+          "No published pricing"
+        ]
+      },
+      {
+        "id": "elwood-staffing",
+        "name": "Elwood Staffing",
+        "url": "https://www.elwoodstaffing.com/contact-us-and-locations/MO/Kansas-City",
+        "parent": "Elwood Staffing",
+        "model": "Branch staffing with Professional, Skill Staff and Tradesmen divisions",
+        "hq": "Kansas City North office, 5506 NE Antioch Rd, Kansas City, MO 64119 (Northland), call/text 816.920.7660; metro branch in Belton, MO",
+        "bestFor": "Northland and south metro sites wanting a large national network",
+        "summary": "Elwood's Kansas City North office is on NE Antioch Road, and you can call or text it, according to its page. The firm lists 285+ US service locations, with corporate headquarters at 4111 Central Avenue in Columbus, Indiana, and a second Missouri metro branch in Belton. Divisions named on the site are Elwood Professional, Elwood Skill Staff and Tradesmen, which gives an employer a route for office, skilled and trades roles under one brand.",
+        "good": [
+          "Text-friendly Northland branch",
+          "Belton branch covers the south metro"
+        ],
+        "watch": [
+          "Ask which divisions actually staff from the Antioch office",
+          "No published pricing"
+        ]
+      },
+      {
+        "id": "lsi-staffing",
+        "name": "LSI Staffing",
+        "url": "https://lsistaffing.com/kansas-city-kansas",
+        "parent": "LSI Staffing",
+        "model": "Multi-branch regional staffing, with HirePrinciple and One:One in its family",
+        "hq": "710 Simpson Ave, Kansas City, KS 66101, 913.717.4048, Mon-Fri 8-5; metro branches in Olathe KS, Shawnee KS, Belton MO, Independence MO and North Kansas City MO",
+        "bestFor": "Employers with sites on both sides of State Line",
+        "summary": "LSI says it was founded in 1986 by brothers Ron and Rick King and now runs 30+ locations from headquarters at 250 N. Kansas Street in Wichita. Its Kansas City, Kansas branch is on Simpson Avenue, and its location list includes Olathe, Shawnee, Belton, Independence and North Kansas City, the widest metro spread here. The company family includes HirePrinciple and One:One. LSI states it only contacts people by phone, text or email, never WhatsApp.",
+        "good": [
+          "Six metro branches across both states",
+          "Published contact policy helps screen scams"
+        ],
+        "watch": [
+          "Confirm which branch owns your account",
+          "Ask which family brand handles direct hire"
+        ]
+      },
+      {
+        "id": "labor-solutions",
+        "name": "Labor Solutions",
+        "url": "https://labor-solutions.com/location/kansas-city-staffing-agency/",
+        "parent": "Labor Solutions",
+        "model": "Industrial staffing with client liaison, safety and time tracking programs",
+        "hq": "1409 Swift St, North Kansas City, MO 64116, (816) 221-0443",
+        "bestFor": "Manufacturers in North Kansas City and the river industrial area",
+        "summary": "Labor Solutions' North Kansas City office is on Swift Street, close to the area's industrial corridor. Its page describes a strong focus on manufacturing, covering light industrial and skilled industrial roles, with professional roles handled through its Labor Solutions Professionals division. It lists client support liaison programs, safety and compliance, and time and attendance services, which matter for multi-shift plants. Headquarters is at 10275 W Higgins Rd in Rosemont, Illinois.",
+        "good": [
+          "Manufacturing focus stated outright",
+          "Safety and attendance programs named"
+        ],
+        "watch": [
+          "Office and admin roles go through a separate division",
+          "Headquartered out of state, so ask who approves local terms"
+        ]
+      },
+      {
+        "id": "top-notch-personnel",
+        "name": "Top Notch Personnel",
+        "url": "https://www.tntpersonnel.com/contact-us/kansas-city-ks/",
+        "parent": "Top Notch Personnel",
+        "model": "Direct hire, temporary, temp-to-hire and payrolling",
+        "hq": "6801 W. 121st St, Overland Park, KS 66209, 913-391-5345",
+        "bestFor": "Johnson County employers mixing clerical, warehouse and call center roles",
+        "summary": "Top Notch's Kansas City office is actually in Overland Park on West 121st Street, according to its contact page. That office supports administrative and clerical, light industrial, construction, warehouse pick and pack, and call center roles. Firm-wide specialties include aircraft, manufacturing, construction and call center. Services cover direct hire, temporary, temp-to-hire and payrolling, and the firm advertises a \"Payroll Promise\" to resolve payroll issues within one hour. Headquarters is at 787 N. West St. in Wichita.",
+        "good": [
+          "One-hour payroll issue promise",
+          "Call center and pick and pack named locally"
+        ],
+        "watch": [
+          "Office sits in Overland Park, a longer trip for Northland sites",
+          "Ask how the payroll promise is measured"
+        ]
+      },
+      {
+        "id": "all-team-staffing",
+        "name": "All Team Staffing",
+        "url": "https://www.allteamstaffing.com/locations/kansas-city-mo/",
+        "parent": "All Team Staffing",
+        "model": "Temporary and placement staffing across service industries",
+        "hq": "3611 Main Street, Suite 108, Kansas City, MO 64111 (Midtown); also an Olathe, KS location",
+        "bestFor": "Hospitality, food service and healthcare employers near the urban core",
+        "summary": "All Team Staffing's Kansas City office is on Main Street in Midtown, with Kollin George listed as the contact at 816.280.0898. The firm says it has 30+ years in business and lists an Olathe location as well, with corporate offices in Tampa, Florida. Categories named include food service, hospitality, administrative and clerical, labor and light industrial, healthcare (including environmental services) and education, which is unusual breadth for service-sector employers.",
+        "good": [
+          "Named local contact",
+          "Covers food service, hospitality and education"
+        ],
+        "watch": [
+          "Broad mix, so ask about depth in your role",
+          "Corporate office is in Tampa"
+        ]
+      },
+      {
+        "id": "alliance-workforce",
+        "name": "Alliance Workforce",
+        "url": "https://www.allianceworkforcekc.com/",
+        "parent": "Alliance Workforce",
+        "model": "Direct hire, temp-to-hire, temporary and seasonal, plus TN visa staffing",
+        "hq": "1520 Central Ave., Kansas City, KS 66102 (913.371.2700); 539 E Santa Fe, Olathe, KS 66061 (913.764.8400)",
+        "bestFor": "Logistics and manufacturing employers, including those hiring TN professionals",
+        "summary": "Alliance Workforce runs a central office on Central Avenue in Kansas City, Kansas, and a second office on East Santa Fe in Olathe. It says it has 20+ years in business and offers direct hire, temp-to-hire, and temporary and seasonal staffing. It also offers TN visa staffing for Canadian and Mexican professionals under USMCA, which none of the other eight mention. Recent postings on its site included a truck helper in Olathe, auto parts work in KCK and concrete jobs.",
+        "good": [
+          "TN visa staffing option",
+          "Two Kansas-side offices"
+        ],
+        "watch": [
+          "TN eligibility is limited to qualifying USMCA professions",
+          "Postings lean logistics and manufacturing"
+        ]
+      },
+      {
+        "id": "staffing-by-starboard",
+        "name": "Staffing by Starboard",
+        "url": "https://staffingbystarboard.com/",
+        "parent": "Staffing by Starboard",
+        "model": "Full time, project based and temp-to-hire placement",
+        "hq": "16100 W 116th St, Lenexa, KS 66219, 816-659-1544",
+        "bestFor": "Warehouse and 3PL operators tired of juggling agencies",
+        "summary": "Staffing by Starboard describes itself as a local Kansas City firm based in Lenexa, with Madison McDaniel as managing partner. Its site says the founders once staffed a 3PL warehouse using 11 different staffing agencies over two years, then started Starboard. It covers light industrial, administrative, medical and janitorial roles on full time, project based and temp-to-hire terms, placing across KC MO, Independence, Gladstone, Raytown, Grandview, Lenexa, KC KS, Overland Park, Shawnee and Edgerton.",
+        "good": [
+          "Founders know 3PL staffing from the client side",
+          "Places on both sides of State Line"
+        ],
+        "watch": [
+          "Single office in Lenexa",
+          "Shorter category list than the national firms"
+        ]
+      }
+    ],
+    "inhouse": {
+      "h": "When a Kansas City employer should recruit on its own",
+      "p": [
+        "If you need one or two salaried hires a year, such as a plant controller or a maintenance supervisor, a direct search through your own postings and referrals often costs less than a placement fee. The same goes for roles where your team already knows the local talent pool, like Northland machinists who have worked at neighboring plants.",
+        "Agencies earn their markup when volume swings: peak season at a Johnson County distribution center, a second shift that keeps turning over, or a project with a hard end date. They also carry payroll, workers' comp and unemployment as employer of record. If you are weighing agency types, our overview of <a href='/agencies/staffing-and-recruiting-firms/'>staffing and recruiting firms</a> explains the models.",
+        "A common middle path is to hire salaried and specialized roles directly and use one or two offices for hourly volume, with clear conversion terms so good temps can join your payroll."
+      ]
+    },
+    "sections": [
+      {
+        "h": "Missouri side or Kansas side: where the offices sit",
+        "p": [
+          "Five of these offices are on the Missouri side, clustered in North Kansas City and the Northland, with one in Midtown. Four are in Kansas, split between KCK and Johnson County. Several firms list branches on both sides.",
+          "<table><thead><tr><th>Firm</th><th>Metro side</th><th>Office</th><th>Job lines it names</th></tr></thead><tbody><tr><td>Staffmark</td><td>Missouri</td><td>Briarcliff, Northland</td><td>Skilled trades, light industrial, logistics, office, tech, engineering</td></tr><tr><td>Adecco</td><td>Missouri</td><td>Burlington St, North Kansas City area</td><td>Temporary and permanent recruitment</td></tr><tr><td>Elwood</td><td>Missouri</td><td>NE Antioch Rd, plus Belton</td><td>Professional, Skill Staff, Tradesmen</td></tr><tr><td>Labor Solutions</td><td>Missouri</td><td>Swift St, North Kansas City</td><td>Manufacturing, light and skilled industrial</td></tr><tr><td>All Team</td><td>Missouri</td><td>Main St, Midtown, plus Olathe</td><td>Food service, hospitality, clerical, healthcare, education</td></tr><tr><td>LSI</td><td>Both</td><td>Simpson Ave, KCK, plus five metro branches</td><td>Not itemized on its branch page</td></tr><tr><td>Top Notch</td><td>Kansas</td><td>W. 121st St, Overland Park</td><td>Clerical, light industrial, construction, pick and pack, call center</td></tr><tr><td>Alliance Workforce</td><td>Kansas</td><td>Central Ave, KCK, plus Olathe</td><td>Logistics, manufacturing, TN visa</td></tr><tr><td>Starboard</td><td>Kansas</td><td>W 116th St, Lenexa</td><td>Light industrial, administrative, medical, janitorial</td></tr></tbody></table>",
+          "For warehouse roles specifically, see our guide to <a href='/agencies/logistics-staffing-agencies/'>logistics staffing agencies</a>."
+        ]
+      },
+      {
+        "h": "Four things to pin down before you sign",
+        "p": [
+          "Markup. Ask for the bill rate split into worker wage, payroll taxes, workers' comp, benefits and margin. A single number hides where the money goes.",
+          "Conversion. Ask how many hours a temp must work before you can hire them without a fee, and what the fee is before then.",
+          "Employer of record. Confirm who issues paychecks, carries workers' comp and handles unemployment claims. Staffmark lists EOR and payrolling, and Top Notch lists payrolling.",
+          "Site safety. Agree on who trains, who supplies PPE and who reports incidents, especially for equipment roles like the cherry picker job Staffmark posts. Our <a href='/agencies/light-industrial-staffing-agencies/'>light industrial staffing guide</a> covers safety terms in more detail."
+        ]
+      },
+      {
+        "h": "How to spot recruiting scams that borrow agency names",
+        "p": [
+          "Fake recruiters use real firm names to collect fees or personal data from job seekers, and the damage lands on your brand too. <a href='https://www.adecco.com/en-us/locations/missouri/kansas-city/adecco-staffing-kansas-city-mo-adus_020896' target='_blank' rel='noopener'>Adecco's page</a> says it never asks for payment and that real emails end in @adeccona.com or @adeccogroup.com.",
+          "<a href='https://lsistaffing.com/kansas-city-kansas' target='_blank' rel='noopener'>LSI's page</a> says it contacts people only by phone, text or email, never WhatsApp. Ask any agency you use to publish a similar rule and to tell candidates how to verify a recruiter."
+        ]
+      },
+      {
+        "h": "Hiring across the metro and beyond",
+        "p": [
+          "If you run sites outside Kansas City, network size matters. Elwood lists 285+ US locations and LSI lists 30+, mostly in Kansas. Alliance Workforce's TN visa staffing can widen a search to Canadian and Mexican professionals.",
+          "For comparison with other Midwest markets, see our guides to <a href='/agencies/staffing-agencies-in-indianapolis/'>Indianapolis</a>, <a href='/agencies/staffing-agencies-in-columbus/'>Columbus</a> and <a href='/agencies/staffing-agencies-in-chicago/'>Chicago</a>."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which Kansas City staffing agency covers the most job types?",
+        "a": "Of the nine, Staffmark's page lists the widest range, from skilled trades and logistics to accounting, technology and engineering."
+      },
+      {
+        "q": "Which agencies have offices on both sides of State Line?",
+        "a": "LSI lists branches in KCK, Olathe, Shawnee, Belton, Independence and North Kansas City. All Team lists Midtown and Olathe."
+      },
+      {
+        "q": "Do any publish their client rates?",
+        "a": "No. None of the nine pages publishes client pricing, so ask each for a written rate breakdown."
+      },
+      {
+        "q": "Can a Kansas City agency help hire workers from Canada or Mexico?",
+        "a": "Alliance Workforce says it offers TN visa staffing for Canadian and Mexican professionals under USMCA."
+      },
+      {
+        "q": "Which agency focuses on manufacturing?",
+        "a": "Labor Solutions in North Kansas City says it has a strong focus on manufacturing, including light and skilled industrial work."
+      },
+      {
+        "q": "How can I tell if a recruiter using an agency name is real?",
+        "a": "Check the firm's own rules. Adecco says it never asks for payment, and LSI says it never contacts people on WhatsApp."
+      }
+    ],
+    "related": [
+      {
+        "href": "/agencies/logistics-staffing-agencies/",
+        "label": "Logistics staffing agencies"
+      },
+      {
+        "href": "/agencies/light-industrial-staffing-agencies/",
+        "label": "Light industrial staffing agencies"
+      },
+      {
+        "href": "/agencies/staffing-agencies-in-oklahoma-city/",
+        "label": "Staffing agencies in Oklahoma City"
+      },
+      {
+        "href": "/agencies/staffing-agencies-in-chicago/",
+        "label": "Staffing agencies in Chicago"
+      }
+    ]
   }
 ]
