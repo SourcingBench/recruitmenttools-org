@@ -615,7 +615,9 @@
    "keyword": "peo companies",
    "volume": 720,
    "noon_target": null,
-   "status": "queued"
+   "status": "published",
+   "slug": "peo-companies",
+   "date": "2026-12-03"
   },
   {
    "id": "rt-pm-031",
