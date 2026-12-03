@@ -12417,5 +12417,338 @@
         "label": "Staffing agencies in Chicago"
       }
     ]
+  },
+  {
+    "slug": "peo-companies",
+    "short": "PEO companies",
+    "h1": "12 PEO Companies Compared for Teams of 10 to 200 Employees",
+    "seoTitle": "PEO Companies (2026): 12 Providers Compared for SMBs",
+    "description": "Compare 12 PEO companies for 10 to 200 person teams, including Insperity, ADP TotalSource, Justworks and Rippling, with models and questions to ask.",
+    "date": "2026-12-03",
+    "updated": "2026-12-03",
+    "lead": "Most companies with 10 to 200 employees should not pick a PEO by brand size. Pick by two things: how the work is split between you and the provider, and whether you can leave cleanly later. A PEO becomes a co-employer of your staff. It handles payroll administration, benefits, workers' comp and much of HR compliance, and the <a href='https://www.irs.gov/tax-professionals/certified-professional-employer-organization' target='_blank' rel='noopener'>IRS notes</a> that PEOs are typically paid a fee based on payroll costs. This guide compares 12 providers, from national names like <a href='https://www.adp.com/what-we-offer/products/totalsource-peo' target='_blank' rel='noopener'>ADP TotalSource</a> to regional firms like <a href='https://alcotthr.com/' target='_blank' rel='noopener'>Alcott HR</a>. It uses only what each firm's own site said on December 3, 2026. None of the pages we checked published a price, so the guide points to questions that get you a real quote.",
+    "shortAnswer": "If you want a written split of who does what and a stated IRS certification, start with <b>ADP TotalSource</b>. For a Workday-based PEO as you scale, look at <b>Insperity</b> HR Scale. Remote teams spread across many states or countries should compare <b>Justworks</b> and <b>Rippling PEO</b>. Rippling says you can leave its PEO without changing systems. If you want employment attorneys on the HR desk, <b>Engage PEO</b> says its consultants are licensed employment attorneys. If you might want less than full co-employment, <b>G&A Partners</b>, <b>TriNet</b> and <b>CoAd</b> all sell lighter options next to their PEO.",
+    "choose": [
+      {
+        "h": "Decide how much you want to hand over",
+        "p": "PEOs differ in what stays on your desk. ADP TotalSource, for example, says you run payroll on its platform while it runs benefits administration. Ask every provider for a one-page list of what they own, what you own and what is shared."
+      },
+      {
+        "h": "Check certification yourself",
+        "p": "The IRS runs a voluntary Certified PEO program and keeps public listings. If a provider says it is certified, confirm it on the IRS listing rather than relying on the sales deck."
+      },
+      {
+        "h": "Get the whole bundle priced",
+        "p": "None of the 12 sites shows a price. Ask for the admin fee, the health plan rates by tier, workers' comp, and any add-ons as separate lines. Then compare the total per employee per year."
+      },
+      {
+        "h": "Plan the exit before you join",
+        "p": "Ask what happens to benefits, payroll history and your HR system if you leave mid-year. Also ask how much notice the contract requires."
+      }
+    ],
+    "firms": [
+      {
+        "id": "insperity",
+        "name": "Insperity",
+        "url": "https://www.insperity.com/",
+        "parent": "Insperity",
+        "model": "Full-service PEO (HR 360, HR Scale) plus an HR technology and service option (HR Core)",
+        "hq": "19001 Crescent Springs Dr, Kingwood, TX 77339 (headquarters)",
+        "bestFor": "Midsize firms that expect to need heavier HR technology as they grow",
+        "summary": "Insperity's site lists three products. HR 360 is its full-service PEO, combining technology, HR expertise and employee benefits. HR Scale pairs Workday technology with Insperity's PEO service for businesses with more complex HR technology requirements. HR Core is HR technology backed by a service team, without the full PEO. The site segments clients into small, midsize (50 to 149 employees) and large (150 to 5,000 employees) businesses. It says a representative replies to inquiries within one business day.",
+        "good": [
+          "Workday option through HR Scale",
+          "Non-PEO path in HR Core",
+          "Retirement and insurance services listed as add-ons"
+        ],
+        "watch": [
+          "Ask how price and service differ between HR 360 and HR Scale",
+          "Ask whether moving from HR Core to a PEO later requires a new implementation"
+        ]
+      },
+      {
+        "id": "adp-totalsource",
+        "name": "ADP TotalSource",
+        "url": "https://www.adp.com/what-we-offer/products/totalsource-peo",
+        "parent": "ADP",
+        "model": "PEO for small and midsize businesses, stated as IRS-certified (CPEO) and ESAC-accredited",
+        "hq": "ADP, 1 ADP Blvd, Roseland, NJ 07068",
+        "bestFor": "Companies that want a certified PEO with a clearly written division of duties",
+        "summary": "ADP describes TotalSource as its PEO for small and midsize businesses. It covers payroll, benefits administration, workers' compensation and regulatory compliance, backed by dedicated HR expertise. The page says TotalSource is an IRS-certified PEO (CPEO) and ESAC-accredited. It also lays out a shared-responsibility model. ADP runs benefits administration end to end and manages risk and safety programs. Compliance and HR guidance are shared through a dedicated HR business partner, and you run payroll on ADP's platform.",
+        "good": [
+          "CPEO status stated on the page",
+          "Plain written split of who does what",
+          "Self-guided demo available"
+        ],
+        "watch": [
+          "You still run payroll, so ask how much admin time stays with you",
+          "Ask which benefit plans are available in each state where you employ people"
+        ]
+      },
+      {
+        "id": "trinet",
+        "name": "TriNet",
+        "url": "https://www.trinet.com/",
+        "parent": "TriNet",
+        "model": "Full-service PEO, plus HR Plus outsourced services and the TriNet Zenefits HR platform",
+        "hq": "Sales offices listed on trinet.com/contact-us",
+        "bestFor": "Growing companies that want PEO and non-PEO choices from one vendor",
+        "summary": "TriNet describes its PEO as a full-service HR solution for payroll, benefits and compliance, powered by a platform and expertise. Its HR Plus service covers outsourced HR, payroll processing and payroll tax compliance for companies that do not want co-employment. Its HR Platform is also known as TriNet Zenefits. A customer quote from Fairytale Brownies on the site credits the platform with easier onboarding and offboarding around seasonal growth.",
+        "good": [
+          "PEO and lighter HR Plus option side by side",
+          "Customer example with seasonal hiring"
+        ],
+        "watch": [
+          "Ask which product your quote covers, PEO or HR Plus",
+          "Ask for a named service contact and which office supports you"
+        ]
+      },
+      {
+        "id": "paychex-peo",
+        "name": "Paychex PEO",
+        "url": "https://www.paychex.com/peo",
+        "parent": "Paychex",
+        "model": "PEO within a larger payroll, HR consulting, benefits and insurance suite",
+        "hq": "Paychex corporate headquarters, Rochester, NY",
+        "bestFor": "Businesses already on Paychex payroll that want to move up to co-employment",
+        "summary": "Paychex calls its PEO an all-in-one HR solution for managing employee benefits, HR, payroll and compliance. The same site sells HR consulting and payroll plans separately. It also sells insurance products, including workers' compensation through licensed agents, EPLI and state unemployment insurance. Solutions are grouped by size, with tracks for 1 to 19, 20 to 99 and 100+ employees.",
+        "good": [
+          "Can step up from payroll or HR consulting to PEO",
+          "Broad insurance menu from the same vendor"
+        ],
+        "watch": [
+          "Ask what the PEO includes versus what is sold as a separate product",
+          "The site references a Paycor acquisition, so ask whether it affects your platform"
+        ]
+      },
+      {
+        "id": "justworks",
+        "name": "Justworks",
+        "url": "https://www.justworks.com/",
+        "parent": "Justworks",
+        "model": "PEO and payroll platform for small businesses, with international hiring",
+        "hq": "Not stated on the pages we checked",
+        "bestFor": "Small teams with remote staff in several states or countries",
+        "summary": "Justworks presents itself as a PEO and payroll provider for small businesses. It covers payroll for employees and contractors in multiple states or countries, benefits with clear pricing, and built-in compliance with automated tax filings. It says it processed over $31 billion in payroll and $8.9 billion in taxes in 2025, and generated over 268,000 W-2s for PEO customers that year. It also says it supports 4,000+ tax localities. Support runs by phone, email or in-platform chat.",
+        "good": [
+          "4,000+ tax localities for remote hires",
+          "International hiring without a foreign entity",
+          "Add-ons such as time tracking and dedicated HR consulting"
+        ],
+        "watch": [
+          "Ask what dedicated HR consulting costs as an add-on",
+          "Ask how benefit rates have moved at recent renewals"
+        ]
+      },
+      {
+        "id": "rippling-peo",
+        "name": "Rippling PEO",
+        "url": "https://www.rippling.com/products/hr/peo",
+        "parent": "Rippling",
+        "model": "PEO built on Rippling's HR software, with a path off PEO that keeps the platform",
+        "hq": "430 California St, San Francisco, CA 94104",
+        "bestFor": "Software-heavy teams that may exit co-employment later without switching systems",
+        "summary": "Rippling PEO offers benefits plans and HR and compliance support from PHR and SHRM certified experts. It also includes EPLI and workers' comp coverage, all built on Rippling's HR software. The page says Rippling automates federal and state filings and adds a Mineral handbook builder, compliance training and Rightway clinical support for employees. Rippling says it is the only provider that lets you move off PEO without replacing your underlying system. Its about page says the platform integrates with 600+ apps.",
+        "good": [
+          "Exit path from PEO without changing systems",
+          "EPLI and workers' comp coverage named",
+          "600+ app integrations"
+        ],
+        "watch": [
+          "Ask which features and costs change if you leave the PEO",
+          "Ask for references at your headcount rather than relying on award badges"
+        ]
+      },
+      {
+        "id": "vensurehr",
+        "name": "VensureHR",
+        "url": "https://vensure.com/",
+        "parent": "VensureHR",
+        "model": "PEO and HCM provider with global payroll, EOR and contractor services",
+        "hq": "Chandler, Arizona (founded 2004)",
+        "bestFor": "Companies in specialized industries or hiring outside the U.S.",
+        "summary": "VensureHR lists PEO solutions alongside HCM solutions and global payroll, employer of record and contractor services. Its PEO services cover HR, payroll administration and employee benefits, including direct care and 401(k). They also cover risk and compliance with workers' compensation, business insurance and EPLI. It names a long industry list, from construction and dental practices to country clubs, hotels and oil and gas producers. It also publishes OSHA training resources for general industry and construction.",
+        "good": [
+          "Wide named industry list",
+          "OSHA training resources",
+          "Global EOR if you hire abroad"
+        ],
+        "watch": [
+          "Ask which service team handles your industry",
+          "Ask how PEO and global services are billed if you use both"
+        ]
+      },
+      {
+        "id": "g-and-a-partners",
+        "name": "G&A Partners",
+        "url": "https://www.gnapartners.com/",
+        "parent": "G&A Partners",
+        "model": "Three service levels: PEO (full service), ASO (a la carte HR) and HCM (HR tech plus support)",
+        "hq": "17320 Katy Fwy #250, Houston, TX 77094",
+        "bestFor": "Companies unsure whether they need full co-employment",
+        "summary": "G&A Partners offers three service levels: PEO as full service, ASO for a la carte HR, and HCM for HR technology with support. It publishes a comparison to help you choose between them. It says it has helped growing businesses for more than 30 years. It also says 97% of clients report it meets or exceeds expectations, and 88% of client service calls are answered within 20 seconds. It segments by 0 to 10, 11 to 99 and 100+ employees.",
+        "good": [
+          "Can drop from PEO to ASO without changing vendors",
+          "Published service response figures",
+          "HR savings calculator on site"
+        ],
+        "watch": [
+          "Satisfaction figures are G&A's own, so ask how they are measured",
+          "Ask what changes in benefits access between PEO and ASO"
+        ]
+      },
+      {
+        "id": "engage-peo",
+        "name": "Engage PEO",
+        "url": "https://www.engagepeo.com/",
+        "parent": "Engage PEO",
+        "model": "Full-service PEO with attorney-staffed HR consulting",
+        "hq": "4000 Hollywood Blvd, Suite 400-N, Hollywood, FL (headquarters)",
+        "bestFor": "Employers with tricky employee relations or multi-state compliance questions",
+        "summary": "Engage PEO provides HR consulting, payroll and tax administration, employee benefits, and risk and workers' compensation. Its site says its HR consultants are licensed employment attorneys. It offers ACA-compliant benefits and multi-state workforce guidance to small and mid-sized businesses across the U.S. Its service center is open Monday to Friday, 8 a.m. to 8 p.m. ET, at 888-780-8807.",
+        "good": [
+          "HR consultants are licensed employment attorneys",
+          "Long service center hours",
+          "Multi-state guidance named"
+        ],
+        "watch": [
+          "Ask whether attorney consultants can give legal advice or HR guidance only",
+          "Ask which insurers back its benefits and workers' comp"
+        ]
+      },
+      {
+        "id": "coad",
+        "name": "CoAd",
+        "url": "https://www.coad.com/",
+        "parent": "CoAd",
+        "model": "PEO (Full HR Services) and standalone payroll, sold with optional add-ons",
+        "hq": "101 Riverfront Blvd, Suite 300, Bradenton, FL 34205",
+        "bestFor": "Small businesses that want to pick PEO pieces rather than buy one bundle",
+        "summary": "CoAd launched by uniting CoAdvantage and PrimePay, with a stated goal of unbundling PEO services. PrimePay is now CoAd Pay. It sells Full HR Services (PEO) and standalone payroll. Add-ons include HR compliance, benefits (medical, dental, vision, 401K), benefits administration, risk management and time and attendance. The site claims $15B+ in payroll processed annually, 17,000+ small businesses supported and 30+ years of combined experience.",
+        "good": [
+          "Unbundled approach stated outright",
+          "Franchise analytics through ProfitKeeper"
+        ],
+        "watch": [
+          "The brand is new, so ask which contract and platform you would be on",
+          "Ask which add-ons are included and which are priced separately"
+        ]
+      },
+      {
+        "id": "alcott-hr",
+        "name": "Alcott HR",
+        "url": "https://alcotthr.com/",
+        "parent": "Alcott HR",
+        "model": "Regional PEO and HR outsourcing firm",
+        "hq": "Offices named on its site: Long Island, Buffalo, Philadelphia",
+        "bestFor": "New York and Pennsylvania employers who want a regional PEO",
+        "summary": "Alcott HR has served clients since 1987, according to its site, which names Long Island, Buffalo and Philadelphia. Its service list covers handbooks, termination assistance, leave management, payroll tax filing, COBRA processing and W2 processing. Its benefits list includes medical, dental, vision, life, disability and 401(k). It offers a free assessment and a guide titled 8 Questions to Ask When Shopping a PEO.",
+        "good": [
+          "Operating since 1987",
+          "Detailed published service list",
+          "Free assessment offered"
+        ],
+        "watch": [
+          "Ask whether it supports employees outside its office states",
+          "Ask for client references in your industry"
+        ]
+      },
+      {
+        "id": "questco",
+        "name": "Questco",
+        "url": "https://questco.net/",
+        "parent": "Questco",
+        "model": "PEO describing itself as a Certified Professional Employer Organization",
+        "hq": "Metro Houston, TX",
+        "bestFor": "Franchises and companies going through a merger or acquisition",
+        "summary": "Questco, founded in 1989, offers HR operations, payroll, employee benefits, risk and compliance, HR technology, and safety and workers' compensation. It calls itself a nationally recognized Certified Professional Employer Organization. It says it serves clients across the U.S., from Arizona to Nebraska and beyond. Each client gets a customized Service Plan, and the site has pages for franchises and for mergers and acquisitions.",
+        "good": [
+          "Customized Service Plan per client",
+          "Scorecard for grading a current PEO",
+          "Franchise and M&A resources"
+        ],
+        "watch": [
+          "Confirm its CPEO status on the IRS public listing",
+          "Ask how often the Service Plan is reviewed with you"
+        ]
+      }
+    ],
+    "inhouse": {
+      "h": "When to keep HR, payroll and benefits in house",
+      "p": [
+        "A PEO makes the most sense when you are too small to get good benefit rates alone and have no one who owns HR compliance. If you already have an experienced HR lead, a payroll process that works and a broker who gets competitive group rates, co-employment may add cost without much gain. That is often true once you pass 100 or so employees in one or two states.",
+        "Keep it in house when you need full control of plan design, such as a custom health plan or an unusual bonus structure that a PEO's master plans cannot match. The same goes for a company planning an acquisition, where buyers may want clean employer records. If the gap is one senior hire, an <a href='/agencies/hr-headhunters/'>HR headhunter</a> can find the HR manager who replaces the PEO.",
+        "There is a middle route. G&A Partners and TriNet both sell non-PEO HR services, and CoAd sells payroll on its own. For admin overflow, <a href='/agencies/virtual-assistant-agencies/'>virtual assistant agencies</a> can cover routine tasks. For hourly volume, a <a href='/agencies/staffing-and-recruiting-firms/'>staffing firm</a> acts as employer of record for temps without bringing your whole team into co-employment."
+      ]
+    },
+    "sections": [
+      {
+        "h": "What certification means and how to check it",
+        "p": [
+          "The <a href='https://www.irs.gov/tax-professionals/certified-professional-employer-organization' target='_blank' rel='noopener'>IRS CPEO page</a> says PEOs handle payroll administration and tax reporting for their clients. The Tax Increase Prevention Act of 2014, enacted December 19, 2014, required the IRS to set up a voluntary certification program for them. Under section 7705(a) of the Internal Revenue Code, a certified PEO is one the IRS has certified as meeting the applicable requirements. The IRS also publishes CPEO public listings.",
+          "Two firms here make certification claims on their own pages. <a href='https://www.adp.com/what-we-offer/products/totalsource-peo' target='_blank' rel='noopener'>ADP TotalSource</a> says it is an IRS-certified PEO and ESAC-accredited. <a href='https://questco.net/' target='_blank' rel='noopener'>Questco</a> describes itself as a Certified Professional Employer Organization. For any provider on your shortlist, check the IRS public listing and ask what certification changes in your contract and tax filings.",
+          "Certification is one data point. Also ask who carries workers' comp, which insurers back the health plans, and who files your state unemployment taxes."
+        ]
+      },
+      {
+        "h": "What NAPEO's numbers say, and how to read them",
+        "p": [
+          "<a href='https://napeo.org/intro-to-peos/industry-research-data/' target='_blank' rel='noopener'>NAPEO</a>, the PEO trade association, counts 502 PEOs, 233k clients and $446 billion in industry revenue. It says the industry has grown at a compounded annual rate of 7.2% since 2008. Its 2022 analysis found that almost two thirds of PEO clients have 10 to 49 employees. It also found that almost half of clients are in professional services, manufacturing or construction.",
+          "NAPEO also reports that businesses hiring a PEO grow twice as fast, have 12% lower employee turnover and are 50% less likely to go out of business. It puts the return on investment in cost savings alone at 27%. Among businesses with 10 to 49 employees, it says 52% of PEO users have a retirement plan, versus 23% of companies that do not use a PEO.",
+          "Read these as industry-wide averages from an association that represents PEOs. They are not a forecast for your company. Your own math is the admin fee plus benefit rates, compared against what you pay now for payroll software, a broker, workers' comp and staff time."
+        ]
+      },
+      {
+        "h": "The 12 at a glance",
+        "p": [
+          "<table><thead><tr><th>Firm</th><th>Offering</th><th>Lighter option named</th><th>Detail worth noting</th></tr></thead><tbody><tr><td>Insperity</td><td>PEO (HR 360, HR Scale)</td><td>HR Core</td><td>Workday-based PEO tier</td></tr><tr><td>ADP TotalSource</td><td>PEO</td><td>Not on this page</td><td>CPEO and ESAC stated</td></tr><tr><td>TriNet</td><td>PEO</td><td>HR Plus</td><td>Also runs TriNet Zenefits</td></tr><tr><td>Paychex PEO</td><td>PEO</td><td>HR consulting</td><td>Wide insurance menu</td></tr><tr><td>Justworks</td><td>PEO and payroll</td><td>Payroll</td><td>4,000+ tax localities</td></tr><tr><td>Rippling PEO</td><td>PEO</td><td>HR services, platform only</td><td>Leave PEO, keep system</td></tr><tr><td>VensureHR</td><td>PEO</td><td>HCM</td><td>Global EOR</td></tr><tr><td>G&A Partners</td><td>PEO</td><td>ASO, HCM</td><td>Published service figures</td></tr><tr><td>Engage PEO</td><td>PEO</td><td>Not stated</td><td>Attorney HR consultants</td></tr><tr><td>CoAd</td><td>PEO</td><td>Payroll, add-ons</td><td>Unbundled model</td></tr><tr><td>Alcott HR</td><td>PEO</td><td>Not stated</td><td>Since 1987</td></tr><tr><td>Questco</td><td>PEO</td><td>Not stated</td><td>Founded 1989, CPEO claim</td></tr></tbody></table>",
+          "Two of these firms, G&A Partners and Questco, are based in the Houston area. If you also hire hourly workers there, see our guide to <a href='/agencies/staffing-agencies-in-houston/'>staffing agencies in Houston</a>."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do any of these PEOs publish prices?",
+        "a": "No prices appeared on any of the 12 pages we checked. The IRS notes PEOs are typically paid a fee based on payroll costs, so ask for the fee and benefit rates as separate lines."
+      },
+      {
+        "q": "Which PEOs say they are IRS certified?",
+        "a": "ADP TotalSource says it is an IRS-certified PEO (CPEO), and Questco calls itself a Certified Professional Employer Organization. Confirm any claim on the IRS CPEO public listings."
+      },
+      {
+        "q": "Can I leave a PEO without changing my HR software?",
+        "a": "Rippling says it is the only provider that lets you move off PEO without replacing your underlying system. For other providers, ask in writing how data and benefits move when you leave."
+      },
+      {
+        "q": "Which options suit a company that does not want full co-employment?",
+        "a": "G&A Partners offers ASO and HCM next to its PEO, TriNet offers HR Plus, Insperity offers HR Core and CoAd sells payroll with add-ons."
+      },
+      {
+        "q": "Which PEO is set up for international hires?",
+        "a": "Justworks says you can hire international employees and contractors without setting up an entity, and VensureHR lists global employer of record, payroll and contractor services."
+      },
+      {
+        "q": "How big are typical PEO clients?",
+        "a": "NAPEO's 2022 analysis found almost two thirds of PEO clients have between 10 and 49 employees."
+      }
+    ],
+    "related": [
+      {
+        "href": "/agencies/staffing-and-recruiting-firms/",
+        "label": "Staffing and recruiting firms"
+      },
+      {
+        "href": "/agencies/hr-headhunters/",
+        "label": "HR headhunters"
+      },
+      {
+        "href": "/agencies/virtual-assistant-agencies/",
+        "label": "Virtual assistant agencies"
+      },
+      {
+        "href": "/agencies/staffing-agencies-in-houston/",
+        "label": "Staffing agencies in Houston"
+      }
+    ]
   }
 ]
