@@ -13015,5 +13015,289 @@
         "label": "Staffing agencies in Austin"
       }
     ]
+  },
+{
+ "slug": "staffing-agencies-in-st-louis",
+ "short": "Staffing agencies in St. Louis",
+ "h1": "Staffing agencies in St. Louis: 10 offices sorted by the work you need covered, from warehouse crews and clerical temps to banquet staff and finance professionals",
+ "seoTitle": "Staffing Agencies in St. Louis (2026): 10 Firms by Specialty",
+ "description": "Ten staffing agencies with St. Louis area offices, grouped by light industrial, office, hospitality and professional hiring, with addresses and engagement types.",
+ "date": "2026-12-04",
+ "updated": "2026-12-04",
+ "lead": "Three of the ten offices on this list are in Maryland Heights: <b>Express Employment Professionals</b> on Administration Drive, <b>Ōnin Staffing</b> on Concourse Drive and <b>Crown Staffing</b> on Dorsett Road. A fourth, <b>Stivers</b>, works from Earth City. Two more, <b>Aston Carter</b> and <b>Manpower</b>, share the 63141 ZIP code. Only <b>Southside Temporaries</b> on Manchester Avenue and <b>Xclusive</b> on Chouteau Avenue are close to the city core, while <b>Westside Personnel</b> and <b>Universal Staffing of St. Louis</b> cover the southwest and St. Charles sides of the metro. The firms are grouped by specialty: light industrial first, then mixed and office staffing, then hospitality and professional roles. Every address and service below comes from the firms' own pages, read on December 4, 2026.",
+ "shortAnswer": "For warehouse, production and general labor, start with <b>Southside Temporaries</b>, <b>Westside Personnel</b> or <b>Universal Staffing of St. Louis</b>, all locally based. For manufacturing and logistics in the Maryland Heights area, compare <b>Crown Staffing</b> and <b>Ōnin Staffing</b>. <b>Express Employment Professionals</b> covers light industrial, office, hospitality and skilled trades from Maryland Heights. For administrative, accounting and HR temps, use <b>Stivers</b> or <b>Manpower</b>. Hotels and venues should call <b>Xclusive</b>, and finance, supply chain and business operations roles point to <b>Aston Carter</b>.",
+ "choose": [
+  {
+   "h": "Match the office to where your shifts happen.",
+   "p": "A plant in Pacific or Fenton and a distribution center in Earth City draw from different labor pools. Westside Personnel runs branches in both Fenton and Pacific, while Express and Crown work from Maryland Heights. Universal Staffing sits in St. Charles. Pick a branch whose recruiters already place people near your dock."
+  },
+  {
+   "h": "Separate hourly volume from office seats.",
+   "p": "Forklift operators and picker/packers are a different search from a receptionist or an accounts payable clerk. Southside, Universal and Westside all pair light industrial with clerical work. Stivers and Aston Carter focus on office, accounting, HR and business roles, so they suit salaried or skilled office hiring better."
+  },
+  {
+   "h": "Decide whether you need payrolling or on-site management.",
+   "p": "If you have already found the worker and just want someone else to carry payroll, Southside, Universal and Westside all list payrolling services. If you run a large temporary crew, Westside offers vendor-on-premise management and Crown lists on-site staffing among its hiring solutions."
+  },
+  {
+   "h": "Treat hospitality as its own category.",
+   "p": "Banquet servers and overnight janitorial crews need a firm that staffs hotels and venues every week. Xclusive does only hospitality, janitorial and department outsourcing, and Express handles hotel and event work around Westport Plaza alongside its other lines."
   }
+ ],
+ "firms": [
+  {
+   "id": "southside-temporaries",
+   "name": "Southside Temporaries",
+   "url": "https://www.southsidetemporaries.com/",
+   "parent": "Southside Temporaries",
+   "model": "Temporary, temp-to-hire, direct hire and payrolling",
+   "hq": "6504 Manchester Avenue, St. Louis, MO 63139",
+   "bestFor": "Manufacturers and warehouses that want a locally run firm for production, forklift and skilled trades workers",
+   "summary": "Southside Temporaries describes itself as a locally owned and operated family business that has served Greater St. Louis since 1992. It covers St. Louis City and County, St. Charles County, Jefferson County and surrounding areas. Its specialties are light industrial, clerical and skilled trades, and its job search lists roles such as batch maker, machine operator, order picker, QA inspection and scrap yard work. Current openings are tagged in Bridgeton, Hazelwood, Kirkwood, St. Louis and Wellston, and job seekers can apply in person at the Manchester Avenue office.",
+   "good": [
+    "Long local track record with a light industrial emphasis",
+    "Payrolling is offered alongside temp and direct hire"
+   ],
+   "watch": [
+    "Single office listed, so confirm coverage for far-flung sites",
+    "No fill-time figures published"
+   ]
+  },
+  {
+   "id": "westside-personnel",
+   "name": "Westside Personnel",
+   "url": "https://www.westsidepersonnel.com/",
+   "parent": "Westside Personnel Services",
+   "model": "Temporary, temp-to-hire, direct hire, vendor-on-premise and payrolling",
+   "hq": "48 Fenton Plaza, Fenton, MO 63026 (second branch at 140 West St Louis Street, Pacific, MO 63069)",
+   "bestFor": "Southwest county and Franklin County corridor employers needing general labor, production and clerical staff",
+   "summary": "Westside Personnel Services was founded in 1994 and says it is celebrating 30 years of service. It runs two branches, one in Fenton and one in Pacific, and focuses on general labor and light industrial staffing with administrative and clerical work alongside. Open roles on the homepage include extrusion packaging and production operator jobs in Fenton and a non-woven materials role in Green Park. Beyond temp and direct hire, it offers a vendor-on-premise option for managing a large temporary workforce.",
+   "good": [
+    "Two branches on the southwest side of the metro",
+    "Vendor-on-premise for big temporary crews"
+   ],
+   "watch": [
+    "Branches are far from North County and St. Charles sites",
+    "Pricing is discussed in a client review, not published"
+   ]
+  },
+  {
+   "id": "universal-staffing-of-st-louis",
+   "name": "Universal Staffing of St. Louis",
+   "url": "https://www.universalstaffingstl.com/",
+   "parent": "Universal Staffing of St. Louis",
+   "model": "Temporary, temp-to-hire, permanent placement and payrolling",
+   "hq": "3122 West Clay Street, St. Charles, MO 63301",
+   "bestFor": "St. Charles County employers hiring assemblers, forklift drivers and data entry or reception staff",
+   "summary": "Universal Staffing of St. Louis positions itself as a light industrial and clerical partner for St. Louis and St. Charles. Its team reports more than 60 years of combined experience in those fields. Light industrial placements include assembly line workers, forklift drivers, machine operators, picker/packers and warehouse personnel. On the clerical side it lists data entry, telemarketing and receptionists, and its payrolling service covers taxes, unemployment and workers' compensation.",
+   "good": [
+    "Based in St. Charles, close to that county's employers",
+    "Payrolling spells out tax and workers' comp handling"
+   ],
+   "watch": [
+    "The newest blog posts on the homepage date from 2022",
+    "Testimonials shown are brief and unattributed"
+   ]
+  },
+  {
+   "id": "crown-staffing",
+   "name": "Crown Staffing",
+   "url": "https://www.crownstaffing.com/location/st-louis/",
+   "parent": "Crown Staffing",
+   "model": "Temporary, temp-to-hire, on-site and direct hire",
+   "hq": "11644 Dorsett Road, Maryland Heights, MO 63043",
+   "bestFor": "Warehouse and manufacturing employers across the wider eastern Missouri region",
+   "summary": "Crown Staffing recruits for industrial, warehouse, administrative and skilled trades roles from its Maryland Heights office, with sector brands for workforce, office and health staffing. The St. Louis job board showed 38 Missouri openings on the day it was read, with logistics and warehouse the largest category. Postings stretch well past the metro core, to Wright City, Washington, Centralia, O'Fallon and Montgomery City. The page describes the firm as an extension of an employer's HR department during peak production or longer hiring pushes.",
+   "good": [
+    "Reach into outlying manufacturing towns west and north of the metro",
+    "On-site staffing option for larger accounts"
+   ],
+   "watch": [
+    "Job mix also includes healthcare and teaching, so confirm the industrial desk",
+    "No published speed or retention figures"
+   ]
+  },
+  {
+   "id": "onin-staffing",
+   "name": "Ōnin Staffing",
+   "url": "https://oninstaffing.com/locations/mo/stlu/",
+   "parent": "The Ōnin Group",
+   "model": "Branch-based staffing for manufacturing, logistics and other industries",
+   "hq": "2090 Concourse Dr, St. Louis, MO 63146 (Maryland Heights area)",
+   "bestFor": "Manufacturing and logistics sites near Maryland Heights and the Westport Plaza corridor",
+   "summary": "Ōnin Staffing says its St. Louis office sits in the Maryland Heights area, serves the Westport Plaza corridor and is embedded in the region's manufacturing and logistics workforce. The branch is open weekdays from 8:00 AM to 5:00 PM and shows a 4.6 review score on the page. Its job categories range from assembly and food processing to warehousing and office work. The site lists sister brands including Excelsior Staffing, Ōnin Technology and Ōnin Search, and it frames workers as \"Teammates, not temps.\"",
+   "good": [
+    "Branch focus on manufacturing and logistics",
+    "Sister brands for technology and search needs"
+   ],
+   "watch": [
+    "The local page is brief, so ask for specifics on fill times",
+    "Closed on weekends per the branch hours"
+   ]
+  },
+  {
+   "id": "express-maryland-heights",
+   "name": "Express Employment Professionals (Maryland Heights)",
+   "url": "https://www.expresspros.com/us-missouri-maryland-heights",
+   "parent": "Express Employment Professionals",
+   "model": "Temporary and long-term staffing plus specialized searches",
+   "hq": "2280 Administration Drive, Saint Louis, MO 63146 (Maryland Heights office)",
+   "bestFor": "West County and North County employers that want one office for warehouse, office, hospitality and trades hiring",
+   "summary": "The Maryland Heights office of Express staffs office services, light industrial, hospitality and skilled trades positions across West County and North County. It names Earth City and Riverport as its main light industrial corridors and offers same-day forklift placements year-round. The page says most office roles fill in 48 to 72 hours, skilled trades searches typically take 5 to 10 business days, and event orders placed a business day ahead can be filled in 24 hours. The same page also lists offices on Page Avenue in St. Louis and at Mid Rivers Mall Drive in St. Peters.",
+   "good": [
+    "Publishes concrete fill-time targets by role type",
+    "Hospitality coverage around Westport Plaza hotels and venues"
+   ],
+   "watch": [
+    "Time frames are typical figures, not guarantees",
+    "Franchise offices vary, so confirm which one handles your account"
+   ]
+  },
+  {
+   "id": "stivers",
+   "name": "Stivers",
+   "url": "https://stivers.com/locations/st-louis-staffing-agency/",
+   "parent": "Stivers",
+   "model": "Temporary, temp-to-hire and direct hire for office roles",
+   "hq": "502 Earth City Expressway, Suite 122, Earth City, MO 63045",
+   "bestFor": "Companies hiring administrative, customer service, accounting and HR staff",
+   "summary": "Stivers specializes in office and administrative, accounting and human resources positions in St. Louis, with customer service and IT help desk roles also on its industry menu. It cites more than 80 years of experience. Job seekers can apply online, by phone or in person at the Earth City office. The firm says it handles candidate sourcing, screening and placement, and lists a Predictive Index assessment among its employer resources.",
+   "good": [
+    "Clear office and back-office focus",
+    "Covers temp, temp-to-hire and direct hire for the same roles"
+   ],
+   "watch": [
+    "Not built for warehouse or production crews",
+    "Earth City address is a drive from south county offices"
+   ]
+  },
+  {
+   "id": "manpower-st-louis",
+   "name": "Manpower",
+   "url": "https://www.manpower.com/en/about-us/locations/saint-louis,-mo",
+   "parent": "ManpowerGroup",
+   "model": "General staffing branch",
+   "hq": "622 Emerson Road, Suite 110, Creve Coeur, MO 63141",
+   "bestFor": "Employers that want a national brand with a local branch covering all specialties",
+   "summary": "Manpower's Saint Louis branch is in Creve Coeur and lists its specialty as \"All,\" with hours from 8:00 a.m. to 5:00 p.m. The national site links programs such as a Mature Worker Program, the Academy of Advanced Manufacturing and the MyPath development track. Workers get benefits, training and career planning, according to the location page. The site is copyrighted by ManpowerGroup.",
+   "good": [
+    "Broad coverage under one national brand",
+    "Training and development programs for associates"
+   ],
+   "watch": [
+    "Branch page gives few local details, so ask what it fills most",
+    "No St. Louis fill-time data published"
+   ]
+  },
+  {
+   "id": "xclusive-st-louis",
+   "name": "Xclusive",
+   "url": "https://xclusivestaffing.com/locations/st-louis-staffing-agency/",
+   "parent": "Xclusive Services",
+   "model": "Hospitality staffing, overnight janitorial and department outsourcing",
+   "hq": "1824 Chouteau Avenue, St. Louis, MO 63103",
+   "bestFor": "Hotels, convention spaces and venues needing housekeeping, banquet or food and beverage staff",
+   "summary": "Xclusive Services was founded in 2002 and runs a St. Louis office on Chouteau Avenue, about five minutes from downtown by its own description. It staffs hotel housekeeping, banquet, food and beverage and front-of-house roles, and also offers overnight janitorial and fully managed departments. The company says it does not subcontract and trains teams to hospitality, OSHA and food safety standards. Its corporate headquarters is in Westminster, Colorado.",
+   "good": [
+    "Hospitality is the whole business, not a side line",
+    "Can take over an entire department, not just fill shifts"
+   ],
+   "watch": [
+    "Not a fit for warehouse or office roles",
+    "Office closes at 4PM on Fridays per posted hours"
+   ]
+  },
+  {
+   "id": "aston-carter-st-louis",
+   "name": "Aston Carter",
+   "url": "https://www.astoncarter.com/en/locations/north-america/united-states/missouri/st-louis",
+   "parent": "Aston Carter",
+   "model": "Professional staffing and consulting services",
+   "hq": "2 Cityplace Dr, Suite 385, St. Louis, MO 63141",
+   "bestFor": "Finance, HR, supply chain and business operations roles at corporate offices",
+   "summary": "Aston Carter's St. Louis office is on Cityplace Drive. The company's areas of expertise are finance and accounting, business operations and administrative, human resources and talent acquisition, supply chain and procurement, and data centers. Its job boards cover accounting, HR, office and clerical, and supply chain work. The site offers both staffing and consulting services and notes that some content may not reflect its Canadian, Asia-Pacific or European markets.",
+   "good": [
+    "Professional and corporate roles rather than hourly labor",
+    "Consulting option for larger projects"
+   ],
+   "watch": [
+    "Local page is thin, so request a St. Louis capabilities overview",
+    "Not suited to production or hospitality shifts"
+   ]
+  }
+ ],
+ "inhouse": {
+  "h": "Running hourly and office hiring in St. Louis without an agency",
+  "p": [
+   "Agency markups pay for speed and for a bench of workers who already passed a background check. If you hire the same picker, packer or front desk role every month, though, you may be paying that premium on work your own team could absorb. The question is whether you have someone who can own applicant flow, call people back the same day and run orientation on a fixed schedule.",
+   "Hourly hiring in the metro rewards response time. Several firms here say they call applicants within hours, and in-house teams have to match that or lose candidates to the next posting. Keep the application short, text candidates rather than waiting on email, and post a standing weekly interview block so people can show up without scheduling back and forth. For office roles, a structured phone screen and a consistent skills check do more than a longer job description.",
+   "Sourcing is the harder part once job boards dry up. Some staffing teams use AI tools to find candidates and handle first contact. Noon is one of them, offering <a href='https://www.noon.ai/built-for/staffing-agencies' target='_blank' rel='noopener'>AI candidate sourcing paired with email and SMS outreach</a> aimed at recruiting teams that run many searches at once. Whatever tool you choose, measure it on reply rates and shows, not on profiles found.",
+   "A common middle path is to keep a payrolling or temp-to-hire partner for peak season and hire year-round roles yourself. If your volume is mostly warehouse work, the <a href='/agencies/light-industrial-staffing-agencies/'>light industrial staffing agencies guide</a> covers firms built for that work."
+  ]
+ },
+ "sections": [
+  {
+   "h": "Where the offices sit, and why it matters for your shifts",
+   "p": [
+    "The northwest cluster is the densest. <a href='https://www.crownstaffing.com/location/st-louis/' target='_blank' rel='noopener'>Crown Staffing</a> works from Dorsett Road in Maryland Heights, and <a href='https://oninstaffing.com/locations/mo/stlu/' target='_blank' rel='noopener'>Ōnin Staffing</a> says its Concourse Drive office serves the Westport Plaza corridor. <a href='https://www.expresspros.com/us-missouri-maryland-heights' target='_blank' rel='noopener'>Express</a> describes Earth City and Riverport as the metro's largest light industrial corridors and staffs Hazelwood, Bridgeton and the Maryland Heights industrial parks. <a href='https://stivers.com/locations/st-louis-staffing-agency/' target='_blank' rel='noopener'>Stivers</a> sits on the Earth City Expressway but fills office seats rather than dock shifts.",
+    "Outside that cluster, the picture changes. <a href='https://www.westsidepersonnel.com/' target='_blank' rel='noopener'>Westside Personnel</a> covers Fenton and Pacific from two branches, and <a href='https://www.universalstaffingstl.com/' target='_blank' rel='noopener'>Universal Staffing</a> works from West Clay Street in St. Charles. <a href='https://www.southsidetemporaries.com/about/' target='_blank' rel='noopener'>Southside Temporaries</a> lists St. Louis City and County, St. Charles County and Jefferson County as its service area. Crown's job board even reaches Washington, Wright City and Centralia. For comparison with another Missouri metro, see the <a href='/agencies/staffing-agencies-in-kansas-city/'>Kansas City staffing agencies list</a>."
+   ]
+  },
+  {
+   "h": "Fill times, payrolling and other terms the firms publish",
+   "p": [
+    "None of the ten pages listed bill rates or markups. Express is the only one that publishes role-by-role time frames: same-day forklift placements, most office roles in 48 to 72 hours, skilled trades searches in 5 to 10 business days and event staff within 24 hours when ordered a business day ahead. Treat those as the firm's own typical figures and ask how they hold up during peak season.",
+    "Payrolling shows up repeatedly among the local light industrial firms. Southside, Universal and Westside all offer it, which helps if you recruit a worker yourself and want the agency to carry payroll and related administration. Universal spells out that its payrolling covers taxes, unemployment and workers' compensation. For a broader look at how generalist firms structure these services, read the <a href='/agencies/staffing-and-recruiting-firms/'>staffing and recruiting firms guide</a>."
+   ]
+  },
+  {
+   "h": "At a glance: focus, office and engagement types",
+   "p": [
+    "The table condenses the list. Office locations are taken from each firm's St. Louis page.",
+    "<table><thead><tr><th>Firm</th><th>Main focus</th><th>St. Louis area office</th><th>Engagement types</th></tr></thead><tbody><tr><td>Southside Temporaries</td><td>Light industrial, clerical, skilled trades</td><td>Manchester Avenue, St. Louis</td><td>Temp, temp-to-hire, direct hire, payrolling</td></tr><tr><td>Westside Personnel</td><td>General labor, light industrial, clerical</td><td>Fenton and Pacific</td><td>Temp, temp-to-hire, direct hire, vendor-on-premise, payrolling</td></tr><tr><td>Universal Staffing of St. Louis</td><td>Light industrial and clerical</td><td>St. Charles</td><td>Temp, temp-to-hire, permanent, payrolling</td></tr><tr><td>Crown Staffing</td><td>Warehouse, industrial, office, trades</td><td>Maryland Heights</td><td>Temp, temp-to-hire, on-site, direct hire</td></tr><tr><td>Ōnin Staffing</td><td>Manufacturing and logistics</td><td>Concourse Dr, Maryland Heights area</td><td>Not detailed on the branch page</td></tr><tr><td>Express (Maryland Heights)</td><td>Office, light industrial, hospitality, trades</td><td>Administration Drive, Maryland Heights</td><td>Temporary, long-term, specialized search</td></tr><tr><td>Stivers</td><td>Administrative, accounting, HR</td><td>Earth City</td><td>Temp, temp-to-hire, direct hire</td></tr><tr><td>Manpower</td><td>All specialties</td><td>Creve Coeur</td><td>Not detailed on the branch page</td></tr><tr><td>Xclusive</td><td>Hotels, banquets, janitorial</td><td>Chouteau Avenue, St. Louis</td><td>Flexible staffing, outsourcing, direct hire</td></tr><tr><td>Aston Carter</td><td>Finance, HR, supply chain, operations</td><td>Cityplace Dr, St. Louis</td><td>Staffing and consulting</td></tr></tbody></table>",
+    "If your hiring is mostly drivers and distribution roles, the <a href='/agencies/logistics-staffing-agencies/'>logistics staffing agencies guide</a> goes deeper on that category."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which St. Louis staffing agencies focus on warehouse and production work?",
+   "a": "Southside Temporaries, Westside Personnel and Universal Staffing of St. Louis all lead with light industrial staffing. Crown Staffing and Ōnin Staffing also fill warehouse and manufacturing roles from Maryland Heights."
+  },
+  {
+   "q": "Is there an agency here for hotel and banquet staff?",
+   "a": "Xclusive staffs hotel housekeeping, banquet, food and beverage and front-of-house roles from its Chouteau Avenue office. Express in Maryland Heights also staffs hotels and event venues around Westport Plaza."
+  },
+  {
+   "q": "Which firms handle accounting and HR roles?",
+   "a": "Stivers specializes in office, accounting and human resources positions, and Aston Carter lists finance and accounting, HR and talent acquisition among its areas of expertise."
+  },
+  {
+   "q": "Can an agency just run payroll for a worker I found myself?",
+   "a": "Yes. Southside Temporaries, Universal Staffing of St. Louis and Westside Personnel all list payrolling services. Ask each for written terms, since none published pricing on the pages read on December 4, 2026."
+  }
+ ],
+ "related": [
+  {
+   "href": "/agencies/staffing-agencies-in-kansas-city/",
+   "label": "Staffing agencies in Kansas City"
+  },
+  {
+   "href": "/agencies/light-industrial-staffing-agencies/",
+   "label": "Light industrial staffing agencies"
+  },
+  {
+   "href": "/agencies/logistics-staffing-agencies/",
+   "label": "Logistics staffing agencies"
+  },
+  {
+   "href": "/agencies/staffing-and-recruiting-firms/",
+   "label": "Staffing and recruiting firms"
+  },
+  {
+   "href": "/agencies/staffing-agencies-in-chicago/",
+   "label": "Staffing agencies in Chicago"
+  }
+ ]
+}
 ]
