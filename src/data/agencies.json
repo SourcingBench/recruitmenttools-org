@@ -12750,5 +12750,270 @@
         "label": "Staffing agencies in Houston"
       }
     ]
+  },
+  {
+    "slug": "software-engineering-recruitment-agencies",
+    "short": "Software engineering recruitment agencies",
+    "h1": "Software engineering recruitment agencies: 9 firms matched to the developer hire you are making, from founding AI engineers to contract benches and heads of engineering",
+    "seoTitle": "Software Engineering Recruitment Agencies (2026): 9 Firms",
+    "description": "Nine software engineering recruitment agencies sorted by hire: founding and AI engineers, contingency searches, contract developers at scale and tech leaders.",
+    "date": "2026-12-04",
+    "updated": "2026-12-04",
+    "lead": "Startups hiring their first AI or backend engineers should call <b>Cadre</b> or <b>Recruiting from Scratch</b> first. Companies that want to pay only on a successful hire should look at <b>Axis Tech</b>. Teams that need contract developers or a try-before-you-commit option should compare <b>Cordova</b>, <b>Robert Half</b> and <b>Kforce</b>. Bigger programs with global reach point to <b>TEKsystems</b>, and engineering leadership searches point to <b>Harvey Nash USA</b> or <b>Hunt Club</b>. Every claim below comes from the firms' own websites, read on December 4, 2026. The firms are grouped by the hire they suit, not by headcount or revenue.",
+    "shortAnswer": "For founding or AI engineers at a venture-backed startup, start with <b>Cadre</b> (80% of its current searches are for AI companies) or <b>Recruiting from Scratch</b>. For contingency hiring with no upfront fee, use <b>Axis Tech</b>. For contract, contract-to-hire or direct hire with stack-specific screening, try <b>Cordova</b>. For contract developers at volume, compare <b>Robert Half</b> and <b>Kforce</b>. <b>TEKsystems</b> suits large technology programs across many locations. For heads of engineering, consider <b>Harvey Nash USA</b>, and for executive product and AI leaders at VC or PE-backed companies, consider <b>Hunt Club</b>.",
+    "choose": [
+      {
+        "h": "Write down the stage of the company, not just the role.",
+        "p": "A seed-stage startup hiring engineer number three and an enterprise adding a tenth contract developer need different partners. Cadre and Recruiting from Scratch aim at high-growth and AI-native startups. Robert Half and Kforce are built to supply staff at volume."
+      },
+      {
+        "h": "Pick the engagement model before the firm.",
+        "p": "Decide whether you want a permanent hire on contingency, a contractor who starts quickly, a contract-to-hire trial or a statement of work. Then shortlist firms whose sites actually offer that model."
+      },
+      {
+        "h": "Ask who screens the code.",
+        "p": "Axis Tech says engineers screen its candidates, and Cordova says every profile passes a technical assessment tied to your stack. Ask any agency what its screen covers and who runs it."
+      },
+      {
+        "h": "Separate leadership from individual contributors.",
+        "p": "A VP or head of engineering search runs through networks and references, not job boards. Use a search firm for that seat and a delivery partner for the team below it."
+      }
+    ],
+    "firms": [
+      {
+        "id": "cadre",
+        "name": "Cadre",
+        "url": "https://yourcadre.com/",
+        "parent": "Cadre",
+        "model": "Boutique software engineering recruiting",
+        "hq": "Not stated on the pages read",
+        "bestFor": "High-growth startups hiring founding, AI and senior backend engineers",
+        "summary": "Cadre has recruited software engineers for high-growth startups since 2007 and says 80% of its current searches are for AI companies. It keeps its team at fifteen recruiters or fewer and says it has never posted a job. Its matching engine draws on more than 1,400 placements, and candidates opt in to each introduction after reviewing the role and pay. The firm publishes a target that 84% of the candidates it sends will be ones you want to interview.",
+        "good": [
+          "Deep focus on AI and infrastructure engineering roles",
+          "Candidates have already said yes before you meet them"
+        ],
+        "watch": [
+          "Small team that only takes searches it believes it can fill",
+          "No contract or temporary staffing described"
+        ]
+      },
+      {
+        "id": "recruiting-from-scratch",
+        "name": "Recruiting from Scratch",
+        "url": "https://www.recruitingfromscratch.com/",
+        "parent": "Recruiting from Scratch",
+        "model": "Technical recruiting with a dedicated recruiter per client",
+        "hq": "Not stated on the pages read; its recruiters work remotely across the US",
+        "bestFor": "Seed to Series B AI-native startups hiring senior software engineers without an internal recruiting team",
+        "summary": "Recruiting from Scratch focuses on senior software engineers for AI-native companies and assigns each client a dedicated recruiter. It reports more than 300 placements across more than 150 companies, with an average of 29 days to hire. Clients named on its site include Scale AI, Decagon and Coda. The about page says it covers individual contributors through leadership roles and starts sourcing within 48 hours.",
+        "good": [
+          "Pairs software-driven sourcing with recruiters who learn your stack",
+          "Also covers product, design and other startup functions"
+        ],
+        "watch": [
+          "Placement volume is smaller than the national staffing firms",
+          "Contract staffing is not described on the pages read"
+        ]
+      },
+      {
+        "id": "axis-tech",
+        "name": "Axis Tech",
+        "url": "https://www.axistechus.com/",
+        "parent": "Axis Tech",
+        "model": "Contingency recruiting for software and technology roles",
+        "hq": "Dallas, Texas",
+        "bestFor": "US companies that want screened software engineers and pay only after a hire",
+        "summary": "Axis Tech describes itself as engineer-led and recruits software, cloud, infrastructure, data and AI professionals for US businesses. It works on contingency, with no upfront fee and no charge for reviewing or interviewing candidates. Before submission, it screens for technical experience, projects, skills and communication. The site highlights TypeScript, React, Node.js, Python, AWS and SQL as focus technologies.",
+        "good": [
+          "Fee is due only on a successful hire",
+          "Short, screened lists instead of resume volume"
+        ],
+        "watch": [
+          "Placement fee amount is not published",
+          "No track record figures on the page read"
+        ]
+      },
+      {
+        "id": "cordova",
+        "name": "Cordova",
+        "url": "https://www.cordova.com/recruiting/employers",
+        "parent": "Cordova",
+        "model": "IT and executive recruiting: direct hire, contract and contract-to-hire",
+        "hq": "Not stated on the pages read; its employer contact link goes to an Omaha page",
+        "bestFor": "Teams that want to trial an engineer on contract before converting, with stack-specific screening",
+        "summary": "Cordova runs separate recruiting teams for IT and executive search. Employers can choose direct hire, contract or contract-to-hire. A discovery call covers your stack and team culture, and each candidate clears a technical assessment for that stack before you see a profile. The firm says its first qualified submittal arrives in under two weeks on average.",
+        "good": [
+          "Contract-to-hire lowers the risk of a permanent miss",
+          "Taps passive engineers who are not on job boards"
+        ],
+        "watch": [
+          "Its footer also lists software and AI development, so confirm you are buying recruiting",
+          "Speed figure is an average, not a guarantee"
+        ]
+      },
+      {
+        "id": "robert-half-tech",
+        "name": "Robert Half (tech and IT)",
+        "url": "https://www.roberthalf.com/us/en/tech-it",
+        "parent": "Robert Half",
+        "model": "IT recruiting and tech staffing",
+        "hq": "Not stated on the pages read",
+        "bestFor": "Companies filling software, DevOps, cloud and data roles across many levels",
+        "summary": "Robert Half's technology practice groups hiring into software and applications, AI and machine learning, cloud and networking, data, security and enterprise systems. Top software roles it lists include software engineer, DevOps engineer and web developer. AI engineer and AI architect sit in its machine learning group. The page says it supports teams of all sizes.",
+        "good": [
+          "One vendor for software, data, cloud and ERP engineers",
+          "Covers adjacent roles like security and enterprise systems"
+        ],
+        "watch": [
+          "Generalist tech desk, so ask about depth in your stack",
+          "Startup founding hires may fit a boutique better"
+        ]
+      },
+      {
+        "id": "kforce",
+        "name": "Kforce",
+        "url": "https://www.kforce.com/",
+        "parent": "Kforce",
+        "model": "Temporary and direct-hire staffing plus technology solutions",
+        "hq": "Not stated on the pages read",
+        "bestFor": "Enterprises adding contract developers and technical teams on digital transformation work",
+        "summary": "Kforce specializes in technology, finance and accounting, and professional staffing. It says it has placed professionals on temporary and direct-hire terms for 60 years. About 17,000 experts work each year with Fortune 500 and other leading companies through Kforce. It also curates teams of technical experts for solutions tailored to each client.",
+        "good": [
+          "Scale for multiple contract hires at once",
+          "Can deliver curated teams, not only individuals"
+        ],
+        "watch": [
+          "Software is one practice among several",
+          "Less suited to a single founding hire at a seed startup"
+        ]
+      },
+      {
+        "id": "teksystems",
+        "name": "TEKsystems",
+        "url": "https://www.teksystems.com/en/",
+        "parent": "Allegis Group",
+        "model": "Business and technology solutions with global delivery",
+        "hq": "Not stated on the pages read; more than 100 locations worldwide",
+        "bestFor": "Large organizations running cloud, AI or modernization programs that need engineers across regions",
+        "summary": "TEKsystems reports more than 100 locations worldwide, more than $7.5 billion in annual revenue and 98% customer retention. Its Global Services arm was named 2026 Google Cloud Partner of the Year for North America in the U.S. Case studies on the homepage cover an AWS cloud migration and an Azure OpenAI hiring tool. It cites partnerships with major software providers, including Amazon Web Services.",
+        "good": [
+          "Global footprint for distributed engineering work",
+          "Strong cloud and AI delivery credentials"
+        ],
+        "watch": [
+          "Homepage leads with services, so confirm staffing scope directly",
+          "Site notes content may not reflect its Asia-Pacific or European markets"
+        ]
+      },
+      {
+        "id": "harvey-nash-usa",
+        "name": "Harvey Nash USA",
+        "url": "https://www.harveynashusa.com/specialisms/software-development-and-engineering-recruitment",
+        "parent": "Harvey Nash",
+        "model": "Full-time hire, contract staffing, executive search, interim and SOW",
+        "hq": "Not stated on the pages read; talent network across the United States",
+        "bestFor": "Companies hiring from developers up to engineering managers and heads of engineering",
+        "summary": "Harvey Nash places backend, frontend, full-stack, mobile, cloud and QA engineers, along with technical leads, engineering managers and heads of engineering. It offers permanent placement, contract staffing, executive search, interim cover and statement of work delivery. The firm works with start-ups, mid-sized companies and large enterprises. One case study describes benchmarking pay against the U.S. market and refining technical assessments to cut offer drop-offs.",
+        "good": [
+          "Covers individual contributors and engineering leadership",
+          "SOW option for outcome-based delivery"
+        ],
+        "watch": [
+          "Broad menu, so name the exact engagement type up front",
+          "No placement or speed figures on the page read"
+        ]
+      },
+      {
+        "id": "hunt-club",
+        "name": "Hunt Club",
+        "url": "https://www.huntclub.com/",
+        "parent": "Hunt Club",
+        "model": "Executive search and team builds",
+        "hq": "Not stated on the pages read",
+        "bestFor": "VC and PE-backed companies hiring product, AI and other technical executives",
+        "summary": "Hunt Club runs executive search for VC and PE-backed high-growth companies. It finds candidates through referrals from people they already trust, backed by an integrated search platform and network. Placements shown include a Chief Product Officer at BigTime, a Head of AI Solutions at Shore Capital and a Head of Product at Hungryroot. Its site title adds team builds to its executive search work.",
+        "good": [
+          "Referral-based sourcing reaches leaders who are not applying",
+          "Team builds can follow the leadership hire"
+        ],
+        "watch": [
+          "Most examples are non-engineering executives, so ask about CTO searches",
+          "Not a fit for individual developer roles"
+        ]
+      }
+    ],
+    "inhouse": {
+      "h": "Sourcing software engineers in-house",
+      "p": [
+        "Agency fees make sense for a founding hire, a hard AI search or a sudden contract surge. They are harder to justify when you are hiring your fourth mid-level backend engineer and already know the stack, the pay band and the interview loop. At that point the scarce input is reach: finding engineers who are not applying and getting them to reply.",
+        "In-house teams handle this with a recruiter who owns the pipeline, engineers who run a consistent technical screen, and tooling for outbound sourcing. AI sourcing tools now cover much of that outbound step. Noon is one option, offering <a href='https://www.noon.ai/built-for/software-engineers' target='_blank' rel='noopener'>AI sourcing built for engineering hiring</a> with outreach sent by email and SMS. Compare a few tools on how well they read technical profiles before committing.",
+        "Many companies end up with a hybrid: internal sourcing for repeat roles, one contract partner for project spikes, and a search firm for leadership. If your first step is hiring that internal recruiter, the <a href='/agencies/hr-headhunters/'>HR headhunters guide</a> lists firms that place talent acquisition leaders."
+      ]
+    },
+    "sections": [
+      {
+        "h": "Contingency, contract and search: how the sites describe their terms",
+        "p": [
+          "None of the nine firms published a fee percentage or markup on the pages read, but several spell out how billing is triggered. <a href='https://www.axistechus.com/' target='_blank' rel='noopener'>Axis Tech</a> is the clearest: contingency only, with the placement fee due after you hire someone it introduced. <a href='https://www.cordova.com/recruiting/employers' target='_blank' rel='noopener'>Cordova</a> offers direct hire, contract and contract-to-hire, the last of which lets you work with an engineer before making the role permanent.",
+          "At the broad end, <a href='https://www.harveynashusa.com/specialisms/software-development-and-engineering-recruitment' target='_blank' rel='noopener'>Harvey Nash</a> lists permanent, contract, executive search, interim and statement of work delivery, and <a href='https://www.kforce.com/' target='_blank' rel='noopener'>Kforce</a> places people on temporary and direct-hire terms. Get every quote in writing and compare like with like. For a wider view of how generalist firms price, see the <a href='/agencies/staffing-and-recruiting-firms/'>staffing and recruiting firms guide</a>."
+        ]
+      },
+      {
+        "h": "How to brief an agency on your stack",
+        "p": [
+          "A job description lists languages. A good brief explains what the engineer will actually build, which parts of the stack are negotiable, and what candidates must avoid. <a href='https://www.cordova.com/recruiting/employers' target='_blank' rel='noopener'>Cordova</a> starts with a discovery call about your stack and what great looks like in the role. <a href='https://yourcadre.com/' target='_blank' rel='noopener'>Cadre</a> records candidate preferences such as remote-first work or a dislike of pure feature work, so your brief should state those trade-offs too.",
+          "Share your interview loop and any take-home test, so the agency's screen does not duplicate yours. Name two or three companies whose engineers you would hire tomorrow. <a href='https://www.recruitingfromscratch.com/about-us' target='_blank' rel='noopener'>Recruiting from Scratch</a> says it starts sourcing within 48 hours, so a vague brief gets acted on fast. For senior leadership briefs, the <a href='/agencies/engineering-headhunters/'>engineering headhunters guide</a> covers CTO and VP specialists."
+        ]
+      },
+      {
+        "h": "At a glance: hire type, model and location",
+        "p": [
+          "The table condenses the firm list. Where a site did not state a headquarters, the cell says so rather than guessing.",
+          "<table><thead><tr><th>Firm</th><th>Hire type</th><th>Model</th><th>Where it is based</th></tr></thead><tbody><tr><td>Cadre</td><td>Founding and AI engineers</td><td>Boutique recruiting</td><td>Not stated</td></tr><tr><td>Recruiting from Scratch</td><td>Senior engineers at AI-native startups</td><td>Dedicated recruiter</td><td>Remote across the US</td></tr><tr><td>Axis Tech</td><td>Software, cloud, data and AI roles</td><td>Contingency</td><td>Dallas, Texas</td></tr><tr><td>Cordova</td><td>Stack-screened engineers</td><td>Direct, contract, contract-to-hire</td><td>Not stated (Omaha contact page)</td></tr><tr><td>Robert Half</td><td>Software, DevOps, cloud, data</td><td>Tech staffing</td><td>Not stated</td></tr><tr><td>Kforce</td><td>Contract developers and teams</td><td>Temporary and direct hire</td><td>Not stated</td></tr><tr><td>TEKsystems</td><td>Large cloud and AI programs</td><td>Technology solutions</td><td>100+ locations worldwide</td></tr><tr><td>Harvey Nash USA</td><td>Developers to heads of engineering</td><td>Perm, contract, search, SOW</td><td>US network</td></tr><tr><td>Hunt Club</td><td>Product and AI executives</td><td>Executive search</td><td>Not stated</td></tr></tbody></table>",
+          "Hiring in a single metro? The <a href='/agencies/staffing-agencies-in-nyc/'>NYC staffing agencies guide</a> covers local options in New York."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does a software engineering recruitment agency do that a job board does not?",
+        "a": "It finds engineers who are not applying, screens them against your stack and manages scheduling and offers. Cadre, for example, says it has never posted a job and relies on engineers it has already met."
+      },
+      {
+        "q": "Which firm here suits a startup's first AI engineer?",
+        "a": "Cadre says 80% of its current searches are for AI companies, and Recruiting from Scratch focuses on senior engineers for AI-native startups. Both work with early-stage, high-growth teams."
+      },
+      {
+        "q": "Can I avoid paying a recruiter before I hire?",
+        "a": "Yes. Axis Tech works on contingency, with no upfront fee and payment due only after you hire a candidate it introduced."
+      },
+      {
+        "q": "What is contract-to-hire for developers?",
+        "a": "The engineer starts on a contract and converts to a permanent employee if the fit works. Cordova lists it alongside direct hire and contract, as a way to cut the risk of a bad permanent hire."
+      },
+      {
+        "q": "Do these agencies publish their fees?",
+        "a": "None of the pages read on December 4, 2026 listed percentages or markups. Ask each firm for written terms and compare contingency, contract and search pricing side by side."
+      }
+    ],
+    "related": [
+      {
+        "href": "/agencies/engineering-headhunters/",
+        "label": "Engineering headhunters"
+      },
+      {
+        "href": "/agencies/staffing-and-recruiting-firms/",
+        "label": "Staffing and recruiting firms"
+      },
+      {
+        "href": "/agencies/staffing-agencies-in-nyc/",
+        "label": "Staffing agencies in NYC"
+      },
+      {
+        "href": "/agencies/staffing-agencies-in-austin/",
+        "label": "Staffing agencies in Austin"
+      }
+    ]
   }
 ]

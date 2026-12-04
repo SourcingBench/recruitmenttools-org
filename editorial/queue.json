@@ -181,7 +181,9 @@
    "keyword": "software engineering recruitment agencies",
    "volume": 170,
    "noon_target": "/built-for/software-engineers",
-   "status": "queued"
+   "status": "published",
+   "slug": "software-engineering-recruitment-agencies",
+   "date": "2026-12-04"
   },
   {
    "id": "rt-021",
