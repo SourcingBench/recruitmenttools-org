@@ -13299,5 +13299,279 @@
    "label": "Staffing agencies in Chicago"
   }
  ]
+},
+{
+    "slug": "medical-recruitment-agencies",
+    "short": "Medical recruitment agencies",
+    "h1": "Medical recruitment agencies for allied health: 10 firms grouped by the clinical work they fill, from CT and lab techs to therapists and per diem coverage",
+    "seoTitle": "Medical Recruitment Agencies (2026): 10 Allied Health Firms",
+    "description": "Ten medical recruitment agencies for allied health roles, grouped by work: imaging, lab, cardiopulmonary, therapy, and travel or per diem programs.",
+    "date": "2026-12-05",
+    "updated": "2026-12-05",
+    "lead": "If your open role is a CT tech, sonographer, histotech or respiratory therapist, start with <b>Triage Staffing</b>, <b>LRS Healthcare</b>, <b>Medical Solutions</b> or <b>Advantis Medical</b>. Their job menus go deepest into imaging, laboratory and cardiopulmonary titles. If the gap is a PT, OT or SLP, call <b>Jackson Therapy Partners</b> first and compare <b>CoreMedical Group</b>. For a short list of common allied travel roles, look at <b>Host Healthcare</b> and <b>Nomad Health</b>. For a whole contingent workforce program, look at <b>TotalMed</b>, and for local contracts and per diem shifts, look at <b>PRN Healthcare</b>. This guide covers clinical roles that are not physicians or nurses. Nurse staffing has its own guide on <a href='/agencies/nursing-staffing-agencies/'>nursing staffing agencies</a>, and physician searches are handled in separate coverage. Every firm fact below comes from the firms' own websites, read on December 5, 2026, and the firms are grouped by the kind of work they fill, not ranked.",
+    "shortAnswer": "For imaging, lab and cardiopulmonary techs, compare <b>Triage Staffing</b>, <b>LRS Healthcare</b> (a Jackson Healthcare company in Omaha), <b>Medical Solutions</b> (which absorbed Aureus Medical) and <b>Advantis Medical</b> (Dallas). For PT, OT and SLP, use <b>Jackson Therapy Partners</b>, which says it has served more than 1,800 facilities since 2006, or <b>CoreMedical Group</b>. For common allied travel roles, try <b>Host Healthcare</b> or <b>Nomad Health</b>. For MSP or RPO programs, consider <b>TotalMed</b>. For local contracts, per diem and permanent allied hires, consider <b>PRN Healthcare</b> in Appleton, Wisconsin.",
+    "choose": [
+        {
+            "h": "Write the exact modality and credential, not just the department.",
+            "p": "A request for a radiology tech can mean X-ray, CT, MRI, mammography, IR or PET/CT, and each firm lists these separately. <a href='https://triagestaff.com/' target='_blank' rel='noopener'>Triage Staffing</a> splits ultrasound alone into general, echo, vascular, high risk OB and pediatric echo. Send the agency the precise title and any multi-modality requirement so it can search the right pool."
+        },
+        {
+            "h": "Match the firm to the department, not to its brand.",
+            "p": "Several of these firms lead with travel nursing on their homepages, yet their allied menus differ a lot. Check that the agency actually lists your title. Advantis lists intraoperative neuromonitoring techs and polysomnographers, while Nomad Health's allied list stays with nine common roles. Behavioral health roles are covered in our guide to <a href='/agencies/mental-health-staffing-agencies/'>mental health staffing agencies</a>."
+        },
+        {
+            "h": "Decide on travel, local, per diem or permanent before calling.",
+            "p": "Medical Solutions, PRN Healthcare and TotalMed describe several placement types, while Host and Nomad present mostly travel work on the pages read. If you may want to keep the clinician, ask about permanent placement or conversion at the start, not in week ten."
+        },
+        {
+            "h": "Ask who checks credentials and how you will see the file.",
+            "p": "LRS describes dedicated credentialing, HR and payroll teams, and Jackson Therapy Partners names credentialing coordinators on its staff. Ask each agency what it verifies, when, and whether you receive the documents before day one."
+        }
+    ],
+    "firms": [
+        {
+            "id": "triage-staffing",
+            "name": "Triage Staffing",
+            "url": "https://triagestaff.com/",
+            "parent": "Triage Staffing",
+            "model": "Imaging, lab and cardiopulmonary: travel medical staffing",
+            "hq": "Not listed on its site",
+            "bestFor": "Hospitals that need niche imaging, laboratory or pharmacy tech travelers",
+            "summary": "Triage publishes one of the widest allied job menus in this group. Its radiology list runs from X-ray, CT and MRI techs to nuclear medicine, PET/CT, mammography, dosimetrists and radiation therapists. Its laboratory list covers blood bank techs, clinical lab scientists, cytotechnologists, histotechnicians, microbiology technologists, MLTs and pathologists' assistants. It also lists pharmacy techs, sterile processing techs, sleep techs and certified ophthalmic assistants, and employers can submit a staffing request on its site.",
+            "good": [
+                "Very granular title list across imaging and lab",
+                "Says it sets honest expectations with travelers about assignments"
+            ],
+            "watch": [
+                "Headquarters and client terms are not on the page read",
+                "Homepage leads with travel nursing, so confirm allied desk depth"
+            ]
+        },
+        {
+            "id": "lrs-healthcare",
+            "name": "LRS Healthcare",
+            "url": "https://lrshealthcare.com/",
+            "parent": "Jackson Healthcare",
+            "model": "Imaging, lab and cardiopulmonary: travel allied and nursing staffing",
+            "hq": "1120 N. 103rd Plaza, Suite 300, Omaha, NE 68114",
+            "bestFor": "Facilities filling cardiopulmonary, imaging, laboratory, pharmacy and therapy travel roles",
+            "summary": "LRS Healthcare matches travel nurses and allied professionals with facilities nationwide and organizes its allied jobs into cardiopulmonary, imaging, laboratory, pharmacy and therapy. Its footer identifies it as a Jackson Healthcare company and lists a 16-point screening process. Travelers get access to dedicated credentialing, HR and payroll teams, and the firm says support is available 24/7/365. Its site also states it is certified by the Joint Commission.",
+            "good": [
+                "Clear allied categories that mirror hospital departments",
+                "Published screening process and in-house credentialing team"
+            ],
+            "watch": [
+                "Its about page returned an error when read, so ask for company details directly",
+                "Client-side contract terms are not described on the pages read"
+            ]
+        },
+        {
+            "id": "medical-solutions",
+            "name": "Medical Solutions",
+            "url": "https://www.medicalsolutions.com/allied/",
+            "parent": "Medical Solutions",
+            "model": "Imaging, lab and cardiopulmonary: travel, local, PRN and permanent staffing",
+            "hq": "Not listed on its site",
+            "bestFor": "Systems that want one firm for travel, local, PRN and permanent allied roles",
+            "summary": "Medical Solutions lists travel, local, PRN and permanent placement types. Its allied application covers CT, MRI, IR, mammography, nuclear medicine and PET techs, sonographers, cytotechnologists, histotechnologists, MLTs, CLSs, pharmacy techs, surgical techs, perfusionists, dosimetrists and medical physicists. Aureus Medical is now part of Medical Solutions, and aureusmedical.com redirects to its site. For clients it describes workforce solutions, technology and strike staffing, and it says it is certified by The Joint Commission.",
+            "good": [
+                "Broad title coverage, including rare roles like perfusionist and medical physicist",
+                "Several placement types under one vendor"
+            ],
+            "watch": [
+                "Recent Aureus merger, so confirm which recruiters now own your account",
+                "Headquarters is not stated on the pages read"
+            ]
+        },
+        {
+            "id": "advantis-medical",
+            "name": "Advantis Medical",
+            "url": "https://advantismed.com/",
+            "parent": "Advantis Medical",
+            "model": "Imaging, lab and cardiopulmonary: travel allied, therapy and nursing",
+            "hq": "12001 N Central Expy, Dallas, TX 75243",
+            "bestFor": "Employers filling specialty techs such as IONM, polysomnography or multi-modality imaging",
+            "summary": "Advantis showed 8,891 live travel jobs on December 5, 2026, and says it has more than 700 five-star reviews. Its allied list includes CT, MRI, X-ray, ultrasound, cath lab, IR and nuclear medicine techs, medical lab scientists, histotechs, intraoperative neuromonitoring techs, polysomnographers, radiation therapists and physicists. Weekly pay is shown on every job without an account. Its co-founders bring more than 50 years of combined staffing experience, according to its about page.",
+            "good": [
+                "Pay transparency on postings helps you benchmark your bill rate",
+                "Publishes imaging salary reports and PT and OT compact license resources"
+            ],
+            "watch": [
+                "Brand messaging is aimed mainly at travelers",
+                "Employer services are linked but not detailed on the pages read"
+            ]
+        },
+        {
+            "id": "jackson-therapy-partners",
+            "name": "Jackson Therapy Partners",
+            "url": "https://www.jacksontherapy.com/",
+            "parent": "Jackson Healthcare",
+            "model": "Therapy: contract and permanent PT, OT and SLP staffing",
+            "hq": "2301 Lucien Way, Suite 325, Maitland, FL 32751",
+            "bestFor": "Rehab, outpatient, hospital and skilled nursing settings hiring PTs, OTs, SLPs and assistants",
+            "summary": "Jackson Therapy Partners has placed PTs, OTs and SLPs since 2006 and says it serves more than 1,800 facilities. It places therapists in contract and direct hire roles across rehab, outpatient, hospital, assisted living, CCRC and skilled nursing settings. Clients rate it 9 out of 10 on ClearlyRated, and it was named Best of Staffing for 2026. It also lists an MSP program and perm placement for employers, and says some clients have stayed with it for more than 15 years.",
+            "good": [
+                "Therapy-only focus, including PTA, COTA and CFY candidates",
+                "Posts travel pay examples, such as California OT at up to $3,379 a week"
+            ],
+            "watch": [
+                "No imaging or lab coverage",
+                "Pay figures are traveler-facing and do not show your bill rate"
+            ]
+        },
+        {
+            "id": "coremedical-group",
+            "name": "CoreMedical Group",
+            "url": "https://www.coremedicalgroup.com/",
+            "parent": "CoreMedical Group",
+            "model": "Therapy: travel therapy, permanent placement and interim leadership",
+            "hq": "Not listed on its site",
+            "bestFor": "Employers that want therapy travelers plus permanent or interim leadership hires from one firm",
+            "summary": "CoreMedical Group offers contract and travel staffing, permanent placement, interim healthcare leadership and workforce solutions. The talent it places includes nursing, therapy, advanced practice providers and healthcare leaders. It publishes OT, PT and SLP licensure resources and a guide to respiratory therapy. The firm cites 25 years of success and was ranked #11 of 25 travel nursing companies for 2025.",
+            "good": [
+                "Permanent and interim options sit beside travel therapy",
+                "Therapy rehab managers can be sourced through its leadership desk"
+            ],
+            "watch": [
+                "No imaging or laboratory category on the page read",
+                "Most awards cited are for travel nursing"
+            ]
+        },
+        {
+            "id": "host-healthcare",
+            "name": "Host Healthcare",
+            "url": "https://www.hosthealthcare.com/",
+            "parent": "Host Healthcare",
+            "model": "Travel and local allied, therapy and nursing",
+            "hq": "Not listed on its site",
+            "bestFor": "Facilities that want travelers supported by strong benefits and housing help",
+            "summary": "Host Healthcare works only with nursing, allied and therapy travel professionals and also lists local jobs in each group. Travelers get day-1 medical coverage that stays active between assignments less than 30 days apart, day-1 401K, travel reimbursements and a housing support team. Recruiters are backed by on-staff clinicians who answer specialty questions. The site shows a 4.9 out of 5 traveler review score.",
+            "good": [
+                "Benefits design can help with extensions and repeat travelers",
+                "Separate licensing guides for allied and therapy"
+            ],
+            "watch": [
+                "No employer services page in the content read",
+                "Specific allied titles are not listed on the homepage"
+            ]
+        },
+        {
+            "id": "nomad-health",
+            "name": "Nomad Health",
+            "url": "https://nomadhealth.com/",
+            "parent": "Nomad Health",
+            "model": "Travel allied and nursing jobs marketplace",
+            "hq": "Not listed on its site",
+            "bestFor": "Common allied travel roles such as rad, ultrasound, surgical and lab techs and therapists",
+            "summary": "Nomad Health lists nine travel allied disciplines: cath lab tech, laboratory, OT, PT, radiology tech, respiratory therapist, SLP, surgical tech and ultrasound tech. Clinicians complete a profile and its search engine shows personalized job matches. It publishes salary data for travel allied professionals and lists health insurance, malpractice insurance and travel reimbursement as benefits. Its navigation includes a section for staffing firms.",
+            "good": [
+                "Salary data pages help you sanity check pay",
+                "Clean focus on high-volume allied roles"
+            ],
+            "watch": [
+                "Narrow list, so niche lab or imaging titles may not fit",
+                "No hospital client page appears in the content read"
+            ]
+        },
+        {
+            "id": "totalmed",
+            "name": "TotalMed",
+            "url": "https://totalmed.com/",
+            "parent": "TotalMed",
+            "model": "Workforce programs: MSP, RPO and travel, local, per diem and permanent staffing",
+            "hq": "Not listed on its site",
+            "bestFor": "Health systems that want a managed contingent workforce program, not a single vendor",
+            "summary": "TotalMed calls itself a national workforce solutions partner for hospitals, health systems, health plans and life sciences organizations. It offers travel, local, strike, crisis, per diem and permanent staffing, plus MSP, RPO and workforce consulting. Its MSP pitch covers workforce intelligence, governance of suppliers and compliance, technology and program management. It also runs a life sciences arm with laboratory services and the TotalMed Go app for credential management.",
+            "good": [
+                "Can manage your other agencies, not just supply staff",
+                "Strike and crisis staffing listed for sudden gaps"
+            ],
+            "watch": [
+                "Broad scope, so confirm allied recruiter depth for your modality",
+                "No allied title list on the pages read"
+            ]
+        },
+        {
+            "id": "prn-healthcare",
+            "name": "PRN Healthcare",
+            "url": "https://www.prnhealthservices.com/",
+            "parent": "PRN Health Services, LLC",
+            "model": "Workforce programs: travel, local, per diem and permanent allied staffing",
+            "hq": "1101 E. South River St., Appleton, WI 54915",
+            "bestFor": "Facilities that need local contracts or per diem allied shifts, plus Wisconsin home health therapy",
+            "summary": "PRN Healthcare, the trade name of PRN Health Services, LLC, traces back to Nurses PRN, which Pete Hietpas founded in 1995. Its marks include Allied PRN, and it offers travel contracts, local contracts, per diem shifts and permanent jobs. Occupations on its application include rad, CT, MRI, mammography, ultrasound and vascular techs, surgical techs, lab technicians, sterile processing techs and perfusion technologists. It also provides home health PT, OT and speech therapy in Wisconsin and holds the Joint Commission's Gold Seal of Approval.",
+            "good": [
+                "Per diem and local options for short gaps",
+                "Allied, nursing and physician desks in one company"
+            ],
+            "watch": [
+                "Home health therapy is Wisconsin only",
+                "Blog and homepage lean toward travel nursing"
+            ]
+        }
+    ],
+    "inhouse": {
+        "h": "When to recruit allied staff in-house instead",
+        "p": [
+            "Agencies earn their markup when the gap is short, sudden or rare: a CT tech for a 13-week backlog, a perfusionist while you search, or per diem cover for a lab night shift. When a role stays open all year, turnover is predictable, and the talent lives within driving distance, the math usually favors a permanent hire you source yourself. Sonographers, rad techs, PTAs and pharmacy techs often fit that pattern. A strong in-house pipeline also lets you convert good travelers, so ask every agency about conversion terms even if you plan to hire directly later.",
+            "Building that pipeline means finding licensed clinicians who are not applying to your postings and reaching them before a travel offer does. Noon is an AI recruiting product that sources candidates across the web and runs personalized email and SMS outreach, which suits teams that want <a href='https://www.noon.ai/built-for/healthcare' target='_blank' rel='noopener'>AI sourcing for healthcare hiring</a> without adding recruiters; it is free to start, with paid plans quoted per team. Keep agencies for the hard modalities and surge weeks, and run steady local hiring yourself. For a broader view of agency models, see our guide to <a href='/agencies/staffing-and-recruiting-firms/'>staffing and recruiting firms</a>."
+        ]
+    },
+    "sections": [
+        {
+            "h": "Contract terms to settle before a travel allied assignment starts",
+            "p": [
+                "Most allied travel contracts are negotiated on bill rate and length, but the clauses that cause trouble are elsewhere. Put these in writing: guaranteed hours per week, what happens if you cancel shifts, the notice period for ending early, and who pays if the clinician leaves mid-contract. For imaging and lab roles, also define the scope of floating. A CT tech hired for one scanner should not be moved to MRI or IR coverage unless the contract says so and the clinician is qualified.",
+                "Plan extensions early. Host Healthcare says its travelers keep medical coverage between assignments less than 30 days apart, as stated on <a href='https://www.hosthealthcare.com/' target='_blank' rel='noopener'>its homepage</a>, so a late extension decision can affect a traveler's choice to stay. Triage offers new rehab grads a $1500 sign-on bonus for three consecutive assignments, per <a href='https://triagestaff.com/' target='_blank' rel='noopener'>its site</a>, which shows that agency incentives can shape how long a clinician stays. If you think you may hire the traveler, agree on conversion or permanent placement fees in the original contract. Jackson Therapy Partners, CoreMedical Group, Medical Solutions and PRN Healthcare all list permanent placement on their sites."
+            ]
+        },
+        {
+            "h": "Credential checks for imaging, lab and therapy staff",
+            "p": [
+                "Allied credentials vary by modality and state, so ask each agency to show its checklist for your exact title before it submits anyone. LRS lists a 16-point screening process and a dedicated credentialing team on <a href='https://lrshealthcare.com/' target='_blank' rel='noopener'>its site</a>. Jackson Therapy Partners names credentialing coordinators among its staff on <a href='https://www.jacksontherapy.com/about' target='_blank' rel='noopener'>its about page</a> and publishes state licensure pages for PT, OT and SLP. Advantis publishes PT compact and OT compact license resources on <a href='https://advantismed.com/' target='_blank' rel='noopener'>its homepage</a>, which is useful when a therapist holds a license from another state.",
+                "Accreditation status is a reasonable first filter. Medical Solutions states it is certified by The Joint Commission on <a href='https://www.medicalsolutions.com/allied/' target='_blank' rel='noopener'>its homepage</a>, and PRN Healthcare says it has earned the Joint Commission's Gold Seal of Approval on <a href='https://www.prnhealthservices.com/about-us' target='_blank' rel='noopener'>its about page</a>. Accreditation does not replace your own review, though. Request copies of licenses, certifications, competency checklists and references, confirm expiry dates fall after the contract end, and keep the file for your own surveys."
+            ]
+        }
+    ],
+    "faq": [
+        {
+            "q": "Which medical recruitment agencies cover lab roles like histotechs and MLTs?",
+            "a": "Triage Staffing, Medical Solutions and Advantis Medical all list detailed laboratory titles, including histotechs and MLTs, on their sites read December 5, 2026. LRS Healthcare has a laboratory category, and Nomad Health lists laboratory as one allied discipline. For lab roles in research settings, see our guide to <a href='/agencies/clinical-research-staffing-agencies/'>clinical research staffing agencies</a>."
+        },
+        {
+            "q": "Which agencies focus on physical, occupational and speech therapy?",
+            "a": "Jackson Therapy Partners is therapy only and says it has worked with more than 1,800 facilities since 2006, per <a href='https://www.jacksontherapy.com/' target='_blank' rel='noopener'>its homepage</a>. CoreMedical Group, Host Healthcare, Advantis Medical and Triage Staffing also run therapy travel jobs alongside other disciplines."
+        },
+        {
+            "q": "Can these agencies fill permanent allied positions?",
+            "a": "Several say they can. Medical Solutions, PRN Healthcare, CoreMedical Group, Jackson Therapy Partners and TotalMed list permanent placement or direct hire on their sites. Host Healthcare and Nomad Health present mostly travel and local work on the pages read, so ask them directly."
+        },
+        {
+            "q": "What do medical recruitment agencies charge for allied staff?",
+            "a": "None of the ten firms publish client bill rates or placement fees on the pages read. Some post traveler pay, such as Advantis showing weekly pay on every job and Jackson Therapy Partners listing examples like Virginia PT at up to $3,163 a week, which helps you estimate the rate an agency will need."
+        },
+        {
+            "q": "What happened to Aureus Medical?",
+            "a": "Aureus Medical is now Medical Solutions, and aureusmedical.com redirects to the Medical Solutions site, which says the same recruiters continue under one team. If you had an Aureus contract, confirm your account contacts and terms with Medical Solutions."
+        }
+    ],
+    "related": [
+        {
+            "href": "/agencies/nursing-staffing-agencies/",
+            "label": "Nursing staffing agencies"
+        },
+        {
+            "href": "/agencies/mental-health-staffing-agencies/",
+            "label": "Mental health staffing agencies"
+        },
+        {
+            "href": "/agencies/clinical-research-staffing-agencies/",
+            "label": "Clinical research staffing agencies"
+        },
+        {
+            "href": "/agencies/staffing-and-recruiting-firms/",
+            "label": "Staffing and recruiting firms"
+        }
+    ]
 }
 ]
