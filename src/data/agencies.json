@@ -13858,5 +13858,273 @@
             "label": "Staffing and recruiting firms"
         }
     ]
-}
+},
+  {
+    "slug": "cpg-recruiters",
+    "short": "CPG recruiters",
+    "h1": "CPG recruiters: 10 consumer packaged goods search firms grouped by focus, from Bentonville retail supplier desks to brand leadership boutiques and plant hiring specialists",
+    "seoTitle": "CPG Recruiters (2026): 10 Consumer Goods Search Firms",
+    "description": "Ten CPG recruiting and executive search firms grouped by retail supplier, brand leadership and plant hiring focus, with guarantee and fee terms.",
+    "date": "2026-12-06",
+    "updated": "2026-12-06",
+    "lead": "A frozen breakfast brand just landed a regional grocery chain and wants national distribution next year. The founder has no one who has managed a big retail account, and her plant manager has given notice. Those are two very different searches, and few firms are equally strong at both. <a href='https://www.trgfmcg.com/us' target='_blank' rel='noopener'>TRG FMCG's US page</a> notes that customer team roles cluster near retailer headquarters: Northwest Arkansas for Walmart and Sam's Club, Minneapolis for Target, Cincinnati for Kroger and the Seattle area for Costco and Amazon. Manufacturing jobs are spread across the country. The ten firms below are not ranked but grouped: three with Bentonville ties that recruit for retail suppliers, four boutiques focused on senior brand-side leaders, and three that also reach into plants, engineering, interim executives or pipeline hiring. All details come from the firms' own pages, read on December 6, 2026.",
+    "shortAnswer": "Suppliers hiring customer team, category or sales analytics talent near Walmart should compare <b>Cameron Smith & Associates</b>, <b>Match Point Recruiting</b> and <b>Hunter & Michaels</b>. For a fixed fee retained search with a 12-month guarantee, look at <b>High Altitude Partners</b>. Founder-led or PE-backed brands changing stage fit <b>The Grady Group</b>. Brand management hires point to <b>Agoado & Associates</b>, and beauty or international searches to <b>ACCUR Recruiting Services</b>. For plant engineers, try <b>TRG FMCG</b>; for interim executives, <b>M&A Executive Search</b>; for multi-hire operations build-outs, <b>Bespoke Placement Group</b>.",
+    "choose": [
+      {
+        "h": "Match the firm to the channel you sell into.",
+        "p": "A club store national account manager needs different experience than an Amazon lead. Hunter & Michaels lists channels from mass and club to dollar, C-store and military. Ask which retailer teams recent candidates actually worked with."
+      },
+      {
+        "h": "Ask how the fee works before you share the brief.",
+        "p": "High Altitude Partners quotes a fixed fee, The Grady Group offers retained or exclusive contingency, M&A Executive Search charges nothing until you hire, and ACCUR limits contingency to long-term clients. None publishes a percentage or dollar amount."
+      },
+      {
+        "h": "Get the guarantee length in writing.",
+        "p": "High Altitude Partners states 12 months and Bespoke Placement Group 180 days on retained search. ACCUR and M&A mention replacement guarantees without a period. The rest publish no terms."
+      },
+      {
+        "h": "Treat performance numbers as marketing until verified.",
+        "p": "Retention rates, fill rates and network sizes are self-reported. Ask for references from a similar search, at your company's size, from the past two years."
+      }
+    ],
+    "firms": [
+      {
+        "id": "cameron-smith-associates",
+        "name": "Cameron Smith & Associates",
+        "url": "https://csarecruiters.com/",
+        "parent": "Cameron Smith & Associates",
+        "model": "Executive search for consumer goods suppliers",
+        "hq": "3350 S Pinnacle Hills Pkwy #101, Rogers, AR 72758",
+        "bestFor": "Suppliers hiring sales, category and customer finance leaders for large retail accounts",
+        "summary": "Founded in Bentonville in 1994 and now headquartered in Rogers, CSA's <a href='https://csarecruiters.com/' target='_blank' rel='noopener'>homepage</a> centers on suppliers to Walmart, Sam's Club, Kroger, Target, Costco, Amazon and Walgreens. It reports placements in 43 states and 9 countries and with 50 of the top 100 retail suppliers, and says its recruiters average more than ten years of industry experience. Leadership areas include sales, analytics, category management, marketing, supply chain and customer finance. Hogan and Myers-Briggs assessments are also listed.",
+        "good": [
+          "Long track record with Walmart suppliers",
+          "Assessment tools alongside search"
+        ],
+        "watch": [
+          "No fees or guarantee published",
+          "Placement figures are self-reported"
+        ]
+      },
+      {
+        "id": "match-point-recruiting",
+        "name": "Match Point Recruiting",
+        "url": "https://matchpointrecruiting.com/",
+        "parent": "Match Point Recruiting",
+        "model": "Boutique executive search",
+        "hq": "Bentonville, Arkansas",
+        "bestFor": "Analytics, replenishment and category roles near Bentonville",
+        "summary": "This Bentonville boutique works only in consumer goods, per its <a href='https://matchpointrecruiting.com/' target='_blank' rel='noopener'>site</a>. It covers sales, category management, supply chain, inventory, shopper insights and analytics from early career to senior executive, with titles like pricing analyst and revenue growth manager. Each candidate is vetted twice and reviewed by the whole team, which claims more than 50 years of combined experience. Clients can also get help with job descriptions, compensation analysis and offer negotiation.",
+        "good": [
+          "Team review on every candidate",
+          "Job description and compensation support"
+        ],
+        "watch": [
+          "No fees or guarantee published",
+          "Experience figure is team-wide, not per recruiter"
+        ]
+      },
+      {
+        "id": "hunter-michaels",
+        "name": "Hunter & Michaels",
+        "url": "https://hunterm.com/",
+        "parent": "Hunter & Michaels",
+        "model": "Retained and contingent search",
+        "hq": "Street address not published; site lists a main line (214 area code) and a Bentonville line",
+        "bestFor": "Branded or private label companies wanting broad category and channel coverage",
+        "summary": "Hunter & Michaels has recruited only in CPG since 1991, according to its <a href='https://hunterm.com/' target='_blank' rel='noopener'>homepage</a>. Clients range from start-ups and private equity portfolios to Fortune 50 manufacturers, selling branded and private label products online and in stores. Work is retained or contingent, with titles from C-suite and sales to revenue growth management, HR and plant managers. It names more than 20 product categories and many channels, including club, drug, natural, pet specialty and dollar.",
+        "good": [
+          "Retained and contingency options",
+          "Detailed category and channel coverage"
+        ],
+        "watch": [
+          "Footer copyright still reads 2022",
+          "No street address or guarantee terms"
+        ]
+      },
+      {
+        "id": "accur-recruiting-services",
+        "name": "ACCUR Recruiting Services",
+        "url": "https://accurservices.com/industry-expertise/cpg-consumer-goods-recruiters-executive-search/",
+        "parent": "ACCUR Recruiting Services",
+        "model": "Retained, professional and limited contingency search",
+        "hq": "Offices listed in New York, NY; Montclair, NJ; Miami, FL; Los Angeles, CA",
+        "bestFor": "Brand-side leadership in beauty, food, beverage and international consumer companies",
+        "summary": "ACCUR is a boutique serving consumer goods companies in the US and abroad, leaning brand side. Its <a href='https://accurservices.com/industry-expertise/cpg-consumer-goods-recruiters-executive-search/' target='_blank' rel='noopener'>CPG page</a> offers retained search, professional search, and contingency for long-term clients only, with a replacement guarantee on every placement. It features a US President case study for Bondi Sands and testimonials from L'Oreal Group and Gebr Heinemann leaders.",
+        "good": [
+          "Three service tiers",
+          "Replacement guarantee on all placements"
+        ],
+        "watch": [
+          "Guarantee length not published",
+          "Contingency limited to long-term clients"
+        ]
+      },
+      {
+        "id": "high-altitude-partners",
+        "name": "High Altitude Partners",
+        "url": "https://www.highaltitudepartners.com/cpg-recruiter",
+        "parent": "High Altitude Partners",
+        "model": "Retained executive search with a fixed fee",
+        "hq": "1301 Arapahoe St #105, Golden, CO 80401",
+        "bestFor": "Growing food, beverage and supplement brands wanting cost certainty",
+        "summary": "High Altitude Partners recruits only in CPG, from mid-management to C-suite. Its <a href='https://www.highaltitudepartners.com/cpg-recruiter' target='_blank' rel='noopener'>CPG recruiter page</a> says most searches yield three to five finalists in four to six weeks and finish in six to ten. The fee is fixed up front, clients track progress in a live portal, and every hire carries a 12-month guarantee. It reports a 100% fill rate and 98% one-year retention, with mostly remote or hybrid placements.",
+        "good": [
+          "Fixed fee and 12-month guarantee",
+          "Published search timeline"
+        ],
+        "watch": [
+          "Founder-led, so ask about parallel search capacity",
+          "Fill and retention rates are self-reported"
+        ]
+      },
+      {
+        "id": "the-grady-group",
+        "name": "The Grady Group",
+        "url": "https://gradygroup.net/",
+        "parent": "The Grady Group",
+        "model": "Exclusive retained or exclusive contingency search",
+        "hq": "Location not published on its site",
+        "bestFor": "Founder-led and PE-backed brands hiring a CMO, CFO or sales head",
+        "summary": "The Grady Group runs senior and C-suite searches for founder-led, PE-backed and new-venture consumer brands. Its <a href='https://gradygroup.net/' target='_blank' rel='noopener'>homepage</a> reports more than 500 placements since 1999, over 35,000 passive CPG leaders in its network, and 85% of hires still in role after two years. All work is exclusive, on retainer or exclusive contingency. It promises a reply within one business day and a first shortlist within 14 days.",
+        "good": [
+          "Fast stated shortlist timeline",
+          "Focus on brands changing stage or channel"
+        ],
+        "watch": [
+          "No office location published",
+          "Figures are self-reported"
+        ]
+      },
+      {
+        "id": "agoado-associates",
+        "name": "Agoado & Associates",
+        "url": "https://www.agoadoassociates.com/",
+        "parent": "Agoado & Associates, LLC (collaborates with Career Sizzle, LLC)",
+        "model": "National search for marketing and brand management",
+        "hq": "Location not published on its site",
+        "bestFor": "Brand manager through CMO roles",
+        "summary": "Agoado & Associates focuses on consumer marketing and brand management. Its <a href='https://www.agoadoassociates.com/' target='_blank' rel='noopener'>homepage</a> cites more than 50 years of combined CPG recruiting experience and a database of over 50,000 marketers. Placements run from associate brand manager to CMO, for Fortune 500 companies through venture-backed start-ups, in mainstream and natural products. It works with Career Sizzle, LLC to widen national reach.",
+        "good": [
+          "Tight marketing and brand focus",
+          "Draws on business school pipelines"
+        ],
+        "watch": [
+          "No location, fees or guarantee published",
+          "Not built for sales, supply chain or plant searches"
+        ]
+      },
+      {
+        "id": "trg-fmcg",
+        "name": "TRG FMCG",
+        "url": "https://www.trgfmcg.com/us",
+        "parent": "TRG FMCG",
+        "model": "Specialist CPG recruitment across commercial, product and engineering roles",
+        "hq": "US office at 960 The Alameda, San Jose, CA 95126 (UK office in London)",
+        "bestFor": "Manufacturers and co-packers hiring controls engineers, packaging engineers and plant leaders",
+        "summary": "TRG FMCG splits US work into commercial, product and engineering, with twelve specialties. Its <a href='https://www.trgfmcg.com/us' target='_blank' rel='noopener'>US page</a> lists branded companies, private label manufacturers, emerging brands and co-packers as clients. Engineering titles include controls engineer, PLC programmer and plant manager, and most such searches are on-site, so relocation and shifts shape the list. It also recruits between the US and UK.",
+        "good": [
+          "Rare engineering and packaging depth",
+          "One partner for US and UK hiring"
+        ],
+        "watch": [
+          "No fees or guarantee published",
+          "Retained or contingent terms not stated"
+        ]
+      },
+      {
+        "id": "ma-executive-search",
+        "name": "M&A Executive Search",
+        "url": "https://maexecsearch.com/industries/consumer-products-recruiters-and-expert-consultants/",
+        "parent": "M&A Executive Search",
+        "model": "Retained search, interim executives and expert consultants",
+        "hq": "1600 Utica Ave S, Suite 900, Minneapolis, MN 55416 (St. Louis Park)",
+        "bestFor": "Companies needing an interim leader while a permanent search runs",
+        "summary": "This partner-led firm places CPG leaders in marketing, sales, eCommerce and Amazon, R&D, supply chain, finance and general management. Its <a href='https://maexecsearch.com/industries/consumer-products-recruiters-and-expert-consultants/' target='_blank' rel='noopener'>consumer products page</a> cites more than 10,000 vetted experts, a replacement guarantee and no fee until hire. It also supplies interim executives and consultants, and starts each search with a role scorecard.",
+        "good": [
+          "Interim and consultant options",
+          "Broad functional coverage, including legal and IT"
+        ],
+        "watch": [
+          "Guarantee length not published",
+          "Describes both retained work and no fee until hire, so confirm terms"
+        ]
+      },
+      {
+        "id": "bespoke-placement-group",
+        "name": "Bespoke Placement Group",
+        "url": "https://bespokeplacementgroup.com/industries/cpg-food-executive-search",
+        "parent": "Bespoke Placement Group",
+        "model": "Retained search and subscription talent pipelining",
+        "hq": "Brighton, Michigan",
+        "bestFor": "Food and CPG manufacturers building sales and operations teams over years",
+        "summary": "Bespoke recruits sales, brand, operations, supply chain, procurement and food safety leaders. Per its <a href='https://bespokeplacementgroup.com/industries/cpg-food-executive-search' target='_blank' rel='noopener'>CPG and food page</a>, retained search covers director to C-suite with a 180-day guarantee, and managers can be sourced by monthly subscription. One case study cites 13 placements over three years as a brand grew from $65M to $100M; another, a first VP of Sales placed in four months.",
+        "good": [
+          "Subscription for steady mid-level hiring",
+          "180-day guarantee on retained work"
+        ],
+        "watch": [
+          "Subscription price not published",
+          "CPG is one of several practices"
+        ]
+      }
+    ],
+    "inhouse": {
+      "h": "Building an in-house CPG recruiting function instead",
+      "p": [
+        "Brands hiring customer team and analytics roles every quarter often find an internal recruiter pays off faster than repeated agency fees. That person should understand retail calendars, line reviews and the gap between key and national account managers. Start with scorecards for your five most common openings and a running list of people at competing suppliers, brokers and co-packers.",
+        "A common split: the internal team owns analyst, coordinator and manager hiring, while an outside partner takes VP and above roles and plant leadership requiring relocation. Our guide to <a href='/agencies/staffing-and-recruiting-firms/'>staffing and recruiting firms</a> explains staffing, contingency and retained search."
+      ]
+    },
+    "sections": [
+      {
+        "h": "How CPG search fees are structured on these sites",
+        "p": [
+          "No firm publishes a percentage or dollar amount, but several describe billing. High Altitude Partners uses a fixed fee; The Grady Group works on exclusive retainer or contingency; Hunter & Michaels offers both; ACCUR reserves contingency for long-term clients; M&A Executive Search charges nothing until hire; Bespoke Placement Group adds a monthly subscription. Before signing, ask the fee basis (first-year base or total compensation), payment schedule and cancellation terms."
+        ]
+      },
+      {
+        "h": "Which CPG roles to send to which firm type",
+        "p": [
+          "Customer team, category and sales analytics roles near Bentonville fit Cameron Smith & Associates, Match Point Recruiting and Hunter & Michaels. Brand and marketing leadership fit Agoado & Associates, The Grady Group or ACCUR. TRG FMCG and Bespoke Placement Group list plant and engineering roles, and our list of <a href='/agencies/engineering-headhunters/'>engineering headhunters</a> adds options. For an interim leader, use M&A Executive Search."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does a CPG recruiter do differently from a general recruiter?",
+        "a": "A CPG specialist knows retail channels, trade spend, brokers and co-manufacturing, so screening goes beyond the resume. High Altitude Partners and The Grady Group say most people they place were not actively job hunting."
+      },
+      {
+        "q": "Which CPG recruiters are based near Bentonville?",
+        "a": "Match Point Recruiting lists a Bentonville address. Cameron Smith & Associates was founded there and is now in nearby Rogers. Hunter & Michaels publishes a Bentonville phone line but no street address."
+      },
+      {
+        "q": "How long does a CPG executive search take?",
+        "a": "High Altitude Partners quotes four to six weeks to a shortlist and six to ten for the full search. The Grady Group promises a first shortlist within 14 days. Bespoke cites a VP of Sales search that closed in four months."
+      },
+      {
+        "q": "Can CPG recruiters fill plant and engineering roles?",
+        "a": "Some can. TRG FMCG lists controls, reliability and plant engineering titles, Bespoke recruits operations leadership, and Hunter & Michaels and High Altitude Partners include plant managers."
+      }
+    ],
+    "related": [
+      {
+        "href": "/agencies/food-and-beverage-headhunters/",
+        "label": "Food and beverage headhunters"
+      },
+      {
+        "href": "/agencies/logistics-staffing-agencies/",
+        "label": "Logistics staffing agencies"
+      },
+      {
+        "href": "/agencies/light-industrial-staffing-agencies/",
+        "label": "Light industrial staffing agencies"
+      },
+      {
+        "href": "/agencies/restaurant-headhunters/",
+        "label": "Restaurant headhunters"
+      }
+    ]
+  }
 ]

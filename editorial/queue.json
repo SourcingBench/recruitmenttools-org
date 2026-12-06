@@ -793,6 +793,13 @@
    "status": "published",
    "slug": "agriculture-recruiters",
    "date": "2026-11-30"
-  }
- ]
+  },
+  {"id": "rt-035", "family": "industry-agency-list", "keyword": "cpg recruiters", "volume": 140, "noon_target": null, "status": "published", "slug": "cpg-recruiters", "date": "2026-12-06"},
+  {"id": "rt-36", "family": "industry-agency-list", "keyword": "fintech recruiters", "volume": 110, "noon_target": null, "status": "queued"},
+  {"id": "rt-37", "family": "industry-agency-list", "keyword": "consulting recruiters", "volume": 110, "noon_target": null, "status": "queued"},
+  {"id": "rt-38", "family": "industry-agency-list", "keyword": "semiconductor recruiters", "volume": 90, "noon_target": null, "status": "queued"},
+  {"id": "rt-39", "family": "industry-agency-list", "keyword": "telecom recruiters", "volume": 90, "noon_target": null, "status": "queued"},
+  {"id": "rt-40", "family": "industry-agency-list", "keyword": "maritime recruitment agencies", "volume": 70, "noon_target": null, "status": "queued"},
+  {"id": "rt-41", "family": "industry-agency-list", "keyword": "gaming recruiters", "volume": 70, "noon_target": null, "status": "queued"}
+]
 }
