@@ -67,7 +67,9 @@
    "keyword": "insurance headhunters",
    "volume": 480,
    "noon_target": "/built-for/insurance",
-   "status": "queued"
+   "status": "published",
+   "slug": "insurance-headhunters",
+   "date": "2026-12-07"
   },
   {
    "id": "rt-008",

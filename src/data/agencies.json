@@ -14434,5 +14434,289 @@
         "label": "PEO companies"
       }
     ]
+  },
+  {
+    "slug": "insurance-headhunters",
+    "short": "Insurance headhunters",
+    "h1": "Insurance headhunters: 10 executive search firms for carrier, broker, Lloyd's market and insurtech leadership hires",
+    "seoTitle": "Insurance Headhunters (2026): 10 Executive Search Firms",
+    "description": "Ten insurance headhunters and executive search practices, grouped by the hire they suit: Lloyd's and Bermuda specialty, MGAs and brokers, mutuals, insurtech teams and carrier boards. Facts from each firm's own site, checked December 2026.",
+    "date": "2026-12-07",
+    "updated": "2026-12-07",
+    "lead": "Insurers announced 5,711 job cuts in November 2026, the industry's highest monthly total on record, according to the <a href='https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/' target='_blank' rel='noopener'>Challenger, Gray &amp; Christmas November report</a>. The same report says Allstate's announcement was reportedly tied to automation and AI. Shrinking one function and rebuilding another usually happens in the same quarter, so a carrier cutting claims processing roles may at the same time be hunting for a chief data officer, a head of claims transformation or an actuary who can work with machine learning teams. That second kind of hire is where an insurance headhunter earns the fee. This guide covers ten firms that run senior insurance searches, sorted by the kind of mandate each one is built for rather than by size. Every fact below comes from the firm's own website, read on December 7, 2026. None of the firms paid to appear.",
+    "shortAnswer": "For London market, Bermuda and specialty lines, start with The Omerta Group. For MGAs, brokers and private equity backed platforms, look at Sheffield Haworth. DSG Global and Caldwell cover workers compensation, mutuals, fraternals and regional carriers. Storm2 hires insurtech engineering and product teams below the executive level. For CEO succession and board seats at large carriers, the insurance practices of Spencer Stuart, Heidrick &amp; Struggles and Russell Reynolds Associates are the usual shortlist, with Boyden and Odgers as alternatives that also supply interim executives.",
+    "choose": [
+      {
+        "h": "Match the firm to the market, not just the title",
+        "p": "A head of underwriting for a Lloyd's syndicate and a head of underwriting for a Midwest mutual share a title and almost nothing else. Ask each firm which insurance segments it named on its own site and which recent assignments it can describe in your line of business."
+      },
+      {
+        "h": "Check who is off limits",
+        "p": "Large search firms serve many carriers at once and normally agree not to recruit from current clients. Before signing, ask for the list of companies the firm cannot approach for you. If your three closest competitors are on it, a smaller specialist may reach more of the people you actually want."
+      },
+      {
+        "h": "Decide whether you need search, interim cover or both",
+        "p": "Boyden, Odgers and Sheffield Haworth all list interim executive services next to permanent search. If a CFO or chief actuary leaves before a regulatory filing, an interim placement can buy time while the permanent search runs."
+      },
+      {
+        "h": "Ask who will actually run the search",
+        "p": "Several of these firms name a global insurance practice leader. The person who pitches you is not always the person making calls. Get the name of the consultant who will run the day to day work and ask how many open insurance searches that person carries."
+      }
+    ],
+    "firms": [
+      {
+        "id": "the-omerta-group",
+        "name": "The Omerta Group",
+        "url": "https://omertagroup.kingsleygate.com/our-expertise/reinsurance/",
+        "parent": "Kingsley Gate",
+        "model": "Executive search and headhunting for (re)insurance",
+        "hq": "Headquarters at 10 Noble Street, London EC2V 7JX; New York office at 420 Lexington Avenue, Suite 432, New York, NY 10170",
+        "bestFor": "Specialty, Lloyd's, Bermuda and captive insurance leadership roles",
+        "summary": "The Omerta Group's <a href='https://omertagroup.kingsleygate.com/our-expertise/reinsurance/' target='_blank' rel='noopener'>(re)insurance practice page</a> says it works across the Lloyd's of London, captive, offshore and specialty insurance markets, with lines including property and casualty, energy, financial and executive lines, and programmes and binders. It lists completed assignments such as a CEO and head of reinsurance programmes in Bermuda and a managing director of cyber at an independent Lloyd's broker. The firm says it operates as part of Kingsley Gate, and its locations page lists offices in London, New York, San Francisco, Hong Kong and Dubai.",
+        "good": [
+          "Deep focus on London market and specialty lines",
+          "Publishes examples of completed assignments by title"
+        ],
+        "watch": [
+          "North American team is smaller than its EMEA team on its own locations page",
+          "Less suited to personal lines or mass market carriers"
+        ]
+      },
+      {
+        "id": "sheffield-haworth",
+        "name": "Sheffield Haworth",
+        "url": "https://www.sheffieldhaworth.com/financial-services/insurance/",
+        "parent": "Sheffield Haworth",
+        "model": "Executive search, executive interims, leadership advisory and research",
+        "hq": "Head office at The Forum, 33 Gutter Lane, London EC2V 8AS; US office at 777 Third Avenue, 28th Floor, New York, NY 10017",
+        "bestFor": "MGAs, brokers, insurtechs and the private equity firms that back them",
+        "summary": "Sheffield Haworth's <a href='https://www.sheffieldhaworth.com/financial-services/insurance/' target='_blank' rel='noopener'>insurance practice page</a> says its team brings more than 30 years of experience and lists clients as carriers, MGAs, brokers, insurtechs, private equity firms and asset managers. Next to executive search it offers change consulting, leadership advisory, strategy research and executive interims. The page describes a consultant network across the Americas, Europe, the Middle East and Asia Pacific.",
+        "good": [
+          "Names MGAs and private equity sponsors as core clients",
+          "Interim executives available alongside permanent search"
+        ],
+        "watch": [
+          "Only one US office listed",
+          "Publishes no insurance specific search counts"
+        ]
+      },
+      {
+        "id": "dsg-global",
+        "name": "DSG Global",
+        "url": "https://www.dsgco.com/industry/insurance/",
+        "parent": "DSG Global (formerly marketed as Diversified Search Group; the old domain redirects to dsgco.com)",
+        "model": "Senior led retained executive search",
+        "hq": "No office address shown on the insurance, about or contact pages we read",
+        "bestFor": "Property and casualty, workers compensation and health insurers that want senior led search",
+        "summary": "DSG Global's <a href='https://www.dsgco.com/industry/insurance/' target='_blank' rel='noopener'>insurance practice page</a> lists an unusually specific set of segments: personal and commercial property and casualty, health and ancillary health, retirement, reinsurance, brokerage, workers compensation, insurtech and insurance professional services. It names Margaret Resce Milkint as global insurance practice leader. The firm's about page describes DSG as woman founded and woman led.",
+        "good": [
+          "Names workers compensation and ancillary health, which generalist pages rarely mention",
+          "Named insurance practice leader on the page"
+        ],
+        "watch": [
+          "No office address on the pages we read",
+          "No fees or timelines published"
+        ]
+      },
+      {
+        "id": "caldwell",
+        "name": "Caldwell",
+        "url": "https://www.caldwell.com/top-executive-recruiting-firm-industries/top-insurance-executive-recruiting-company/",
+        "parent": "Caldwell (publicly listed on the Toronto Stock Exchange as CWL)",
+        "model": "Executive search, board search and professional level search",
+        "hq": "22 locations, 14 of them in the US; Canadian offices in Calgary, Toronto and Vancouver",
+        "bestFor": "Mutual, fraternal, regional and captive insurers, plus CEO succession",
+        "summary": "Caldwell's <a href='https://www.caldwell.com/top-executive-recruiting-firm-industries/top-insurance-executive-recruiting-company/' target='_blank' rel='noopener'>insurance practice page</a> lists roles from CEO and divisional general manager through underwriting, claims and actuarial, risk and finance, operations and technology, distribution, legal and audit, plus board search and CEO succession. Clients named include stock companies, mutual insurers, regional and super regional carriers, fraternal and member driven insurers, private equity portfolio companies and captives, with reach across the US, Canada, Bermuda, the London market, continental Europe and the Middle East. Its about page says it was founded in 1970 and went public in 1989.",
+        "good": [
+          "Explicitly covers mutuals and fraternal insurers",
+          "Long list of technical functions, not only the C suite"
+        ],
+        "watch": [
+          "Insurance page publishes no search counts",
+          "Canadian ownership claim on its site is self described"
+        ]
+      },
+      {
+        "id": "storm2",
+        "name": "Storm2",
+        "url": "https://storm2.com/sectors/insurtech-recruitment/",
+        "parent": "PP Recruitment Holdings Limited, trading as Levin",
+        "model": "Permanent, contract and executive recruitment for fintech, including insurtech",
+        "hq": "Global HQ in London; US office at 666 3rd Ave, 6th Floor, New York, NY 10017",
+        "bestFor": "Insurtech startups and scale ups hiring engineering, data, product and sales teams",
+        "summary": "Storm2's <a href='https://storm2.com/sectors/insurtech-recruitment/' target='_blank' rel='noopener'>insurtech recruitment page</a> says its recruiters work only with insurtech businesses and place senior, executive and mid level professionals. It offers partnership, exclusive and standard sourcing options, and its wider fintech pages cover functions such as AI, data and analytics, software engineering, product, risk and compliance, and sales. The office page lists London as global headquarters and New York as its US base.",
+        "good": [
+          "Covers mid level and team builds, not only executives",
+          "Insurtech specialists rather than generalist financial recruiters"
+        ],
+        "watch": [
+          "Not aimed at traditional carrier actuarial or claims benches",
+          "Few numbers on the insurtech page"
+        ]
+      },
+      {
+        "id": "boyden",
+        "name": "Boyden",
+        "url": "https://www.boyden.com/insurance/",
+        "parent": "Boyden",
+        "model": "Executive search, interim management and leadership consulting",
+        "hq": "More than 75 offices in 45+ countries, per its homepage",
+        "bestFor": "Underwriting, actuarial, claims and product leaders below the CEO",
+        "summary": "Boyden's <a href='https://www.boyden.com/insurance/' target='_blank' rel='noopener'>insurance page</a> says it partners with insurers, reinsurers and brokers and identifies underwriters, actuaries, claims leaders, product heads and senior C suite executives. It points to regulatory pressure, legacy system modernization and data and technology change as the forces shaping demand. The homepage describes the firm as a global team with more than 75 offices in more than 45 countries and offers interim management next to search.",
+        "good": [
+          "Names technical insurance functions directly",
+          "Interim management option"
+        ],
+        "watch": [
+          "Global insurance sector leadership sits outside the US",
+          "Ask which local partner will lead your search"
+        ]
+      },
+      {
+        "id": "odgers",
+        "name": "Odgers",
+        "url": "https://www.odgers.com/en-us/expertise/industries/financial-services/insurance/",
+        "parent": "Odgers (the odgersberndtson.com address now redirects to odgers.com)",
+        "model": "Executive search, board search, interim management and leadership advisory",
+        "hq": "29 offices across 33 countries, per its US homepage",
+        "bestFor": "Insurers in Europe or North America facing regulatory and demographic pressure",
+        "summary": "Odgers' <a href='https://www.odgers.com/en-us/expertise/industries/financial-services/insurance/' target='_blank' rel='noopener'>insurance page</a> opens by warning that a global shortage of experienced executives threatens the industry, and says profitability in Europe and North America is squeezed by regulation, aging populations and disruptive technology. Its US homepage reports 200 partners worldwide and 4,900 searches completed globally over the last three years. The firm now trades as Odgers, and older references may still use Odgers Berndtson.",
+        "good": [
+          "Large search volume across all sectors",
+          "Interim management and board search under one roof"
+        ],
+        "watch": [
+          "No insurance specific search count on the page",
+          "Recent name change can confuse reference checks"
+        ]
+      },
+      {
+        "id": "heidrick-struggles",
+        "name": "Heidrick &amp; Struggles",
+        "url": "https://www.heidrick.com/en/industries/financial-services/insurance",
+        "parent": "Heidrick &amp; Struggles",
+        "model": "Executive search and leadership consulting",
+        "hq": "US office at 233 South Wacker Drive, Suite 4900, Chicago, IL 60606",
+        "bestFor": "Carriers pairing a senior hire with team assessment or culture work",
+        "summary": "Heidrick's <a href='https://www.heidrick.com/en/industries/financial-services/insurance' target='_blank' rel='noopener'>insurance practice page</a> says its consultants lead more than 200 searches a year for senior insurance executives and also help clients develop leaders, assess teams and shape culture. The practice runs insurance roundtables for CEOs, CFOs and board members and names Francois Kouroriez as global insurance sector lead. It cites insurtech, digital transformation and AI among the changes reshaping the industry.",
+        "good": [
+          "States its insurance search volume",
+          "Roundtables keep consultants close to sitting CEOs and CFOs"
+        ],
+        "watch": [
+          "Consulting add ons may be more than a single hire needs",
+          "No fees published"
+        ]
+      },
+      {
+        "id": "spencer-stuart",
+        "name": "Spencer Stuart",
+        "url": "https://www.spencerstuart.com/what-we-do/industries-we-serve/financial-services/insurance",
+        "parent": "Spencer Stuart",
+        "model": "Executive search, board search and leadership consulting",
+        "hq": "More than 60 offices in over 30 countries, per its locations page",
+        "bestFor": "Board seats and CEO succession at large carriers",
+        "summary": "Spencer Stuart's <a href='https://www.spencerstuart.com/what-we-do/industries-we-serve/financial-services/insurance' target='_blank' rel='noopener'>insurance practice page</a> says the team has completed more than 425 senior level executive and board assignments in insurance over the past three years. Segments listed include capital market solutions, health insurance, life and retirement, property and casualty, reinsurance, brokerage and risk management, and industry associations. The firm says the practice is staffed partly by former insurance executives.",
+        "good": [
+          "Stated volume of board and executive work",
+          "Covers industry associations as well as carriers"
+        ],
+        "watch": [
+          "Board market share statements are its own claim",
+          "Best suited to the most senior roles"
+        ]
+      },
+      {
+        "id": "russell-reynolds-associates",
+        "name": "Russell Reynolds Associates",
+        "url": "https://www.russellreynolds.com/en/expertise/industries/financial-services/insurance",
+        "parent": "Russell Reynolds Associates",
+        "model": "Executive search, board advisory and succession planning",
+        "hq": "47 locations across 25 countries, per its about page",
+        "bestFor": "Life, property and casualty and reinsurance boards planning succession",
+        "summary": "Russell Reynolds' <a href='https://www.russellreynolds.com/en/expertise/industries/financial-services/insurance' target='_blank' rel='noopener'>insurance leadership page</a> says it works with CEOs, boards and executive teams across life, property and casualty and reinsurance, framing the challenge around underwriting, risk and capital as climate change and data reshape exposure. Its about page lists more than 500 leadership advisors, and its executive search page says it can place CEOs, other C suite leaders and board members in as little as 14 weeks.",
+        "good": [
+          "Publishes a best case search timeline",
+          "Succession and board advisory alongside search"
+        ],
+        "watch": [
+          "Timeline is a best case, not an average",
+          "Ask who on the insurance team will lead"
+        ]
+      }
+    ],
+    "inhouse": {
+      "h": "When to build insurance recruiting in house instead",
+      "p": [
+        "Most carriers hire claims adjusters, underwriting assistants, customer service staff and junior actuarial analysts every month. Paying search fees on that volume rarely makes sense. An internal recruiter who understands licensing, actuarial exam progress and the difference between admitted and surplus lines work can cover those roles, while an outside firm takes the C suite and the scarce specialist hires.",
+        "Internal teams that want to reach passive underwriters and claims professionals without adding headcount sometimes use <a href='https://www.noon.ai/built-for/insurance' target='_blank' rel='noopener'>an AI sourcing tool with email and SMS outreach set up for insurance roles</a> to fill the top of the funnel before recruiters step in. For a broader comparison of agency models, see our guide to <a href='/agencies/staffing-and-recruiting-firms/'>staffing and recruiting firms</a>, and if the role sits in people operations, our list of <a href='/agencies/hr-headhunters/'>HR headhunters</a>."
+      ]
+    },
+    "sections": [
+      {
+        "h": "Why insurance leadership searches look different this winter",
+        "p": [
+          "Challenger's <a href='https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/' target='_blank' rel='noopener'>November 2026 report</a> counted 75,321 announced US job cuts for the month, with AI cited for 20,992 of them. Its commentary singles out consumer products makers and insurers rather than technology companies. For insurance hiring managers, that combination means fewer openings in transactional work and more competition for people who can redesign claims, pricing and distribution around automation.",
+          "Those people are rarely job hunting. A chief claims officer who has already run an automation program at one carrier is exactly who three of your competitors are calling. That is the case for paying a retained search fee: the firm's job is to reach people who are not applying."
+        ]
+      },
+      {
+        "h": "The ten firms at a glance",
+        "p": [
+          "<table><thead><tr><th>Firm</th><th>Type</th><th>Insurance segments named on its site</th><th>Interim option listed</th></tr></thead><tbody><tr><td>The Omerta Group</td><td>Specialist</td><td>Lloyd's, captive, offshore, specialty, reinsurance</td><td>Not listed</td></tr><tr><td>Sheffield Haworth</td><td>Financial services specialist</td><td>Carriers, MGAs, brokers, insurtech, private equity</td><td>Yes</td></tr><tr><td>DSG Global</td><td>Retained search</td><td>P&amp;C, health, retirement, reinsurance, brokerage, workers compensation</td><td>Not listed</td></tr><tr><td>Caldwell</td><td>Retained search</td><td>P&amp;C, life and annuity, mutual, fraternal, captive</td><td>Not listed</td></tr><tr><td>Storm2</td><td>Fintech recruiter</td><td>Insurtech</td><td>Contract hiring</td></tr><tr><td>Boyden</td><td>Global search network</td><td>Insurers, reinsurers, brokers</td><td>Yes</td></tr><tr><td>Odgers</td><td>Global search</td><td>Insurance within financial services</td><td>Yes</td></tr><tr><td>Heidrick &amp; Struggles</td><td>Global search</td><td>Insurance practice, roundtables</td><td>Not listed</td></tr><tr><td>Spencer Stuart</td><td>Global search</td><td>Health, life, P&amp;C, reinsurance, brokerage, associations</td><td>Not listed</td></tr><tr><td>Russell Reynolds Associates</td><td>Global search</td><td>Life, P&amp;C, reinsurance</td><td>Not listed</td></tr></tbody></table>"
+        ]
+      },
+      {
+        "h": "Questions to ask before you sign",
+        "p": [
+          "Ask for three insurance searches the consultant personally completed in the last two years, at a similar level and in a similar line of business. Ask how the shortlist will be presented: names only, or written assessments against your scorecard. Ask what happens if your preferred candidate withdraws after an offer, and whether the firm restarts the search without a new fee.",
+          "None of the ten firms publishes its fee on the pages we read, so compare written proposals side by side. If you are also hiring engineers for a digital insurance unit, our list of <a href='/agencies/engineering-headhunters/'>engineering headhunters</a> covers firms that recruit technical talent outside financial services."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does an insurance headhunter do?",
+        "a": "An insurance headhunter finds and approaches people who are not looking for a job, usually for senior or specialist roles such as chief underwriting officer, chief actuary or head of claims. Most of the firms on this list run retained searches, meaning the client commits to the search up front."
+      },
+      {
+        "q": "Which firms focus on the Lloyd's and Bermuda markets?",
+        "a": "The Omerta Group lists Lloyd's, captive, offshore and specialty markets on its own site, with completed assignments in Bermuda and London. Caldwell also names Bermuda and the London market in its insurance practice's geographic reach."
+      },
+      {
+        "q": "Can a headhunter help an insurtech hire engineers and product managers?",
+        "a": "Yes. Storm2 is the most focused option here, recruiting senior, executive and mid level staff for insurtech companies across engineering, data, product and sales. Sheffield Haworth also lists insurtechs as clients, mainly for leadership roles."
+      },
+      {
+        "q": "Do these firms publish their fees?",
+        "a": "No. None of the ten publishes fees on the pages we read on December 7, 2026. Ask for a written proposal that states the fee basis, payment schedule and replacement terms."
+      },
+      {
+        "q": "Which firms cover mutual or fraternal insurers?",
+        "a": "Caldwell names mutual insurers and fraternal and member driven insurers among its clients. DSG Global covers property and casualty, health and workers compensation carriers, which includes many mutual companies."
+      }
+    ],
+    "related": [
+      {
+        "href": "/agencies/staffing-and-recruiting-firms/",
+        "label": "Staffing and recruiting firms"
+      },
+      {
+        "href": "/agencies/hr-headhunters/",
+        "label": "HR headhunters"
+      },
+      {
+        "href": "/agencies/engineering-headhunters/",
+        "label": "Engineering headhunters"
+      },
+      {
+        "href": "/agencies/cpg-recruiters/",
+        "label": "CPG recruiters"
+      },
+      {
+        "href": "/agencies/staffing-agencies-in-nyc/",
+        "label": "Staffing agencies in NYC"
+      }
+    ]
   }
 ]
