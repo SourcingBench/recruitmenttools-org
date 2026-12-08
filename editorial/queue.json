@@ -676,7 +676,9 @@
    "keyword": "staffing agencies in nashville",
    "volume": 2900,
    "noon_target": "/built-for/staffing-agencies",
-   "status": "queued"
+   "status": "published",
+   "slug": "staffing-agencies-in-nashville",
+   "date": "2026-12-08"
   },
   {
    "id": "rt-pm-037",
