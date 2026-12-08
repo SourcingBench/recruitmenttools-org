@@ -165,7 +165,9 @@
    "keyword": "trucking staffing agencies",
    "volume": 210,
    "noon_target": "/product/inbound-screening",
-   "status": "queued"
+   "status": "published",
+   "slug": "trucking-staffing-agencies",
+   "date": "2026-12-08"
   },
   {
    "id": "rt-019",
