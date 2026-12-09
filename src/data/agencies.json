@@ -15469,5 +15469,243 @@
         "label": "Staffing and recruiting firms"
       }
     ]
-  }
+  },
+{
+  "slug": "fintech-recruiters",
+  "short": "Fintech recruiters",
+  "h1": "Fintech recruiters in 2026: 8 search firms for payments, banking infrastructure, risk and engineering hires",
+  "seoTitle": "Fintech Recruiters 2026: 8 Search Firms Compared",
+  "description": "Eight fintech recruiting and executive search firms compared on hire models, parent ownership, office locations and core specialties, verified December 2026.",
+  "date": "2026-12-09",
+  "updated": "2026-12-09",
+  "lead": "A Series B payments company just closed its round and needs a head of risk, a staff backend engineer who knows real-time payment rails, and a VP of bank partnerships before the next board meeting. Generalist tech agencies usually stumble on the regulatory half of that brief, while legacy Wall Street search desks often miss how lean product teams actually ship. Eight recruiting and executive search firms below cover the full range of financial technology hiring, from founding engineers and contract specialists to C-suite and board appointments. The order groups firms by hiring stage and specialty rather than a numeric score. Every URL, parent company, office list and service line was verified directly on each firm's site on December 9, 2026.",
+  "shortAnswer": "For US and global growth-stage FinTech builds across engineering, product, risk and commercial teams, start with <b>Storm2</b>. For London and New York trading tech, quantitative finance and contract specialists, look at <b>Harrington Starr</b>. Board and C-suite mandates across banking, payments and blockchain fit <b>Sheffield Haworth</b> and <b>Options Group</b>. Venture-backed executive teams point to <b>True Search</b> and <b>Daversa Partners</b>, deep technical leadership fits <b>Riviera Partners</b>, and blended retained plus embedded recruiting points to <b>ZRG Partners</b>.",
+  "choose": [
+    {
+      "h": "Separate regulated leadership from pure software hiring",
+      "p": "A chief compliance officer who has managed sponsor-bank audits and a principal engineer building ledger APIs sit in completely different talent pools. Ask each firm which half of the fintech market makes up most of its completed placements over the past twelve months."
+    },
+    {
+      "h": "Match fee structure to urgency and seniority",
+      "p": "Retained search makes sense for confidential C-suite, VP and board roles where market mapping matters. When you need five engineers or three risk analysts before a product launch, a specialist permanent or contingent staffing desk moves faster and keeps upfront retainers off the balance sheet."
+    },
+    {
+      "h": "Confirm off-limits conflicts with competing fintechs",
+      "p": "Boutique fintech desks work closely with venture portfolios and major payments processors. Before signing terms, ask for a written list of off-limits institutions or a clear explanation of which competitor pools the firm cannot approach during your search."
+    },
+    {
+      "h": "Verify global desk coverage if you hire cross-border",
+      "p": "Payments, crypto infrastructure and cross-border lending companies frequently split engineering and regulatory leaders across New York, San Francisco, London and Singapore. Pick a firm with active consultants in the cities where your target candidates actually live."
+    }
+  ],
+  "firms": [
+    {
+      "id": "storm2",
+      "name": "Storm2",
+      "url": "https://storm2.com/",
+      "parent": "PP Recruitment Holdings Ltd (Levin)",
+      "model": "Executive search, permanent staffing and contingent specialist contractors",
+      "hq": "US and global FinTech hubs; operates under Levin (PP Recruitment Holdings Ltd)",
+      "bestFor": "Startup, VC/PE-backed and late-stage FinTechs building core teams or hiring senior leaders",
+      "summary": "Storm2's <a href='https://storm2.com/' target='_blank' rel='noopener'>US FinTech recruitment homepage</a> centers exclusively on financial technology hiring across three engagement models: executive search powered by its Future Leaders Network, permanent specialist staffing, and vetted contingent contractors. On December 9, 2026, the site reported partnerships with more than 2,819 FinTech organizations, noting that 70% of its clients are investor-backed and citing a 35-day average time to fill on retained searches. Its stage pages cover founding hires for early startups, Series A through C scaling, and late-stage or public company leadership. The firm operates as part of Levin (PP Recruitment Holdings Ltd).",
+      "good": [
+        "100% focused on FinTech rather than broad IT staffing",
+        "Offers executive search, permanent and contract models under one roof"
+      ],
+      "watch": [
+        "Heavy orientation toward venture-backed growth companies over traditional community banks",
+        "Verify which consultant owns your exact sub-vertical, such as payments versus wealth tech"
+      ]
+    },
+    {
+      "id": "harrington-starr",
+      "name": "Harrington Starr",
+      "url": "https://www.harringtonstarr.com/",
+      "parent": "Independent",
+      "model": "Permanent and contract specialist recruitment for financial technology",
+      "hq": "Headquarters at Vintners' Place, London; additional offices in New York and Belfast",
+      "bestFor": "Capital markets fintech, trading technology, quantitative finance and contract engineering desks",
+      "summary": "Harrington Starr's <a href='https://www.harringtonstarr.com/about-us/' target='_blank' rel='noopener'>about page</a> traces its growth from London's Waterloo to its Vintners' Place headquarters, alongside offices in New York and Belfast. The firm focuses on three sectors: financial services, fintech and quantitative finance, spanning permanent and contract roles. Listed practice areas include software engineering, cloud engineering and DevOps, cybersecurity and IT risk, data and AI, product management, risk and compliance, and sales and marketing. It also publishes industry salary and market reports alongside its FinTech Hotspots content.",
+      "good": [
+        "Strong track record in both permanent and contract financial technology hires",
+        "Active transatlantic presence across London, New York and Belfast"
+      ],
+      "watch": [
+        "Smaller US footprint outside the New York metro compared with nationwide American agencies",
+        "Rooted more in financial markets technology than consumer lending or retail banking"
+      ]
+    },
+    {
+      "id": "sheffield-haworth",
+      "name": "Sheffield Haworth",
+      "url": "https://www.sheffieldhaworth.com/financial-services/fintech/",
+      "parent": "Independent",
+      "model": "Retained executive search, executive interims, leadership advisory and strategic research",
+      "hq": "Headquarters at The Forum, 33 Gutter Lane, London EC2V 8AS; US office at 777 Third Avenue, 28th Floor, New York, NY 10017",
+      "bestFor": "C-suite, board and senior functional searches bridging traditional finance and disruptive fintech",
+      "summary": "Sheffield Haworth's <a href='https://www.sheffieldhaworth.com/financial-services/fintech/' target='_blank' rel='noopener'>FinTech executive search practice</a> draws on 30 years across financial services and technology to place senior executives navigating areas such as AI and blockchain. Functional coverage listed on its site spans CEOs, managing directors, non-executive chairs and directors, CFOs, COOs, CIOs, CTOs, chief cybersecurity officers, chief people officers and commercial leaders. Its contact directory lists offices in London, New York, Dubai, Geneva, India, Hong Kong, Singapore, Shanghai and Sydney, pairing retained search with executive interim placements and change consulting.",
+      "good": [
+        "Deep credibility when recruiting executives out of tier-one banks and asset managers into fintechs",
+        "Broad EMEA and APAC office network alongside New York"
+      ],
+      "watch": [
+        "Built for executive and board appointments, not individual contributor engineering volume",
+        "Retained structure carries higher minimum fees than contingent recruiting desks"
+      ]
+    },
+    {
+      "id": "true-search",
+      "name": "True Search",
+      "url": "https://trueplatform.com/",
+      "parent": "True",
+      "model": "Retained executive search, fractional and interim leadership, executive assessment",
+      "hq": "Headquarters at 1717 Arch Street, 46th Floor, Philadelphia, PA 19103; major offices in New York (441 9th Avenue), San Francisco (33 New Montgomery Street) and London",
+      "bestFor": "Venture-backed and private-equity-backed fintechs hiring C-suite and VP leadership",
+      "summary": "True's <a href='https://trueplatform.com/' target='_blank' rel='noopener'>executive talent platform</a> combines retained executive search with fractional and interim hiring, leadership assessment and True Talent Labs. Its contact page lists headquarters in Philadelphia along with offices in New York, San Francisco, Los Angeles, Boston, Chicago, Dallas, Minneapolis, Atlanta, Miami, Toronto, Washington D.C. and London. Growth-stage fintech boards often bring True in when transitioning from founder-led departments to seasoned VPs of engineering, product, finance or go-to-market.",
+      "good": [
+        "Wide North American and London office network covering major venture hubs",
+        "Fractional and interim options help bridge leadership gaps before a permanent hire"
+      ],
+      "watch": [
+        "Multi-industry platform, so ask specifically for partners who run financial technology searches",
+        "Focused on executive and VP tiers rather than mid-level specialists"
+      ]
+    },
+    {
+      "id": "daversa-partners",
+      "name": "Daversa Partners",
+      "url": "https://daversa.com/",
+      "parent": "Independent",
+      "model": "Retained executive search for venture-backed, growth and public technology companies",
+      "hq": "Offices in New York (330 Madison Avenue, 25th Floor), San Francisco (300 Broadway, Suite 31), Santa Monica, Westport CT, Waterford CT and Orlando",
+      "bestFor": "High-growth fintech startups scaling from pre-seed and Series A through Series D and IPO",
+      "summary": "Daversa Partners' <a href='https://daversa.com/' target='_blank' rel='noopener'>homepage and contact directory</a> position the firm around building executive leadership teams across emerging (pre-seed to Series A), growth (Series B to D), investor-backed and public technology companies. Its US footprint spans New York, San Francisco, Santa Monica, Westport, Waterford and Orlando. Fintech founders and venture investors turn to Daversa for flagship C-suite, product, engineering and commercial executive hires where speed and investor network references carry heavy weight.",
+      "good": [
+        "Deep relationships with venture capital investors and high-growth technology executives",
+        "Strong track record building executive teams from early stage through public readiness"
+      ],
+      "watch": [
+        "Selective retained model aimed at senior executives rather than broad team buildouts",
+        "Check potential off-limits restrictions across competing venture-backed fintechs"
+      ]
+    },
+    {
+      "id": "options-group",
+      "name": "Options Group",
+      "url": "https://www.optionsgroup.com/",
+      "parent": "Independent",
+      "model": "Executive search, strategic consulting and competitive market intelligence",
+      "hq": "Global network across 15+ cities in 10+ countries, including New York, Miami, London, Frankfurt, Amsterdam, Zurich, Dubai, Hong Kong, Singapore and Tokyo",
+      "bestFor": "Quantitative trading fintech, market infrastructure, institutional crypto and banking tech leadership",
+      "summary": "Options Group's <a href='https://www.optionsgroup.com/locations/' target='_blank' rel='noopener'>global locations and practice overview</a> lists offices across the Americas, EMEA and Asia Pacific, including New York, Miami, Sao Paulo, London, Frankfurt, Amsterdam, Zurich, Dubai, Hong Kong, Mumbai, Singapore, Sydney, Tokyo and Bangkok. Its search practices cover global banking and markets, fund and investment management, systematic and electronic trading, and quantitative analytics, data science and technology. Alongside search, the firm sells competitive intelligence and market compensation research.",
+      "good": [
+        "Rare depth in quantitative analytics, electronic trading and institutional market structure",
+        "In-house competitive intelligence supports compensation benchmarking before an offer"
+      ],
+      "watch": [
+        "Best aligned with institutional and capital markets fintech rather than SMB SaaS",
+        "Premium consulting and retained search fee structure"
+      ]
+    },
+    {
+      "id": "zrg-partners",
+      "name": "ZRG Partners",
+      "url": "https://www.zrgpartners.com/",
+      "parent": "Independent (private-equity backed global talent advisory firm)",
+      "model": "Retained executive search, interim leadership, consulting and embedded on-demand recruiting",
+      "hq": "Corporate headquarters at 365 West Passaic Street, Suite 465, Rochelle Park, NJ 07662; offices in New York (120 Broadway), Atlanta, Austin, Frisco TX, Encino CA and globally",
+      "bestFor": "Fintechs and financial institutions wanting both executive search and embedded recruiting capacity",
+      "summary": "ZRG Partners' <a href='https://www.zrgpartners.com/about-us/global-locations' target='_blank' rel='noopener'>global locations and solutions overview</a> details a four-part model: retained executive search, interim and fractional leadership, consulting and assessments, and embedded recruiting across enterprise, multi-country and on-demand engagements. Headquartered in Rochelle Park, New Jersey with a Broadway office in New York and regional hubs across Texas, Georgia, California and Massachusetts, ZRG fits fintech operators that need a C-level search alongside short-term embedded recruiters to scale an engineering or compliance team.",
+      "good": [
+        "Embedded recruiting option fills the gap between retained search and building a full internal TA team",
+        "Interim and fractional leadership helps cover sudden CFO or risk-leader departures"
+      ],
+      "watch": [
+        "Broad multi-sector advisory firm, so confirm your lead partner's fintech portfolio",
+        "Confirm clear scope boundaries when combining embedded recruiting with retained search"
+      ]
+    },
+    {
+      "id": "riviera-partners",
+      "name": "Riviera Partners",
+      "url": "https://www.rivierapartners.com/",
+      "parent": "Independent",
+      "model": "Technical executive search, team builds (Paragon) and talent advisory",
+      "hq": "US and EMEA offices in San Francisco, Los Angeles, Bozeman, New York City, Providence and London",
+      "bestFor": "CTO, VP of Engineering, VP of Product, CISO and AI/ML leadership hires at fintech companies",
+      "summary": "Riviera Partners' <a href='https://www.rivierapartners.com/about/' target='_blank' rel='noopener'>about page</a> states that since 2001 the firm has focused solely on technical executive leadership across product management, software engineering, IT, AI/ML/data, security and design. It pairs its consultants with SutroX, its proprietary search platform, and offers team builds through Paragon by Riviera Partners. With offices in San Francisco, Los Angeles, Bozeman, New York City, Providence and London, Riviera is a natural shortlist pick when a fintech's bottleneck is technical architecture, payments security or data infrastructure leadership.",
+      "good": [
+        "Laser-focused on technical and product leadership rather than generalist commercial roles",
+        "Paragon team builds support multi-hire technical scaling after a funding round"
+      ],
+      "watch": [
+        "Does not cover non-technical finance, legal or chief compliance officer mandates",
+        "Best suited for leadership and key technical hires rather than entry-level engineering volume"
+      ]
+    }
+  ],
+  "inhouse": {
+    "h": "When to hire fintech talent in house instead of using an agency",
+    "p": [
+      "External search fees compound fast when a growing fintech needs ten backend engineers, four fraud analysts and six customer operations specialists in the same quarter. At standard agency rates of 20% to 30% of first-year salary, six mid-level hires can easily match the annual cost of a dedicated internal technical recruiter plus sourcing software.",
+      "Keep repeatable roles in house: mid-level software engineers, product designers, KYC operations analysts, and account executives. Reserve external fintech recruiters for three situations: confidential executive replacements, niche regulatory or quantitative hires where you have zero internal network, and burst hiring right after a funding round when your internal recruiting team is not yet built. For broader technical hiring comparisons, see our guide to <a href='/agencies/software-engineering-recruitment-agencies/'>software engineering recruitment agencies</a> and our <a href='/agencies/insurance-headhunters/'>insurance headhunters</a> list."
+    ]
+  },
+  "sections": [
+    {
+      "h": "What makes fintech recruiting harder than standard tech recruiting",
+      "p": [
+        "Fintech roles sit at the intersection of software velocity and financial regulation. A payments engineer needs distributed systems reliability plus familiarity with ACH, card networks, ledger reconciliation and PCI scope. A product manager at a neobank or lending platform must navigate sponsor-bank oversight, fair lending rules and underwriting economics, not just conversion funnels.",
+        "Because few candidates carry both backgrounds, generic keyword searches return noisy shortlists. Specialist fintech recruiters save time by knowing which legacy bank technologists actually adapt well to startup ambiguity and which startup leaders have survived a real regulatory exam."
+      ]
+    },
+    {
+      "h": "Typical fee structures and timelines for fintech search firms",
+      "p": [
+        "Contingent fintech staffing desks typically charge 20% to 25% of first-year base salary upon start date, with a 60-day to 90-day replacement guarantee. Retained executive search firms generally charge 30% to 33% of first-year total cash compensation billed in thirds (at kickoff, shortlist delivery and offer acceptance), though venture-focused firms sometimes structure partial equity components for early-stage startups.",
+        "Expect four to six weeks to reach final-round interviews on senior individual contributor roles and eight to fourteen weeks for VP and C-suite searches. If you are comparing broader agency models across industries, review our overview of <a href='/agencies/staffing-and-recruiting-firms/'>staffing and recruiting firms</a> or local desks in <a href='/agencies/staffing-agencies-in-nyc/'>staffing agencies in NYC</a>."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between a fintech recruiter and a traditional finance recruiter?",
+      "a": "A traditional finance recruiter focuses on corporate accounting, FP&A, investment banking or asset management roles inside established institutions. A fintech recruiter specializes in product, engineering, risk, compliance and executive roles at technology-led financial companies such as payments platforms, digital banks, wealth tech and lending infrastructure providers."
+    },
+    {
+      "q": "How much do fintech recruiting agencies charge?",
+      "a": "Contingent fintech agencies typically charge 20% to 25% of first-year base salary when a candidate starts. Retained executive search firms usually charge 30% to 33% of first-year cash compensation, split across three milestone payments. Contract staffing desks bill an hourly or daily markup over the contractor's rate."
+    },
+    {
+      "q": "Should an early-stage fintech use a retained or contingent search firm?",
+      "a": "Use contingent or specialist staffing firms for individual contributor engineers, analysts and commercial hires where speed matters and multiple roles are open. Use a retained search firm for a founding CTO, chief compliance officer, CFO or VP hire where confidential outreach and thorough market mapping are critical."
+    },
+    {
+      "q": "Which cities have the largest pools of fintech recruiting firms?",
+      "a": "New York, San Francisco and London hold the deepest concentration of specialist fintech search desks, followed by Austin, Miami, Chicago, Boston, Toronto and Singapore. Most firms on this list recruit nationwide or cross-border even when their flagship offices sit in New York or London."
+    },
+    {
+      "q": "How can a hiring manager vet a fintech recruiter before signing terms?",
+      "a": "Ask for three anonymized examples of roles closed in your exact sub-sector (such as B2B payments, embedded finance or crypto custody) within the past year, ask who will actually run candidate outreach day to day, and confirm which competing companies are off limits under existing client agreements."
+    }
+  ],
+  "related": [
+    {
+      "href": "/agencies/insurance-headhunters/",
+      "label": "Insurance headhunters"
+    },
+    {
+      "href": "/agencies/software-engineering-recruitment-agencies/",
+      "label": "Software engineering recruitment agencies"
+    },
+    {
+      "href": "/agencies/staffing-and-recruiting-firms/",
+      "label": "Staffing and recruiting firms"
+    },
+    {
+      "href": "/agencies/staffing-agencies-in-nyc/",
+      "label": "Staffing agencies in NYC"
+    }
+  ]
+}
 ]
